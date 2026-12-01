@@ -1,0 +1,1529 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with manual and annotated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: raw, Language: Rawang, Number of verses: 50
+## References: LaPolla, R. J. (2006). Copula constructions in Rawang. In D. Ho, H. S. Cheung, W. Pan, & F. Wu (Eds.), Linguistic studies in Chinese and neighboring languages: Festschrift in honor of Professor Pang-hsin Ting on his 70th birthday (pp. 1059–1076). Institute of Linguistics, Academia Sinica. https://www.randylapolla.info/Papers/LaPolla_2006_Copula_Constructions_in_Rawang.pdf; LaPolla, R. J., & Sangdong, D. (2015). Rawang-English-Burmese dictionary.
+https://rawang.webonary.org/; Morse, Robert H. (1962). Hierarchical Levels of Rawang Phonology. M.A. thesis, Indiana University; Morse, S. A. (1988). A short update on Rawang phonology. Linguistics of the Tibeto-Burman Area, 11(2), 120-132. https://dx.doi.org/10.32655/LTBA.11.2.08
+## Contributor(s): Joann George, Tan Ray Shyuan, Saranya Mushila <github.com/saranyamushila>
+
+# sent_id = 40009020
+# ref_id = Matthew 9:20
+# eng_text = Behold , a woman , who had an issue of blood for twelve years , came behind him , and touched the tassels of his garment ;
+# raw_text = Shvwi vyø̄ nø tiqcé vní nǿng zà daqì we svmaré tiqmè nø, Ang mèpvng lap kèní dì ráì weí, Ang mvdv̀m bèlaq dùng mvtú svng shu:pmòe.
+1	Shvwi	shvwi	NOUN	_	_	_	_	_	gloss=blood
+2	vyø̄	vyø̄	NOUN	_	_	_	pobj	_	gloss=bleeding|Number=Sing
+3	nø	nø	PART	_	_	18	punct	_	gloss=TOP|PunctType=Peri
+4	tiqcé	tiqcé	NUM	_	_	6	nummod	_	gloss=twelve|NumType=Card
+5	vní	vní	NUM	_	_	_	_	_	gloss=two
+6	nǿng	nǿng	NOUN	_	_	_	pobj	_	gloss=years|Number=Plur
+7	zà	zà	NOUN	_	_	_	_	_	gloss=treasure
+8	daqì	daqì	VERB	_	_	_	_	_	gloss=came
+9	we	we	PART	_	_	_	_	_	gloss=that
+10	svmaré	svmaré	VERB	_	_	_	_	_	gloss=grinding
+11	tiqmè	tiqmè	NOUN	_	_	_	_	_	gloss=woman
+12	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+13	Ang	ang	PRON	_	_	_	pobj	_	gloss=he/she|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+14	mèpvng	mèpvng	ADP	_	_	_	_	_	gloss=after
+15	lap	lap	VERB	_	_	_	relcl	_	gloss=suffered|Aspect=Perf|Tense=Past|VerbForm=Part
+16	kèní	kèní	ADP	_	_	_	_	_	gloss=from
+17	dì	dì	VERB	_	_	0	root	_	gloss=came|Tense=Past|VerbForm=Fin
+18	ráì	ráì	AUX	_	_	0	root	_	gloss=PAST|Tense=Past|VerbForm=Fin
+19	weí,	weí,	ADP	_	_	_	_	_	gloss=by_that
+20	Ang	ang	PRON	_	_	_	pobj	_	gloss=he/she|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+21	mvdv̀m	mvdv̀m	ADP	_	_	_	_	_	gloss=above
+22	bèlaq	bèlaq	NOUN	_	_	_	pobj	_	gloss=robe|Number=Sing
+23	dùng	dùng	VERB	_	_	_	_	_	gloss=tie_up
+24	mvtú	mvtú	NOUN	_	_	_	dobj	_	gloss=fringe|Number=Sing
+25	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+26	shu:pmòe.	shu:pmòe.	NOUN	_	_	_	pobj	_	gloss=robe|Number=Sing
+
+# sent_id = 40010023
+# ref_id = Matthew 10:23
+# eng_text = But when they persecute you in this city , flee into the next , for most assuredly I tell you , you will not have gone through the cities of Israel , until the Son of Man has come .
+# raw_text = Ya mvrìng taq namaq svng nàrèvtnøng nìnø, ku mvrìng svng èvtshìnø̀ng. Ngàí namaq svng jø̀ngjǿng v̄la:tnìni, namaqí Israel móng wamà mvrìngrì svng shini dí mèdèbénøng dvgvp, Vsvng Angcè pè Ngà tok daknge.
+1	Ya	ya	DET	_	_	_	_	_	gloss=this
+2	mvrìng	mvrìng	NOUN	_	_	_	pobj	_	gloss=village|Number=Sing
+3	taq	taq	ADP	_	_	_	_	_	gloss=on
+4	namaq	namaq	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+5	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+6	nàrèvtnøng	nàrèvtnøng	VERB	_	_	_	_	_	gloss=persecute
+7	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+8	ku	ku	PRON	_	_	_	_	_	gloss=those
+9	mvrìng	mvrìng	NOUN	_	_	_	pobj	_	gloss=village|Number=Sing
+10	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+11	èvtshìnø̀ng.	èvtshìnø̀ng.	VERB	_	_	_	_	_	gloss=flee
+12	Ngàí	ngàí	PRON	_	_	16	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+13	namaq	namaq	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+14	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+15	jø̀ngjǿng	jø̀ngjǿng	NOUN	_	_	16	dobj	_	gloss=truth|Number=Sing
+16	v̄la:tnìni,	v̄la:tnìni,	VERB	_	_	0	root	_	gloss=tell|Tense=Pres|VerbForm=Fin
+17	namaqí	namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+18	Israel	israel	PROPN	_	_	_	pobj	_	gloss=Israel|Number=Sing
+19	móng	móng	PROPN	_	_	_	_	_	gloss=Egypt
+20	wamà	wamà	NOUN	_	_	_	_	_	gloss=big_village
+21	mvrìngrì	mvrìngrì	NOUN	_	_	_	_	_	gloss=Crowds
+22	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+23	shini	shini	ADV	_	_	_	_	_	gloss=still
+24	dí	dí	NOUN	_	_	_	_	_	gloss=enough_room
+25	mèdèbénøng	mèdèbénøng	VERB	_	_	_	_	_	gloss=do_not_go_wrong
+26	dvgvp,	dvgvp,	ADP	_	_	_	_	_	gloss=about
+27	Vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+28	Angcè	angcè	NOUN	_	_	_	nsubj	_	gloss=children|Number=Sing
+29	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+30	Ngà	ngà	PRON	_	_	_	_	_	gloss=me
+31	tok	tok	VERB	_	_	_	_	_	gloss=match
+32	daknge.	daknge.	VERB	_	_	_	_	_	gloss=I_discern
+
+# sent_id = 40013008
+# ref_id = Matthew 13:8
+# eng_text = and others fell on good soil , and yielded fruit : some one hundred times , some sixty , and some thirty .
+# raw_text = Iwe tiqmaq nø, vbā shvlá taq vjáá:mì nø, angshí shí lú:ngì kvt, tiqyá dvtv̀ng, vchuqcé dvtv̀ng, vshø̀mcé dvtv̀ng høq shóng lú:- ngì.
+1	Iwe	iwe	ADV	_	_	_	_	_	gloss=be
+2	tiqmaq	tiqmaq	ADV	_	_	_	advmod	_	gloss=Still
+3	nø,	nø,	PART	_	_	17	cc	_	gloss=TOP|ConjType=Cmp
+4	vbā	vbā	NOUN	_	_	_	_	_	gloss=soil
+5	shvlá	shvlá	ADJ	_	_	_	_	_	gloss=good
+6	taq	taq	ADP	_	_	_	prep	_	gloss=on
+7	vjáá:mì	vjáá:mì	VERB	_	_	_	_	_	gloss=fell
+8	nø,	nø,	PART	_	_	17	cc	_	gloss=TOP|ConjType=Cmp
+9	angshí	angshí	NOUN	_	_	_	_	_	gloss=fruit
+10	shí	shí	ADV	_	_	_	_	_	gloss=really
+11	lú:ngì	lú:ngì	AUX	_	_	_	_	_	gloss=PAST
+12	kvt,	kvt,	NOUN	_	_	_	_	_	gloss=time
+13	tiqyá	tiqyá	NUM	_	_	_	nummod	_	gloss=hundred|NumType=Card
+14	dvtv̀ng,	dvtv̀ng,	NOUN	_	_	17	conj	_	gloss=CLF|NumType=Card
+15	vchuqcé	vchuqcé	NUM	_	_	_	_	_	gloss=six_small
+16	dvtv̀ng,	dvtv̀ng,	NOUN	_	_	17	conj	_	gloss=CLF|NumType=Card
+17	vshø̀mcé	vshø̀mcé	NUM	_	_	_	attr	_	gloss=thirty|NumType=Card
+18	dvtv̀ng	dvtv̀ng	NOUN	_	_	13	quantmod	_	gloss=CLF|Number=Plur
+19	høq	høq	ADP	_	_	_	_	_	gloss=up_to
+20	shóng	shóng	NUM	_	_	17	conj	_	gloss=sixty|NumType=Card
+21	lú:-	lú:-	VERB	_	_	_	_	_	gloss=received
+22	ngì.	ngì.	ADJ	_	_	_	amod	_	gloss=fertile|Degree=Pos
+
+# sent_id = 40015034
+# ref_id = Matthew 15:34
+# eng_text = Jesus said to them , " How many loaves do you have ? " They said , " Seven , and a few small fish . "
+# raw_text = Yesuí angmaq svng, “Namaq yv́ng zidòng kadv́ng chv̀ng v̄le?” wa rø:tnò kvt angmaqí, “Shvngøt chv̀ng nvng ngācè tiq golā v̄le,” a:lòe.
+1	Yesuí	yesuí	PROPN	_	_	11	nsubj	_	gloss=Jesus|Number=Sing
+2	angmaq	angmaq	PRON	_	_	_	_	_	gloss=them
+3	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+4	“Namaq	“namaq	PRON	_	_	_	amod	_	gloss=you|Degree=Pos
+5	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+6	zidòng	zidòng	NOUN	_	_	_	dobj	_	gloss=bread|Number=Sing
+7	kadv́ng	kadv́ng	ADJ	_	_	_	amod	_	gloss=few|Degree=Pos
+8	chv̀ng	chv̀ng	NOUN	_	_	_	dobj	_	gloss=loaves|Number=Plur
+9	v̄le?”	v̄le?”	VERB	_	_	_	amod	_	gloss=bring|Degree=Pos
+10	wa	wa	ADV	_	_	_	_	_	gloss=only
+11	rø:tnò	rø:tnò	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+12	kvt	kvt	NOUN	_	_	_	_	_	gloss=time
+13	angmaqí,	angmaqí,	PRON	_	_	_	_	_	gloss=they
+14	“Shvngøt	“shvngøt	NUM	_	_	20	nummod	_	gloss=seven|NumType=Card
+15	chv̀ng	chv̀ng	NOUN	_	_	_	dobj	_	gloss=loaves|Number=Plur
+16	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+17	ngācè	ngācè	NOUN	_	_	_	_	_	gloss=small_fish
+18	tiq	tiq	NUM	_	_	_	_	_	gloss=one
+19	golā	golā	NOUN	_	_	_	_	_	gloss=bamboo_skin
+20	v̄le,”	v̄le,”	VERB	_	_	_	dobj	_	gloss=bring|Number=Plur
+21	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40019005
+# ref_id = Matthew 19:5
+# eng_text = and said , ' For this cause a man will leave his father and mother , and will join to his wife ; and the two will become one flesh ? '
+# raw_text = Yadø í rvtnø lvngàré nø angpè angmè yv́ng kèní rv́lshi dv̀ng, ang chø̀mmè nvng vzø̀mv̄m nø, angní nø tiqshïng tiqgóng wa ív̄me,’ wa kà svng mèrø dv́rnøng ma?
+1	Yadø	yadø	ADV	_	_	_	_	_	gloss=like_this
+2	í	í	AUX	_	_	_	_	_	gloss=be
+3	rvtnø	rvtnø	SCONJ	_	_	_	_	_	gloss=because
+4	lvngàré	lvngàré	NOUN	_	_	_	_	_	gloss=man
+5	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+6	angpè	angpè	NOUN	_	_	_	_	_	gloss=father
+7	angmè	angmè	NOUN	_	_	17	conj	_	gloss=mother|Number=Sing
+8	yv́ng	yv́ng	ADP	_	_	20	prep	_	gloss=LOC
+9	kèní	kèní	ADP	_	_	_	_	_	gloss=from
+10	rv́lshi	rv́lshi	VERB	_	_	_	_	_	gloss=give_oneself
+11	dv̀ng,	dv̀ng,	VERB	_	_	_	conj	_	gloss=joined|Aspect=Perf|Tense=Past|VerbForm=Part
+12	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+13	chø̀mmè	chø̀mmè	NOUN	_	_	8	pobj	_	gloss=wife|Number=Sing
+14	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+15	vzø̀mv̄m	vzø̀mv̄m	VERB	_	_	_	_	_	gloss=connect
+16	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+17	angní	angní	PRON	_	_	_	dobj	_	gloss=they_two|Number=Sing
+18	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+19	tiqshïng	tiqshïng	NOUN	_	_	_	_	_	gloss=one_flesh
+20	tiqgóng	tiqgóng	VERB	_	_	_	conj	_	gloss=joined|Aspect=Perf|Tense=Past|VerbForm=Part
+21	wa	wa	ADV	_	_	_	_	_	gloss=only
+22	ív̄me,’	ív̄me,’	VERB	_	_	_	_	_	gloss=become
+23	wa	wa	ADV	_	_	_	_	_	gloss=only
+24	kà	kà	VERB	_	_	_	_	_	gloss=spoke
+25	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+26	mèrø	mèrø	VERB	_	_	_	_	_	gloss=do_not_read
+27	dv́rnøng	dv́rnøng	VERB	_	_	_	_	_	gloss=witnessed
+28	ma?	ma?	PART	_	_	_	_	_	gloss=Q
+
+# sent_id = 40021028
+# ref_id = Matthew 21:28
+# eng_text = But what do you think ? A man had two sons , and he came to the first , and said , ' Son , go work today in my vineyard . '
+# raw_text = Namaqí kadø dèdv̄mnønge? Vsvng tiq gǿ nø angcè vní pè vdá we a:ngí angcè vlat pè svng, “‘Ngàcèá, dèni nà nø kulwàng taq bv̀nlì èwav̄m,’ a:lòe.
+1	Namaqí	namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+2	kadø	kadø	ADV	_	_	_	_	_	gloss=where
+3	dèdv̄mnønge?	dèdv̄mnønge?	VERB	_	_	_	_	_	gloss=think
+4	Vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+5	tiq	tiq	NUM	_	_	_	_	_	gloss=one
+6	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+7	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+8	angcè	angcè	NOUN	_	_	_	_	_	gloss=children
+9	vní	vní	NUM	_	_	_	nummod	_	gloss=two|NumType=Card
+10	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+11	vdá	vdá	VERB	_	_	_	_	_	gloss=have
+12	we	we	PART	_	_	_	_	_	gloss=that
+13	a:ngí	a:ngí	PRON	_	_	_	_	_	gloss=they_two
+14	angcè	angcè	NOUN	_	_	_	_	_	gloss=children
+15	vlat	vlat	NOUN	_	_	_	_	_	gloss=first-born
+16	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+17	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+18	“‘Ngàcèá,	“‘ngàcèá,	NOUN	_	_	_	_	_	gloss=Son
+19	dèni	dèni	ADV	_	_	_	_	_	gloss=today
+20	nà	nà	PRON	_	_	_	_	_	gloss=ear
+21	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+22	kulwàng	kulwàng	NOUN	_	_	_	pobj	_	gloss=vineyard|Number=Sing
+23	taq	taq	ADP	_	_	_	_	_	gloss=on
+24	bv̀nlì	bv̀nlì	VERB	_	_	_	conj	_	gloss=work|VerbForm=Inf
+25	èwav̄m,’	èwav̄m,’	VERB	_	_	_	_	_	gloss=do_work
+26	a:lòe.	a:lòe.	VERB	_	_	_	_	_	gloss=speak
+
+# sent_id = 40024041
+# ref_id = Matthew 24:41
+# eng_text = two women grinding at the mill , one is taken , and one is left .
+# raw_text = Svmaré vní mè nø loklv̄ng jøkngv̄m nø v̄l we, tiq mè svng vbūn bǿò nø, tiq mè svng nø làng ráòe.
+1	Svmaré	svmaré	VERB	_	_	13	ccomp	_	gloss=grinding|Aspect=Prog|Tense=Pres|VerbForm=Part
+2	vní	vní	NUM	_	_	_	_	_	gloss=two
+3	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+4	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+5	loklv̄ng	loklv̄ng	NOUN	_	_	_	pobj	_	gloss=mill|Number=Sing
+6	jøkngv̄m	jøkngv̄m	VERB	_	_	_	_	_	gloss=grinding
+7	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+8	v̄l	v̄l	VERB	_	_	_	_	_	gloss=exist
+9	we,	we,	PART	_	_	_	_	_	gloss=that
+10	tiq	tiq	NUM	_	_	13	nsubjpass	_	gloss=one|PronType=Prs
+11	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+12	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+13	vbūn	vbūn	VERB	_	_	_	ccomp	_	gloss=taken|Aspect=Perf|Tense=Past|VerbForm=Part
+14	bǿò	bǿò	NOUN	_	_	_	pobj	_	gloss=mill|Number=Sing
+15	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+16	tiq	tiq	NUM	_	_	13	nsubjpass	_	gloss=one|PronType=Prs
+17	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+18	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+19	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+20	làng	làng	NUM	_	_	_	nummod	_	gloss=Two|NumType=Card
+21	ráòe.	ráòe.	VERB	_	_	13	ccomp	_	gloss=grinding|Aspect=Prog|Tense=Pres|VerbForm=Part
+
+# sent_id = 40025040
+# ref_id = Matthew 25:40
+# eng_text = The King will answer them , ' Most assuredly I tell you , inasmuch as you did it to one of the least of these my brothers , you did it to me . '
+# raw_text = Wekvt Koqkv́m pèí vtà:ngò nø, Ngàí namaq svng v̄la:tnìni, ‘Ngà vnv̄m vchv̄ng yarì dvhø̀ taq, cv́m vtv̄ng we tiq gǿ svng namaqí èwáā yv̀ngshà dv́ngte nø, namaqí Ngà svng èwáā yv̀ngshà we ni íe,’ v̄l lú:ngòe.
+1	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+2	Koqkv́m	koqkv́m	NOUN	_	_	_	nsubj	_	gloss=king|Number=Sing
+3	pèí	pèí	NOUN	_	_	_	_	_	gloss=CLF
+4	vtà:ngò	vtà:ngò	VERB	_	_	_	_	_	gloss=answer
+5	nø,	nø,	PART	_	_	11	cc	_	gloss=TOP|ConjType=Cmp
+6	Ngàí	ngàí	PRON	_	_	9	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+7	namaq	namaq	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+8	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+9	v̄la:tnìni,	v̄la:tnìni,	VERB	_	_	_	ccomp	_	gloss=tell|Tense=Pres|VerbForm=Fin
+10	‘Ngà	‘ngà	PRON	_	_	_	punct	_	gloss=me|PunctSide=Ini|PunctType=Quot
+11	vnv̄m	vnv̄m	NOUN	_	_	16	conj	_	gloss=brothers|Number=Plur
+12	vchv̄ng	vchv̄ng	NOUN	_	_	_	_	_	gloss=sisters
+13	yarì	yarì	PRON	_	_	_	pobj	_	gloss=these|Number=Plur|PronType=Dem
+14	dvhø̀	dvhø̀	PREP	_	_	_	_	_	gloss=between
+15	taq,	taq,	ADP	_	_	_	_	_	gloss=on
+16	cv́m	cv́m	ADJ	_	_	_	pobj	_	gloss=least|Degree=Sup
+17	vtv̄ng	vtv̄ng	PROPN	_	_	_	nsubj	_	gloss=King|Number=Sing
+18	we	we	PART	_	_	_	_	_	gloss=that
+19	tiq	tiq	NUM	_	_	_	pobj	_	gloss=one|NumType=Card
+20	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+21	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+22	namaqí	namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+23	èwáā	èwáā	VERB	_	_	_	_	_	gloss=did
+24	yv̀ngshà	yv̀ngshà	AUX	_	_	_	_	_	gloss=enj
+25	dv́ngte	dv́ngte	SCONJ	_	_	_	_	_	gloss=as_much_as
+26	nø,	nø,	PART	_	_	11	cc	_	gloss=TOP|ConjType=Cmp
+27	namaqí	namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+28	Ngà	ngà	PRON	_	_	11	poss	_	gloss=me|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+29	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+30	èwáā	èwáā	VERB	_	_	_	_	_	gloss=did
+31	yv̀ngshà	yv̀ngshà	AUX	_	_	_	_	_	gloss=enj
+32	we	we	PART	_	_	_	_	_	gloss=that
+33	ni	ni	NOUN	_	_	_	_	_	gloss=days
+34	íe,’	íe,’	AUX	_	_	_	_	_	gloss=be
+35	v̄l	v̄l	VERB	_	_	_	_	_	gloss=exist
+36	lú:ngòe.	lú:ngòe.	VERB	_	_	_	_	_	gloss=received
+
+# sent_id = 40026034
+# ref_id = Matthew 26:34
+# eng_text = Jesus said to him , " Most assuredly I tell you , that tonight , before the cock crows , you will deny me three times . "
+# raw_text = Yesuí ang svng, “Ngàí nà svng v̄lvtnøng, dèyaq dv̀nggú shïni mvgì dvgvp nàí Ngà svng vshø̀m kvt èmāng dakngàe,” a:lòe.
+1	Yesuí	yesuí	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+2	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+3	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+4	“Ngàí	“ngàí	PRON	_	_	_	dobj	_	gloss=I|Number=Sing
+5	nà	nà	PRON	_	_	_	_	_	gloss=ear
+6	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+7	v̄lvtnøng,	v̄lvtnøng,	VERB	_	_	_	_	_	gloss=will_deny
+8	dèyaq	dèyaq	ADV	_	_	_	_	_	gloss=tonight
+9	dv̀nggú	dv̀nggú	NOUN	_	_	_	nsubj	_	gloss=rooster|Number=Sing
+10	shïni	shïni	ADV	_	_	_	_	_	gloss=still
+11	mvgì	mvgì	VERB	_	_	_	_	_	gloss=before_it_crows
+12	dvgvp	dvgvp	ADP	_	_	_	_	_	gloss=about
+13	nàí	nàí	PRON	_	_	_	_	_	gloss=you
+14	Ngà	ngà	PRON	_	_	_	_	_	gloss=me
+15	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+16	vshø̀m	vshø̀m	NUM	_	_	_	nummod	_	gloss=three|NumType=Card
+17	kvt	kvt	NOUN	_	_	_	_	_	gloss=time
+18	èmāng	èmāng	NUM	_	_	_	_	_	gloss=thrice
+19	dakngàe,”	dakngàe,”	VERB	_	_	_	_	_	gloss=I_tell
+20	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026051
+# ref_id = Matthew 26:51
+# eng_text = Behold , one of those who were with Jesus stretched out his hand , and drew his sword , and struck the servant of the high priest , and struck off his ear .
+# raw_text = Ku, Yesu nvng tiqdø vl we tiq pèí ang shv̀m rìt shvlshì weí, shvrúngshú vgo pèò vshuq tiq pè svng tiqdv̀m vtuq bǿà nìnø, ang vnà tiqgø̀m tøq vjā sv́ngā bǿà.
+1	Ku,	ku,	PRON	_	_	_	_	_	gloss=those
+2	Yesu	yesu	PROPN	_	_	3	pobj	_	gloss=Jesus|Number=Sing
+3	nvng	nvng	ADP	_	_	_	prep	_	gloss=with
+4	tiqdø	tiqdø	ADV	_	_	_	_	_	gloss=together
+5	vl	vl	VERB	_	_	_	_	_	gloss=were
+6	we	we	PART	_	_	_	_	_	gloss=that
+7	tiq	tiq	NUM	_	_	16	nsubj	_	gloss=one|NumType=Card
+8	pèí	pèí	NOUN	_	_	16	conj	_	gloss=CLF|Tense=Past|VerbForm=Fin
+9	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+10	shv̀m	shv̀m	NOUN	_	_	16	dobj	_	gloss=sword|Number=Sing
+11	rìt	rìt	NOUN	_	_	_	_	_	gloss=sword
+12	shvlshì	shvlshì	VERB	_	_	_	_	_	gloss=stretched_out
+13	weí,	weí,	ADP	_	_	_	_	_	gloss=by_that
+14	shvrúngshú	shvrúngshú	NOUN	_	_	_	_	_	gloss=Priest
+15	vgo	vgo	NOUN	_	_	_	_	_	gloss=head
+16	pèò	pèò	VERB	_	_	0	root	_	gloss=pulled|Tense=Past|VerbForm=Fin
+17	vshuq	vshuq	NOUN	_	_	_	_	_	gloss=slave
+18	tiq	tiq	NUM	_	_	16	nsubj	_	gloss=one|NumType=Card
+19	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+20	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+21	tiqdv̀m	tiqdv̀m	NOUN	_	_	_	_	_	gloss=one_sword
+22	vtuq	vtuq	VERB	_	_	_	_	_	gloss=drew
+23	bǿà	bǿà	ADV	_	_	_	_	_	gloss=already
+24	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+25	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+26	vnà	vnà	NOUN	_	_	28	dobj	_	gloss=ear|Number=Sing
+27	tiqgø̀m	tiqgø̀m	NUM	_	_	_	_	_	gloss=one_person
+28	tøq	tøq	VERB	_	_	8	conj	_	gloss=slashing|Aspect=Prog|Tense=Pres|VerbForm=Part
+29	vjā	vjā	NOUN	_	_	_	_	_	gloss=ear
+30	sv́ngā	sv́ngā	ADP	_	_	_	_	_	gloss=at
+31	bǿà.	bǿà.	ADV	_	_	28	prt	_	gloss=already
+
+# sent_id = 40027063
+# ref_id = Matthew 27:63
+# eng_text = saying , " Sir , we remember what that deceiver said while he was still alive : ' After three days I will rise again . '
+# raw_text = “Vshaq pèá, shvmànshú wepè shini cúnshì dvgvp A:ngí, ‘Ngà nø vshø̀m ni mèpvng vrá zūn longe, wa kà svng nøngmaqí dvdv̄m rǿn lóngshà.
+1	“Vshaq	“vshaq	PROPN	_	_	_	npadvmod	_	gloss=Sir|Number=Sing
+2	pèá,	pèá,	NOUN	_	_	_	_	_	gloss=Sir!
+3	shvmànshú	shvmànshú	NOUN	_	_	_	_	_	gloss=deceiver
+4	wepè	wepè	PRON	_	_	_	_	_	gloss=that_man
+5	shini	shini	ADV	_	_	_	advmod	_	gloss=still
+6	cúnshì	cúnshì	NOUN	_	_	_	_	_	gloss=believers
+7	dvgvp	dvgvp	ADP	_	_	_	_	_	gloss=about
+8	A:ngí,	a:ngí,	PRON	_	_	_	_	_	gloss=they_two
+9	‘Ngà	‘ngà	PRON	_	_	_	punct	_	gloss=me|PunctSide=Ini|PunctType=Quot
+10	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+11	vshø̀m	vshø̀m	NUM	_	_	12	nummod	_	gloss=three|NumType=Card
+12	ni	ni	NOUN	_	_	_	pobj	_	gloss=days|Number=Plur
+13	mèpvng	mèpvng	ADP	_	_	_	_	_	gloss=after
+14	vrá	vrá	ADV	_	_	_	_	_	gloss=again
+15	zūn	zūn	VERB	_	_	_	ccomp	_	gloss=rise|VerbForm=Inf
+16	longe,	longe,	AUX	_	_	_	_	_	gloss=ASSERT
+17	wa	wa	ADV	_	_	_	_	_	gloss=only
+18	kà	kà	VERB	_	_	_	_	_	gloss=spoke
+19	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+20	nøngmaqí	nøngmaqí	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+21	dvdv̄m	dvdv̄m	VERB	_	_	_	_	_	gloss=remember
+22	rǿn	rǿn	VERB	_	_	_	_	_	gloss=recall
+23	lóngshà.	lóngshà.	SCONJ	_	_	_	mark	_	gloss=little
+
+# sent_id = 41006007
+# ref_id = Mark 6:7
+# eng_text = He called to himself the twelve , and began to send them out two by two ; and he gave them authority over the unclean spirits .
+# raw_text = Yesuí nø tiqcé vní pè svng Ang yv́ng goa:tnà dá:ngí, vní gǿ vní gǿ dvzá:ròe. Mvmv́ng cáng kaq lúng dv́nglv́m vmíng vkv́ng gø A:ngí angmaq svng zíòe.
+1	Yesuí	yesuí	PROPN	_	_	_	_	_	gloss=Jesus
+2	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+3	tiqcé	tiqcé	NUM	_	_	_	nummod	_	gloss=twelve|NumType=Card
+4	vní	vní	NUM	_	_	_	pobj	_	gloss=two|NumType=Card
+5	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+6	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+7	Ang	ang	PRON	_	_	_	_	_	gloss=he/she
+8	yv́ng	yv́ng	ADP	_	_	_	aux	_	gloss=LOC
+9	goa:tnà	goa:tnà	ADV	_	_	_	advmod	_	gloss=together
+10	dá:ngí,	dá:ngí,	VERB	_	_	_	_	_	gloss=seek
+11	vní	vní	NUM	_	_	_	pobj	_	gloss=two|NumType=Card
+12	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+13	vní	vní	NUM	_	_	_	pobj	_	gloss=two|NumType=Card
+14	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+15	dvzá:ròe.	dvzá:ròe.	VERB	_	_	_	_	_	gloss=sent
+16	Mvmv́ng	mvmv́ng	NOUN	_	_	_	dobj	_	gloss=spirits|Number=Plur
+17	cáng	cáng	VERB	_	_	_	_	_	gloss=called
+18	kaq	kaq	ADP	_	_	_	_	_	gloss=to
+19	lúng	lúng	NOUN	_	_	_	dobj	_	gloss=spirits|Number=Plur
+20	dv́nglv́m	dv́nglv́m	NUM	_	_	_	_	_	gloss=twelve
+21	vmíng	vmíng	NOUN	_	_	_	dobj	_	gloss=authority|Number=Sing
+22	vkv́ng	vkv́ng	NOUN	_	_	_	dobj	_	gloss=authority|Number=Sing
+23	gø	gø	ADV	_	_	_	_	_	gloss=also
+24	A:ngí	a:ngí	PRON	_	_	_	_	_	gloss=they_two
+25	angmaq	angmaq	PRON	_	_	_	dative	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+26	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+27	zíòe.	zíòe.	VERB	_	_	_	_	_	gloss=gave
+
+# sent_id = 41006043
+# ref_id = Mark 6:43
+# eng_text = They took up twelve baskets full of broken pieces and also of the fish .
+# raw_text = Angmaqí zidòng nvng ngāsha vché bǿà rì rvku:lò nìnø tiqcé vní jv̄ng rvkul lún bǿà.
+1	Angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+2	zidòng	zidòng	NOUN	_	_	_	pobj	_	gloss=bread|Number=Sing
+3	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+4	ngāsha	ngāsha	NOUN	_	_	_	_	_	gloss=fish_meat
+5	vché	vché	NOUN	_	_	_	_	_	gloss=broken_pieces
+6	bǿà	bǿà	ADV	_	_	_	_	_	gloss=already
+7	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+8	rvku:lò	rvku:lò	VERB	_	_	_	_	_	gloss=gathered
+9	nìnø	nìnø	SCONJ	_	_	_	_	_	gloss=if
+10	tiqcé	tiqcé	NUM	_	_	_	nummod	_	gloss=twelve|NumType=Card
+11	vní	vní	NUM	_	_	_	_	_	gloss=two
+12	jv̄ng	jv̄ng	NOUN	_	_	2	compound	_	gloss=leftover|Number=Sing
+13	rvkul	rvkul	VERB	_	_	_	_	_	gloss=took_up
+14	lún	lún	VERB	_	_	_	_	_	gloss=ise
+15	bǿà.	bǿà.	ADV	_	_	_	_	_	gloss=already
+
+# sent_id = 41008008
+# ref_id = Mark 8:8
+# eng_text = They ate , and were filled . They took up seven baskets of broken pieces that were left over .
+# raw_text = Wekvt angmaqí á:mò nø vgàá:mì. Vchéò rì nø angmaqí shvngøt jvng rvku:lòe.
+1	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+2	angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+3	á:mò	á:mò	NOUN	_	_	_	compound	_	gloss=leftover|Number=Sing
+4	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+5	vgàá:mì.	vgàá:mì.	VERB	_	_	_	_	_	gloss=were_filled
+6	Vchéò	vchéò	VERB	_	_	_	_	_	gloss=that_were_left_over
+7	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+8	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+9	angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+10	shvngøt	shvngøt	NUM	_	_	_	nummod	_	gloss=seven|NumType=Card
+11	jvng	jvng	NOUN	_	_	_	_	_	gloss=baskets
+12	rvku:lòe.	rvku:lòe.	VERB	_	_	_	_	_	gloss=took_up
+
+# sent_id = 41010037
+# ref_id = Mark 10:37
+# eng_text = They said to him , " Grant to us that we may sit , one at your right hand , and one at your left hand , in your glory . "
+# raw_text = Angní na:mí Ang svng, “Nà ngø̀rdvgùng móngdàn vdòng koqkv́m rúngtv̀ng taq èrung long ke, ngànínvm svng Nà vbàng pa tiq pè, vgwé pa tiq pè rúng dezv́rshà,” a:lòe.
+1	Angní	angní	PRON	_	_	_	_	_	gloss=they_two
+2	na:mí	na:mí	PRON	_	_	_	_	_	gloss=your
+3	Ang	ang	PRON	_	_	_	_	_	gloss=he/she
+4	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+5	“Nà	“nà	PRON	_	_	_	_	_	gloss=ear
+6	ngø̀rdvgùng	ngø̀rdvgùng	NOUN	_	_	_	_	_	gloss=glory
+7	móngdàn	móngdàn	PROPN	_	_	_	_	_	gloss=Kingdom
+8	vdòng	vdòng	ADP	_	_	_	_	_	gloss=inside
+9	koqkv́m	koqkv́m	NOUN	_	_	_	_	_	gloss=king
+10	rúngtv̀ng	rúngtv̀ng	NOUN	_	_	11	pobj	_	gloss=throne|Number=Sing
+11	taq	taq	ADP	_	_	_	prep	_	gloss=on
+12	èrung	èrung	VERB	_	_	_	_	_	gloss=sit
+13	long	long	PART	_	_	_	_	_	gloss=in_position
+14	ke,	ke,	VERB	_	_	_	_	_	gloss=bite
+15	ngànínvm	ngànínvm	PRON	_	_	_	_	_	gloss=to_the_two_of_us
+16	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+17	Nà	nà	PRON	_	_	22	poss	_	gloss=ear|Person=2|Poss=Yes|PronType=Prs
+18	vbàng	vbàng	NOUN	_	_	11	pobj	_	gloss=right|Number=Sing
+19	pa	pa	NOUN	_	_	_	pobj	_	gloss=places|Number=Plur
+20	tiq	tiq	NUM	_	_	26	npadvmod	_	gloss=one|NumType=Card
+21	pè,	pè,	NOUN	_	_	_	_	_	gloss=father_/_CLF
+22	vgwé	vgwé	NOUN	_	_	11	pobj	_	gloss=left|Number=Sing
+23	pa	pa	NOUN	_	_	_	pobj	_	gloss=places|Number=Plur
+24	tiq	tiq	NUM	_	_	26	npadvmod	_	gloss=one|NumType=Card
+25	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+26	rúng	rúng	VERB	_	_	_	xcomp	_	gloss=sit|VerbForm=Inf
+27	dezv́rshà,”	dezv́rshà,”	VERB	_	_	_	_	_	gloss=grant
+28	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 41012006
+# ref_id = Mark 12:6
+# eng_text = Therefore he had yet one , a beloved son , he sent him last to them , saying , ' They will respect my son . '
+# raw_text = Wemèpvng ang vtvngshaq shóngshi we angcè tiq pè wa v́laò we, 'Ngàcè pè svng nø angmaqí da vpǿ dáòni,' wa dvdā:mò nø, shvngbe lv̀ngdø̀m nø wepè gø angmaq yv́ng svng dvzá:ròe.
+1	Wemèpvng	wemèpvng	SCONJ	_	_	_	_	_	gloss=therefore
+2	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+3	vtvngshaq	vtvngshaq	ADJ	_	_	_	_	_	gloss=beloved
+4	shóngshi	shóngshi	ADJ	_	_	_	_	_	gloss=beloved
+5	we	we	PART	_	_	_	_	_	gloss=that
+6	angcè	angcè	NOUN	_	_	_	_	_	gloss=children
+7	tiq	tiq	NUM	_	_	_	nummod	_	gloss=one|NumType=Card
+8	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+9	wa	wa	ADV	_	_	_	_	_	gloss=only
+10	v́laò	v́laò	VERB	_	_	_	_	_	gloss=he_had
+11	we,	we,	PART	_	_	_	_	_	gloss=that
+12	'Ngàcè	'ngàcè	unk	_	_	_	_	_	_
+13	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+14	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+15	nø	nø	PART	_	_	31	punct	_	gloss=TOP|PunctType=Peri
+16	angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+17	da	da	VERB	_	_	_	_	_	gloss=welcome
+18	vpǿ	vpǿ	VERB	_	_	_	_	_	gloss=respect
+19	dáòni,'	dáòni,'	AUX	_	_	_	_	_	gloss=will
+20	wa	wa	ADV	_	_	_	_	_	gloss=only
+21	dvdā:mò	dvdā:mò	VERB	_	_	31	advcl	_	gloss=thinking|Aspect=Prog|Tense=Pres|VerbForm=Part
+22	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+23	shvngbe	shvngbe	DET	_	_	_	_	_	gloss=all
+24	lv̀ngdø̀m	lv̀ngdø̀m	ADV	_	_	_	_	_	gloss=last
+25	nø	nø	PART	_	_	31	punct	_	gloss=TOP|PunctType=Peri
+26	wepè	wepè	PRON	_	_	_	advmod	_	gloss=that_man
+27	gø	gø	ADV	_	_	_	_	_	gloss=also
+28	angmaq	angmaq	PRON	_	_	_	_	_	gloss=them
+29	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+30	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+31	dvzá:ròe.	dvzá:ròe.	VERB	_	_	0	root	_	gloss=sent|Tense=Past|VerbForm=Fin
+
+# sent_id = 41012020
+# ref_id = Mark 12:20
+# eng_text = There were seven brothers . The first took a wife , and dying left no children .
+# raw_text = Vzv̀ng dvgvp angnøngnvm shvngøt pè v̄le. Vlat pè nø zvmì lushi dá:ngí, angcè màdá shìá:mì.
+1	Vzv̀ng	vzv̀ng	ADV	_	_	0	root	_	gloss=before|VerbForm=Inf
+2	dvgvp	dvgvp	ADP	_	_	_	_	_	gloss=about
+3	angnøngnvm	angnøngnvm	NOUN	_	_	_	_	_	gloss=among_the_brothers
+4	shvngøt	shvngøt	NUM	_	_	_	nummod	_	gloss=seven|NumType=Card
+5	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+6	v̄le.	v̄le.	VERB	_	_	_	_	_	gloss=bring
+7	Vlat	vlat	NOUN	_	_	_	_	_	gloss=first-born
+8	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+9	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+10	zvmì	zvmì	VERB	_	_	_	_	_	gloss=took_a_wife
+11	lushi	lushi	VERB	_	_	0	root	_	gloss=suppose|VerbForm=Inf
+12	dá:ngí,	dá:ngí,	VERB	_	_	_	_	_	gloss=seek
+13	angcè	angcè	NOUN	_	_	_	_	_	gloss=children
+14	màdá	màdá	VERB	_	_	_	_	_	gloss=left_no
+15	shìá:mì.	shìá:mì.	VERB	_	_	_	_	_	gloss=dying
+
+# sent_id = 41013002
+# ref_id = Mark 13:2
+# eng_text = Jesus said to him , " Do you see these great buildings ? There will not be left here one stone on another , which will not be thrown down . "
+# raw_text = Yesuí ang svng, “Tø̀ngnø yari svng namaqí èyv̀ngnøng we mø̀í ma? Ya yv́ng tiqchv̀ng mvdv̀m tiqchv̀ng vrv̄ng we lóngrì nø, màrǿlshaq nø tiqchv̀ng gø màdv̄ngvm,” a:lòe.
+1	Yesuí	yesuí	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+2	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+3	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+4	“Tø̀ngnø	“tø̀ngnø	NOUN	_	_	_	_	_	gloss=Temple
+5	yari	yari	PRON	_	_	_	_	_	gloss=these
+6	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+7	namaqí	namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+8	èyv̀ngnøng	èyv̀ngnøng	VERB	_	_	_	_	_	gloss=see
+9	we	we	PART	_	_	_	_	_	gloss=that
+10	mø̀í	mø̀í	AUX	_	_	_	_	_	gloss=about_to
+11	ma?	ma?	PART	_	_	_	_	_	gloss=Q
+12	Ya	ya	DET	_	_	_	_	_	gloss=this
+13	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+14	tiqchv̀ng	tiqchv̀ng	NUM	_	_	_	_	_	gloss=one_item
+15	mvdv̀m	mvdv̀m	ADP	_	_	_	_	_	gloss=above
+16	tiqchv̀ng	tiqchv̀ng	NUM	_	_	_	_	_	gloss=one_item
+17	vrv̄ng	vrv̄ng	NOUN	_	_	_	nsubjpass	_	gloss=stone|Number=Sing
+18	we	we	PART	_	_	_	_	_	gloss=that
+19	lóngrì	lóngrì	PART	_	_	_	neg	_	gloss=Not|Polarity=Neg
+20	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+21	màrǿlshaq	màrǿlshaq	VERB	_	_	_	_	_	gloss=which_will_not_be_dismantled
+22	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+23	tiqchv̀ng	tiqchv̀ng	NUM	_	_	_	_	_	gloss=one_item
+24	gø	gø	ADV	_	_	_	_	_	gloss=also
+25	màdv̄ngvm,”	màdv̄ngvm,”	VERB	_	_	_	_	_	gloss=will_not_remain
+26	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 41014013
+# ref_id = Mark 14:13
+# eng_text = He sent two of his disciples , and said to them , " Go into the city , and there you will meet a man carrying a pitcher of water . Follow him ,
+# raw_text = Wekvt A:ngí coqcv́n vní pè dvzá:rò nø yadø a:lòe. “Wamà svng èdìv́mshi nø, vbachúng taq tì baqshi we vsvng tiq gǿ nàhǿm bǿshòe. Ang mèpvng ècv̀n bǿshò.
+1	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+2	A:ngí	a:ngí	PRON	_	_	_	_	_	gloss=they_two
+3	coqcv́n	coqcv́n	NOUN	_	_	_	pobj	_	gloss=disciple|Number=Plur
+4	vní	vní	NUM	_	_	_	dobj	_	gloss=two|NumType=Card
+5	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+6	dvzá:rò	dvzá:rò	VERB	_	_	_	_	_	gloss=sent
+7	nø	nø	PART	_	_	26	punct	_	gloss=TOP|PunctType=Peri
+8	yadø	yadø	ADV	_	_	_	_	_	gloss=like_this
+9	a:lòe.	a:lòe.	VERB	_	_	_	_	_	gloss=speak
+10	“Wamà	“wamà	NOUN	_	_	_	_	_	gloss=big_village
+11	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+12	èdìv́mshi	èdìv́mshi	unk	_	_	_	_	_	_
+13	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+14	vbachúng	vbachúng	unk	_	_	_	_	_	_
+15	taq	taq	ADP	_	_	_	_	_	gloss=on
+16	tì	tì	NOUN	_	_	_	pobj	_	gloss=water|Number=Sing
+17	baqshi	baqshi	unk	_	_	_	_	_	gloss=selfish
+18	we	we	PART	_	_	_	_	_	gloss=that
+19	vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+20	tiq	tiq	NUM	_	_	_	_	_	gloss=one
+21	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+22	nàhǿm	nàhǿm	unk	_	_	_	_	_	gloss=cher
+23	bǿshòe.	bǿshòe.	unk	_	_	_	_	_	gloss=Untie
+24	Ang	ang	PRON	_	_	26	dobj	_	gloss=he/she|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+25	mèpvng	mèpvng	ADP	_	_	_	_	_	gloss=after
+26	ècv̀n	ècv̀n	VERB	_	_	0	root	_	gloss=Follow|VerbForm=Inf
+27	bǿshò.	bǿshò.	unk	_	_	_	_	_	_
+
+# sent_id = 41014047
+# ref_id = Mark 14:47
+# eng_text = But a certain one of those who stood by drew his sword , and struck the servant of the high priest , and cut off his ear .
+# raw_text = Iwe, shvnvng yv́ng rip we tiq pèí nø, shv̀m rut shà:lò nø shvrúngshú vgo pèò vshuq tiq pè svng tiqdv̀m vtuq bǿà nìnø, ang vnà tiqgø̀m tøq vja sv́nga bǿà.
+1	Iwe,	iwe,	ADV	_	_	_	_	_	gloss=be
+2	shvnvng	shvnvng	PREP	_	_	_	_	_	gloss=near
+3	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+4	rip	rip	VERB	_	_	_	_	_	gloss=standing
+5	we	we	PART	_	_	_	_	_	gloss=that
+6	tiq	tiq	NUM	_	_	15	nsubj	_	gloss=one|NumType=Card
+7	pèí	pèí	NOUN	_	_	15	conj	_	gloss=CLF|Tense=Past|VerbForm=Fin
+8	nø,	nø,	PART	_	_	15	cc	_	gloss=TOP|ConjType=Cmp
+9	shv̀m	shv̀m	NOUN	_	_	15	dobj	_	gloss=sword|Number=Sing
+10	rut	rut	unk	_	_	_	_	_	_
+11	shà:lò	shà:lò	unk	_	_	_	_	_	gloss=priest’s
+12	nø	nø	PART	_	_	15	punct	_	gloss=TOP|PunctType=Peri
+13	shvrúngshú	shvrúngshú	NOUN	_	_	_	_	_	gloss=Priest
+14	vgo	vgo	NOUN	_	_	_	_	_	gloss=head
+15	pèò	pèò	VERB	_	_	0	root	_	gloss=pulled|Tense=Past|VerbForm=Fin
+16	vshuq	vshuq	NOUN	_	_	_	_	_	gloss=slave
+17	tiq	tiq	NUM	_	_	15	nsubj	_	gloss=one|NumType=Card
+18	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+19	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+20	tiqdv̀m	tiqdv̀m	NOUN	_	_	_	_	_	gloss=one_sword
+21	vtuq	vtuq	VERB	_	_	_	_	_	gloss=drew
+22	bǿà	bǿà	ADV	_	_	_	_	_	gloss=already
+23	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+24	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+25	vnà	vnà	NOUN	_	_	29	dobj	_	gloss=ear|Number=Sing
+26	tiqgø̀m	tiqgø̀m	NUM	_	_	_	_	_	gloss=one_person
+27	tøq	tøq	VERB	_	_	7	conj	_	gloss=slashing|Aspect=Prog|Tense=Pres|VerbForm=Part
+28	vja	vja	unk	_	_	_	_	_	gloss=ars
+29	sv́nga	sv́nga	VERB	_	_	7	conj	_	gloss=slashing|Aspect=Prog|Tense=Pres|VerbForm=Part
+30	bǿà.	bǿà.	ADV	_	_	29	prt	_	gloss=already
+
+# sent_id = 42002046
+# ref_id = Luke 2:46
+# eng_text = It happened , after three days they found him in the temple , sitting in the midst of the teachers , both listening to them , and asking them questions .
+# raw_text = Vshø̀m ni mèpvng wa, noqngø̀m tø̀ngnø vdòngø̄ Ang nø shvngøtshúrì dvhø̀ø̄ rūng nø, angmaq kà gø tá mā:nò nø, angmaq svng røt gø røt mā:nò nø v̄l dā we, angníí lá lún bǿà.
+1	Vshø̀m	vshø̀m	NUM	_	_	_	_	_	gloss=three
+2	ni	ni	NOUN	_	_	_	npadvmod	_	gloss=days|Number=Plur
+3	mèpvng	mèpvng	ADP	_	_	_	_	_	gloss=after
+4	wa,	wa,	ADV	_	_	_	_	_	gloss=only
+5	noqngø̀m	noqngø̀m	NOUN	_	_	_	_	_	gloss=church
+6	tø̀ngnø	tø̀ngnø	NOUN	_	_	_	pobj	_	gloss=Temple|Number=Sing
+7	vdòngø̄	vdòngø̄	unk	_	_	_	_	_	gloss=rock
+8	Ang	ang	PRON	_	_	_	dobj	_	gloss=he/she|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+9	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+10	shvngøtshúrì	shvngøtshúrì	unk	_	_	_	_	_	gloss=stri
+11	dvhø̀ø̄	dvhø̀ø̄	PREP	_	_	_	_	_	gloss=between
+12	rūng	rūng	VERB	_	_	_	advcl	_	gloss=sitting|Aspect=Prog|Tense=Pres|VerbForm=Part
+13	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+14	angmaq	angmaq	PRON	_	_	_	pobj	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+15	kà	kà	VERB	_	_	_	_	_	gloss=spoke
+16	gø	gø	ADV	_	_	_	_	_	gloss=also
+17	tá	tá	VERB	_	_	_	_	_	gloss=heard
+18	mā:nò	mā:nò	unk	_	_	_	_	_	gloss=ds
+19	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+20	angmaq	angmaq	PRON	_	_	_	pobj	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+21	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+22	røt	røt	unk	_	_	_	_	_	gloss=ask
+23	gø	gø	ADV	_	_	_	_	_	gloss=also
+24	røt	røt	unk	_	_	_	_	_	gloss=ask
+25	mā:nò	mā:nò	unk	_	_	_	_	_	gloss=ds
+26	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+27	v̄l	v̄l	VERB	_	_	_	_	_	gloss=exist
+28	dā	dā	unk	_	_	_	_	_	gloss=refer
+29	we,	we,	PART	_	_	_	_	_	gloss=that
+30	angníí	angníí	unk	_	_	_	_	_	gloss=ali
+31	lá	lá	VERB	_	_	_	_	_	gloss=left_behind
+32	lún	lún	VERB	_	_	_	_	_	gloss=ise
+33	bǿà.	bǿà.	ADV	_	_	_	_	_	gloss=already
+
+# sent_id = 42008022
+# ref_id = Luke 8:22
+# eng_text = Now it happened on one of those days , that he entered into a boat , himself and his disciples , and he said to them , " Let's go over to the other side of the lake . " So they launched out .
+# raw_text = Wemèpvng tiq ni taq, Yesuí Ang coqcv́nrì svng, “Tìnúng kupa svng nøngmaq léshàì,” a:lò nø shø̀ taq angmaq rvpshiá:mì.
+1	Wemèpvng	wemèpvng	SCONJ	_	_	_	_	_	gloss=therefore
+2	tiq	tiq	NUM	_	_	_	_	_	gloss=one
+3	ni	ni	NOUN	_	_	_	_	_	gloss=days
+4	taq,	taq,	ADP	_	_	_	_	_	gloss=on
+5	Yesuí	yesuí	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+6	Ang	ang	PRON	_	_	_	_	_	gloss=he/she
+7	coqcv́nrì	coqcv́nrì	NOUN	_	_	_	pobj	_	gloss=disciples|Number=Plur
+8	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+9	“Tìnúng	“tìnúng	NOUN	_	_	_	_	_	gloss=sea
+10	kupa	kupa	NOUN	_	_	_	pobj	_	gloss=lake|Number=Sing
+11	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+12	nøngmaq	nøngmaq	PRON	_	_	_	_	_	gloss=us
+13	léshàì,”	léshàì,”	unk	_	_	_	_	_	_
+14	a:lò	a:lò	unk	_	_	_	_	_	gloss=ner
+15	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+16	shø̀	shø̀	unk	_	_	_	_	_	gloss=warming
+17	taq	taq	ADP	_	_	_	_	_	gloss=on
+18	angmaq	angmaq	PRON	_	_	_	_	_	gloss=them
+19	rvpshiá:mì.	rvpshiá:mì.	unk	_	_	_	_	_	_
+
+# sent_id = 42009013
+# ref_id = Luke 9:13
+# eng_text = But he said to them , " You give them something to eat . " They said , " We have no more than five loaves and two fish , unless we should go and buy food for all these people . "
+# raw_text = Yesuí coqcv́nrì svng, “Namaqí angmaq svng shèv́mnøng lè,” a:lòe. Wekvt angmaqí nø, “Vsvng yadv́ngte shvngbe dvpvt v́mlv́m mvwv̄ná:mì kèní nø, yayv́ng nø zidòng pungwà chv̀ng nvng ngā vní go wa v̄le,” a:- lòe.
+1	Yesuí	yesuí	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+2	coqcv́nrì	coqcv́nrì	NOUN	_	_	_	_	_	gloss=disciples
+3	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+4	“Namaqí	“namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+5	angmaq	angmaq	PRON	_	_	_	dobj	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+6	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+7	shèv́mnøng	shèv́mnøng	unk	_	_	_	_	_	_
+8	lè,”	lè,”	VERB	_	_	_	conj	_	gloss=buy|VerbForm=Inf
+9	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+10	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+11	angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+12	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+13	“Vsvng	“vsvng	NOUN	_	_	_	_	_	gloss=person
+14	yadv́ngte	yadv́ngte	unk	_	_	_	_	_	gloss=Step
+15	shvngbe	shvngbe	DET	_	_	_	_	_	gloss=all
+16	dvpvt	dvpvt	ADP	_	_	8	prep	_	gloss=for
+17	v́mlv́m	v́mlv́m	unk	_	_	_	_	_	gloss=eat
+18	mvwv̄ná:mì	mvwv̄ná:mì	unk	_	_	_	_	_	_
+19	kèní	kèní	ADP	_	_	_	_	_	gloss=from
+20	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+21	yayv́ng	yayv́ng	unk	_	_	_	_	_	gloss=here
+22	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+23	zidòng	zidòng	NOUN	_	_	_	pobj	_	gloss=bread|Number=Sing
+24	pungwà	pungwà	NUM	_	_	31	nummod	_	gloss=five|NumType=Card
+25	chv̀ng	chv̀ng	NOUN	_	_	_	dobj	_	gloss=loaves|Number=Plur
+26	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+27	ngā	ngā	NOUN	_	_	31	conj	_	gloss=fish|Number=Sing
+28	vní	vní	NUM	_	_	29	nummod	_	gloss=two|NumType=Card
+29	go	go	NOUN	_	_	31	conj	_	gloss=fish|Number=Sing
+30	wa	wa	ADV	_	_	_	_	_	gloss=only
+31	v̄le,”	v̄le,”	VERB	_	_	_	dobj	_	gloss=bring|Number=Plur
+32	a:-	a:-	unk	_	_	_	_	_	gloss=Master
+33	lòe.	lòe.	ADJ	_	_	_	amod	_	gloss=whole|Degree=Pos
+
+# sent_id = 42009032
+# ref_id = Luke 9:32
+# eng_text = Now Peter and those who were with him were heavy with sleep , but when they were fully awake , they saw his glory , and the two men who stood with him .
+# raw_text = Piter nvng ang rv̀mnvng pèní nø yøpyǿ vngø̄mshi yv́ng kèní pán vshat ráì nìnø, Yesu nø brìmbrìm shór we nvng Ang ó rip we vsvng vní gǿ gø angmaqí yv̀ng bǿà.
+1	Piter	piter	PROPN	_	_	_	nsubj	_	gloss=Peter|Number=Sing
+2	nvng	nvng	ADP	_	_	23	prep	_	gloss=with
+3	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+4	rv̀mnvng	rv̀mnvng	VERB	_	_	30	advcl	_	gloss=woke|Tense=Past|VerbForm=Fin
+5	pèní	pèní	NOUN	_	_	_	_	_	gloss=two_men
+6	nø	nø	PART	_	_	30	punct	_	gloss=TOP|PunctType=Peri
+7	yøpyǿ	yøpyǿ	unk	_	_	_	_	_	_
+8	vngø̄mshi	vngø̄mshi	unk	_	_	_	_	_	_
+9	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+10	kèní	kèní	ADP	_	_	_	_	_	gloss=from
+11	pán	pán	VERB	_	_	_	_	_	gloss=alert
+12	vshat	vshat	VERB	_	_	_	_	_	gloss=be_alert
+13	ráì	ráì	AUX	_	_	_	_	_	gloss=PAST
+14	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+15	Yesu	yesu	PROPN	_	_	_	poss	_	gloss=Jesus|Number=Sing
+16	nø	nø	PART	_	_	30	punct	_	gloss=TOP|PunctType=Peri
+17	brìmbrìm	brìmbrìm	VERB	_	_	_	_	_	gloss=shining
+18	shór	shór	ADJ	_	_	_	_	_	gloss=bright
+19	we	we	PART	_	_	_	_	_	gloss=that
+20	nvng	nvng	ADP	_	_	23	prep	_	gloss=with
+21	Ang	ang	PRON	_	_	20	pobj	_	gloss=he/she|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+22	ó	ó	PART	_	_	_	_	_	gloss=yes
+23	rip	rip	VERB	_	_	_	acl	_	gloss=standing|Aspect=Prog|Tense=Pres|VerbForm=Part
+24	we	we	PART	_	_	_	_	_	gloss=that
+25	vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+26	vní	vní	NUM	_	_	_	nummod	_	gloss=two|NumType=Card
+27	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+28	gø	gø	ADV	_	_	_	_	_	gloss=also
+29	angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+30	yv̀ng	yv̀ng	VERB	_	_	0	root	_	gloss=saw|Tense=Past|VerbForm=Fin
+31	bǿà.	bǿà.	ADV	_	_	_	_	_	gloss=already
+
+# sent_id = 42015004
+# ref_id = Luke 15:4
+# eng_text = " Which of you men , if you had one hundred sheep , and lost one of them , wouldn't leave the ninety-nine in the wilderness , and go after the one that was lost , until he found it ?
+# raw_text = “Namaq dvhø̀ø̄ vsvng tiq gǿ nø vyv̀ng tiqyá vdá we tiq go lādv́ng vmvngv̄m nìnø, wá dvgø̀cé dvgø̀ gō nø zø̄mwàngø là:ngò dá:ngí, vmv́ngá:mì go svng lá lún høq mvláò we kagǿ v̄le ma?
+1	“Namaq	“namaq	PRON	_	_	_	_	_	gloss=you
+2	dvhø̀ø̄	dvhø̀ø̄	PREP	_	_	_	_	_	gloss=between
+3	vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+4	tiq	tiq	NUM	_	_	_	pobj	_	gloss=one|Number=Sing
+5	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+6	nø	nø	PART	_	_	_	_	_	gloss=TOP
+7	vyv̀ng	vyv̀ng	VERB	_	_	4	relcl	_	gloss=lost|Aspect=Perf|Tense=Past|VerbForm=Part
+8	tiqyá	tiqyá	NUM	_	_	_	nummod	_	gloss=hundred|NumType=Card
+9	vdá	vdá	VERB	_	_	_	_	_	gloss=have
+10	we	we	PART	_	_	24	nsubjpass	_	gloss=that|PronType=Rel
+11	tiq	tiq	NUM	_	_	_	pobj	_	gloss=one|Number=Sing
+12	go	go	NOUN	_	_	_	_	_	gloss=fish
+13	lādv́ng	lādv́ng	unk	_	_	_	_	_	_
+14	vmvngv̄m	vmvngv̄m	unk	_	_	_	_	_	_
+15	nìnø,	nìnø,	SCONJ	_	_	_	mark	_	gloss=if
+16	wá	wá	VERB	_	_	_	_	_	gloss=do
+17	dvgø̀cé	dvgø̀cé	NUM	_	_	_	_	_	gloss=ninety
+18	dvgø̀	dvgø̀	NUM	_	_	_	_	_	gloss=prepare
+19	gō	gō	unk	_	_	_	_	_	gloss=ving
+20	nø	nø	PART	_	_	_	_	_	gloss=TOP
+21	zø̄mwàngø	zø̄mwàngø	unk	_	_	_	_	_	_
+22	là:ngò	là:ngò	VERB	_	_	_	_	_	gloss=Won’t
+23	dá:ngí,	dá:ngí,	VERB	_	_	_	_	_	gloss=seek
+24	vmv́ngá:mì	vmv́ngá:mì	VERB	_	_	11	relcl	_	gloss=lost|Aspect=Perf|Tense=Past|VerbForm=Part
+25	go	go	NOUN	_	_	_	_	_	gloss=fish
+26	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+27	lá	lá	VERB	_	_	_	_	_	gloss=left_behind
+28	lún	lún	VERB	_	_	_	_	_	gloss=ise
+29	høq	høq	ADP	_	_	_	_	_	gloss=up_to
+30	mvláò	mvláò	unk	_	_	_	_	_	_
+31	we	we	PART	_	_	24	nsubjpass	_	gloss=that|PronType=Rel
+32	kagǿ	kagǿ	PRON	_	_	_	_	_	gloss=who
+33	v̄le	v̄le	VERB	_	_	_	_	_	gloss=bring
+34	ma?	ma?	PART	_	_	_	punct	_	gloss=Q|PunctType=Peri
+
+# sent_id = 42017004
+# ref_id = Luke 17:4
+# eng_text = If he sins against you seven times in the day , and seven times turns again , saying , ' I repent , ' you shall forgive him . "
+# raw_text = Tiq ni taq shvngøt kvt nàlévtnøng nø shvngøt kvt vwv́ngshi ra nø namaq svng, ‘Ngà nøt vwv́ngshø̀nge,’ wa rā ni nø, ang svng èchutnānøng,” a:lòe.
+1	Tiq	tiq	NUM	_	_	_	_	_	gloss=one
+2	ni	ni	NOUN	_	_	_	_	_	gloss=days
+3	taq	taq	ADP	_	_	_	_	_	gloss=on
+4	shvngøt	shvngøt	NUM	_	_	_	nummod	_	gloss=seven|NumType=Card
+5	kvt	kvt	NOUN	_	_	_	_	_	gloss=time
+6	nàlévtnøng	nàlévtnøng	unk	_	_	_	_	_	_
+7	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+8	shvngøt	shvngøt	NUM	_	_	_	nummod	_	gloss=seven|NumType=Card
+9	kvt	kvt	NOUN	_	_	_	_	_	gloss=time
+10	vwv́ngshi	vwv́ngshi	VERB	_	_	_	_	_	gloss=repent
+11	ra	ra	unk	_	_	_	_	_	gloss=th
+12	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+13	namaq	namaq	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+14	svng,	svng,	ADP	_	_	_	_	_	gloss=LOC
+15	‘Ngà	‘ngà	PRON	_	_	_	_	_	gloss=me
+16	nøt	nøt	unk	_	_	_	_	_	gloss=hearts
+17	vwv́ngshø̀nge,’	vwv́ngshø̀nge,’	VERB	_	_	_	_	_	gloss=repent
+18	wa	wa	ADV	_	_	_	_	_	gloss=only
+19	rā	rā	VERB	_	_	_	_	_	gloss=come
+20	ni	ni	NOUN	_	_	_	_	_	gloss=days
+21	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+22	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+23	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+24	èchutnānøng,”	èchutnānøng,”	VERB	_	_	_	_	_	gloss=forgive
+25	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 42017035
+# ref_id = Luke 17:35
+# eng_text = There will be two women grinding together . The one will be taken , and the other will be left . "
+# raw_text = Svmaré vní mè tiqdø loklv̄ng jøkngv̄m dvgvp, tiq mè svng vbūn bǿò nø tiq mè svng nø làng ráòe.
+1	Svmaré	svmaré	VERB	_	_	11	ccomp	_	gloss=grinding|Aspect=Prog|Tense=Pres|VerbForm=Part
+2	vní	vní	NUM	_	_	_	_	_	gloss=two
+3	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+4	tiqdø	tiqdø	ADV	_	_	_	_	_	gloss=together
+5	loklv̄ng	loklv̄ng	NOUN	_	_	_	pobj	_	gloss=mill|Number=Sing
+6	jøkngv̄m	jøkngv̄m	VERB	_	_	_	_	_	gloss=grinding
+7	dvgvp,	dvgvp,	ADP	_	_	_	_	_	gloss=about
+8	tiq	tiq	NUM	_	_	11	nsubjpass	_	gloss=one|PronType=Prs
+9	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+10	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+11	vbūn	vbūn	VERB	_	_	_	ccomp	_	gloss=taken|Aspect=Perf|Tense=Past|VerbForm=Part
+12	bǿò	bǿò	NOUN	_	_	_	pobj	_	gloss=mill|Number=Sing
+13	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+14	tiq	tiq	NUM	_	_	11	nsubjpass	_	gloss=one|PronType=Prs
+15	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+16	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+17	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+18	làng	làng	NUM	_	_	_	nummod	_	gloss=Two|NumType=Card
+19	ráòe.	ráòe.	VERB	_	_	11	ccomp	_	gloss=grinding|Aspect=Prog|Tense=Pres|VerbForm=Part
+
+# sent_id = 42020031
+# ref_id = Luke 20:31
+# eng_text = The third took her , and likewise the seven all left no children , and died .
+# raw_text = Vkwi: ní gø memà mè svng rvtø̄òe. Vrá, shvngøt pè shvngbeí gø rvtø̄ò we, wedøni cv̀mré màdáshaq shi yà:- ngì.
+1	Vkwi:	vkwi:	unk	_	_	_	_	_	_
+2	ní	ní	unk	_	_	_	_	_	gloss=e
+3	gø	gø	ADV	_	_	_	_	_	gloss=also
+4	memà	memà	NOUN	_	_	_	_	_	gloss=widow
+5	mè	mè	NOUN	_	_	_	_	_	gloss=woman
+6	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+7	rvtø̄òe.	rvtø̄òe.	unk	_	_	_	_	_	_
+8	Vrá,	vrá,	ADV	_	_	_	_	_	gloss=again
+9	shvngøt	shvngøt	NUM	_	_	_	pobj	_	gloss=seven|NumType=Card
+10	pè	pè	NOUN	_	_	_	nsubj	_	gloss=father_/_CLF
+11	shvngbeí	shvngbeí	DET	_	_	_	_	_	gloss=all
+12	gø	gø	ADV	_	_	_	_	_	gloss=also
+13	rvtø̄ò	rvtø̄ò	unk	_	_	_	_	_	_
+14	we,	we,	PART	_	_	_	_	_	gloss=that
+15	wedøni	wedøni	ADV	_	_	_	_	_	gloss=just_like_that
+16	cv̀mré	cv̀mré	unk	_	_	_	_	_	gloss=child
+17	màdáshaq	màdáshaq	unk	_	_	_	_	_	gloss=Last
+18	shi	shi	unk	_	_	_	_	_	gloss=already
+19	yà:-	yà:-	unk	_	_	_	_	_	gloss=our
+20	ngì.	ngì.	ADJ	_	_	_	_	_	gloss=fertile
+
+# sent_id = 42022050
+# ref_id = Luke 22:50
+# eng_text = A certain one of them struck the servant of the high priest , and cut off his right ear .
+# raw_text = Angmaq taqkèní tiq pèí nø shvrúngshú vgō pè vshuq pè svng tiq dv̀m vtuqò nìnø, ang vnà vbàngpā gø̀m tøq vjā sv́nga bǿà.
+1	Angmaq	angmaq	PRON	_	_	_	_	_	gloss=them
+2	taqkèní	taqkèní	ADP	_	_	_	_	_	gloss=by
+3	tiq	tiq	NUM	_	_	4	nsubj	_	gloss=one|NumType=Card
+4	pèí	pèí	NOUN	_	_	0	root	_	gloss=CLF|Tense=Past|VerbForm=Fin
+5	nø	nø	PART	_	_	4	punct	_	gloss=TOP|PunctType=Peri
+6	shvrúngshú	shvrúngshú	NOUN	_	_	_	_	_	gloss=Priest
+7	vgō	vgō	ADJ	_	_	_	_	_	gloss=high
+8	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+9	vshuq	vshuq	NOUN	_	_	_	_	_	gloss=slave
+10	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+11	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+12	tiq	tiq	NUM	_	_	4	nsubj	_	gloss=one|NumType=Card
+13	dv̀m	dv̀m	unk	_	_	_	_	_	gloss=ng
+14	vtuqò	vtuqò	VERB	_	_	_	_	_	gloss=cut
+15	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+16	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+17	vnà	vnà	NOUN	_	_	22	dobj	_	gloss=ear|Number=Sing
+18	vbàngpā	vbàngpā	ADJ	_	_	17	amod	_	gloss=right|Degree=Pos
+19	gø̀m	gø̀m	unk	_	_	_	_	_	gloss=rolled
+20	tøq	tøq	VERB	_	_	4	advcl	_	gloss=slashing|Aspect=Prog|Tense=Pres|VerbForm=Part
+21	vjā	vjā	NOUN	_	_	_	_	_	gloss=ear
+22	sv́nga	sv́nga	VERB	_	_	4	advcl	_	gloss=slashing|Aspect=Prog|Tense=Pres|VerbForm=Part
+23	bǿà.	bǿà.	ADV	_	_	22	prt	_	gloss=already
+
+# sent_id = 42024035
+# ref_id = Luke 24:35
+# eng_text = They related the things that happened along the way , and how he was recognized by them in the breaking of the bread .
+# raw_text = Wekvt angní lvngàí gø, tvrà rāmø kadødø í dárì rì nvng zidòng vmøtnāò la:ngí Yesu svng kadø mvshv́l bǿà rì angmaq svng dvtáòe.
+1	Wekvt	wekvt	ADV	_	_	23	advmod	_	gloss=then|PronType=Dem
+2	angní	angní	PRON	_	_	_	_	_	gloss=they_two
+3	lvngàí	lvngàí	ADP	_	_	_	_	_	gloss=with
+4	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+5	tvrà	tvrà	NOUN	_	_	_	_	_	gloss=way
+6	rāmø	rāmø	unk	_	_	_	_	_	gloss=ately
+7	kadødø	kadødø	unk	_	_	_	_	_	gloss=happened
+8	í	í	AUX	_	_	_	_	_	gloss=be
+9	dárì	dárì	NOUN	_	_	_	_	_	gloss=long_ago
+10	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+11	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+12	zidòng	zidòng	NOUN	_	_	_	dobj	_	gloss=bread|Number=Sing
+13	vmøtnāò	vmøtnāò	unk	_	_	_	_	_	_
+14	la:ngí	la:ngí	unk	_	_	_	_	_	gloss=Haven’t
+15	Yesu	yesu	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+16	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+17	kadø	kadø	ADV	_	_	_	_	_	gloss=where
+18	mvshv́l	mvshv́l	unk	_	_	_	_	_	gloss=intently
+19	bǿà	bǿà	ADV	_	_	_	aux	_	gloss=already|Tense=Past|VerbForm=Fin
+20	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+21	angmaq	angmaq	PRON	_	_	_	pobj	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+22	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+23	dvtáòe.	dvtáòe.	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+
+# sent_id = 43002019
+# ref_id = John 2:19
+# eng_text = Jesus answered them , " Destroy this temple , and in three days I will raise it up . "
+# raw_text = Yesuí angmaq svng, “Shànshér tø̀ngnø yachø̀m ècatnøng; vshø̀m ni taq rá Ngàí shvrip lóngòe,” a:lòe.
+1	Yesuí	yesuí	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+2	angmaq	angmaq	PRON	_	_	_	_	_	gloss=them
+3	svng,	svng,	ADP	_	_	_	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+4	“Shànshér	“shànshér	NOUN	_	_	_	_	_	gloss=holy
+5	tø̀ngnø	tø̀ngnø	NOUN	_	_	_	_	_	gloss=Temple
+6	yachø̀m	yachø̀m	unk	_	_	_	_	_	gloss=emple
+7	ècatnøng;	ècatnøng;	VERB	_	_	_	_	_	gloss=destroy
+8	vshø̀m	vshø̀m	NUM	_	_	9	nummod	_	gloss=three|NumType=Card
+9	ni	ni	NOUN	_	_	_	pobj	_	gloss=days|Number=Plur
+10	taq	taq	ADP	_	_	_	_	_	gloss=on
+11	rá	rá	ADV	_	_	_	_	_	gloss=again
+12	Ngàí	ngàí	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+13	shvrip	shvrip	unk	_	_	_	_	_	gloss=val
+14	lóngòe,”	lóngòe,”	unk	_	_	_	_	_	gloss=emple
+15	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 43006019
+# ref_id = John 6:19
+# eng_text = When therefore they had rowed about twenty-five or thirty stadia , they saw Jesus walking on the sea , and drawing near to the boat ; and they were afraid .
+# raw_text = Angmaq nø ming vshø̀m vbì dv̀m dv́ngte rvpshi bǿì dvgvp, Yesu nø tìnúng mvdv̀mdv̀m di nø, kùngshí gø̀m shvnvngø tvp níshì ráì we svng angmaqí yv̀ng bǿà nìnø shérvkaq svre lú:ngì.
+1	Angmaq	angmaq	PRON	_	_	29	nsubjpass	_	gloss=them|Case=Nom|Number=Plur|Person=3|PronType=Prs
+2	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+3	ming	ming	unk	_	_	_	_	_	_
+4	vshø̀m	vshø̀m	NUM	_	_	_	nummod	_	gloss=three|NumType=Card
+5	vbì	vbì	NUM	_	_	4	conj	_	gloss=four|NumType=Card
+6	dv̀m	dv̀m	unk	_	_	_	_	_	gloss=ng
+7	dv́ngte	dv́ngte	SCONJ	_	_	_	_	_	gloss=as_much_as
+8	rvpshi	rvpshi	unk	_	_	_	_	_	gloss=iles
+9	bǿì	bǿì	unk	_	_	_	_	_	gloss=realized
+10	dvgvp,	dvgvp,	ADP	_	_	_	_	_	gloss=about
+11	Yesu	yesu	PROPN	_	_	15	nsubj	_	gloss=Jesus|Number=Sing
+12	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+13	tìnúng	tìnúng	NOUN	_	_	_	_	_	gloss=sea
+14	mvdv̀mdv̀m	mvdv̀mdv̀m	VERB	_	_	26	ccomp	_	gloss=walking|Aspect=Prog|Tense=Pres|VerbForm=Part
+15	di	di	VERB	_	_	26	ccomp	_	gloss=go|Aspect=Prog|Tense=Pres|VerbForm=Part
+16	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+17	kùngshí	kùngshí	NOUN	_	_	_	pobj	_	gloss=boat|Number=Sing
+18	gø̀m	gø̀m	unk	_	_	_	_	_	gloss=rolled
+19	shvnvngø	shvnvngø	unk	_	_	_	_	_	gloss=beside
+20	tvp	tvp	VERB	_	_	_	_	_	gloss=catch
+21	níshì	níshì	VERB	_	_	_	_	_	gloss=coming_closer
+22	ráì	ráì	AUX	_	_	_	_	_	gloss=PAST
+23	we	we	PART	_	_	_	_	_	gloss=that
+24	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+25	angmaqí	angmaqí	PRON	_	_	_	_	_	gloss=they
+26	yv̀ng	yv̀ng	VERB	_	_	_	advcl	_	gloss=saw|Tense=Past|VerbForm=Fin
+27	bǿà	bǿà	ADV	_	_	_	aux	_	gloss=already|Tense=Past|VerbForm=Fin
+28	nìnø	nìnø	SCONJ	_	_	_	_	_	gloss=if
+29	shérvkaq	shérvkaq	VERB	_	_	0	root	_	gloss=terrified|Aspect=Perf|Tense=Past|VerbForm=Part
+30	svre	svre	ADJ	_	_	_	_	_	gloss=afraid
+31	lú:ngì.	lú:ngì.	AUX	_	_	_	_	_	gloss=PAST
+
+# sent_id = 43011009
+# ref_id = John 11:9
+# eng_text = Jesus answered , " Aren't there twelve hours of daylight ? If a man walks in the day , he doesn't stumble , because he sees the light of this world .
+# raw_text = Yesuí vtá:nò nø, Tiqni taq tiqcé vní nari vl we mø̀í ma? Vsvng nø vyá:ngí tvrà di nìnø, rvgaq gálong taqkèní yvngshi rvt, ang màtøpshìvm.
+1	Yesuí	yesuí	PROPN	_	_	2	nsubj	_	gloss=Jesus|Number=Sing
+2	vtá:nò	vtá:nò	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+3	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+4	Tiqni	tiqni	NOUN	_	_	_	_	_	gloss=afternoon
+5	taq	taq	ADP	_	_	_	_	_	gloss=on
+6	tiqcé	tiqcé	NUM	_	_	_	nummod	_	gloss=twelve|NumType=Card
+7	vní	vní	NUM	_	_	_	_	_	gloss=two
+8	nari	nari	NOUN	_	_	_	_	_	gloss=CLF
+9	vl	vl	VERB	_	_	_	_	_	gloss=were
+10	we	we	PART	_	_	_	_	_	gloss=that
+11	mø̀í	mø̀í	AUX	_	_	_	_	_	gloss=about_to
+12	ma?	ma?	PART	_	_	_	_	_	gloss=Q
+13	Vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+14	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+15	vyá:ngí	vyá:ngí	unk	_	_	_	_	_	_
+16	tvrà	tvrà	NOUN	_	_	_	_	_	gloss=way
+17	di	di	VERB	_	_	_	_	_	gloss=go
+18	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+19	rvgaq	rvgaq	NOUN	_	_	_	_	_	gloss=earth
+20	gálong	gálong	NOUN	_	_	_	dobj	_	gloss=light|Number=Sing
+21	taqkèní	taqkèní	ADP	_	_	_	_	_	gloss=by
+22	yvngshi	yvngshi	NOUN	_	_	_	dobj	_	gloss=light|Number=Sing
+23	rvt,	rvt,	SCONJ	_	_	_	_	_	gloss=because
+24	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+25	màtøpshìvm.	màtøpshìvm.	unk	_	_	_	_	_	_
+
+# sent_id = 43018039
+# ref_id = John 18:39
+# eng_text = But you have a custom , that I should release to you one at the Passover . Therefore do you desire that I release to you the King of the Jews ? "
+# raw_text = Iwe Shvle bóy rvtø̀ taq ngàí namaq svng tiq gǿ shvlángālv́m vtóng èv́lanøng dø ngàí namaq svng Yuda vsvng rì Koqkv́m yapè shvlángàì we svng èshòngnøng ma?” a:lòe.
+1	Iwe	iwe	ADV	_	_	_	_	_	gloss=be
+2	Shvle	shvle	PROPN	_	_	_	pobj	_	gloss=Passover|Number=Sing
+3	bóy	bóy	NOUN	_	_	_	_	_	gloss=festival
+4	rvtø̀	rvtø̀	unk	_	_	_	_	_	gloss=time
+5	taq	taq	ADP	_	_	_	_	_	gloss=on
+6	ngàí	ngàí	PRON	_	_	_	_	_	gloss=I
+7	namaq	namaq	PRON	_	_	14	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+8	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+9	tiq	tiq	NUM	_	_	_	nummod	_	gloss=one|NumType=Card
+10	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+11	shvlángālv́m	shvlángālv́m	unk	_	_	_	_	_	_
+12	vtóng	vtóng	unk	_	_	_	_	_	gloss=cised
+13	èv́lanøng	èv́lanøng	unk	_	_	_	_	_	gloss=slaves
+14	dø	dø	ADP	_	_	0	root	_	gloss=like|VerbForm=Inf
+15	ngàí	ngàí	PRON	_	_	_	_	_	gloss=I
+16	namaq	namaq	PRON	_	_	14	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+17	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+18	Yuda	yuda	NOUN	_	_	_	_	_	gloss=Jews
+19	vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+20	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+21	Koqkv́m	koqkv́m	NOUN	_	_	_	dobj	_	gloss=king|Number=Sing
+22	yapè	yapè	unk	_	_	_	_	_	gloss=ents
+23	shvlángàì	shvlángàì	unk	_	_	_	_	_	_
+24	we	we	PART	_	_	_	_	_	gloss=that
+25	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+26	èshòngnøng	èshòngnøng	unk	_	_	_	_	_	gloss=loves
+27	ma?”	ma?”	PART	_	_	14	punct	_	gloss=Q|PunctType=Peri
+28	a:lòe.	a:lòe.	VERB	_	_	14	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 43020012
+# ref_id = John 20:12
+# eng_text = and she saw two angels in white sitting , one at the head , and one at the feet , where the body of Jesus had lain .
+# raw_text = Yesu vnàng vyàla:pmà yv́ngø, belaq mùng gwashì we muqlàng dvzv́r vnígǿ nø, vgo lap tiq gǿ, hí lap tiq gǿ rung we svng yà:ngòe.
+1	Yesu	yesu	PROPN	_	_	_	pobj	_	gloss=Jesus|Number=Sing
+2	vnàng	vnàng	NOUN	_	_	_	nsubj	_	gloss=body|Number=Sing
+3	vyàla:pmà	vyàla:pmà	unk	_	_	_	_	_	_
+4	yv́ngø,	yv́ngø,	unk	_	_	_	_	_	_
+5	belaq	belaq	NOUN	_	_	_	_	_	gloss=cloth
+6	mùng	mùng	ADJ	_	_	_	_	_	gloss=white
+7	gwashì	gwashì	VERB	_	_	_	_	_	gloss=wear
+8	we	we	PART	_	_	_	_	_	gloss=that
+9	muqlàng	muqlàng	NOUN	_	_	_	_	_	gloss=heaven
+10	dvzv́r	dvzv́r	VERB	_	_	_	_	_	gloss=send
+11	vnígǿ	vnígǿ	unk	_	_	_	_	_	_
+12	nø,	nø,	PART	_	_	15	cc	_	gloss=TOP|ConjType=Cmp
+13	vgo	vgo	NOUN	_	_	_	pobj	_	gloss=head|Number=Sing
+14	lap	lap	VERB	_	_	_	_	_	gloss=suffered
+15	tiq	tiq	NUM	_	_	_	appos	_	gloss=one|NumType=Card
+16	gǿ,	gǿ,	NOUN	_	_	_	_	_	gloss=person
+17	hí	hí	unk	_	_	_	_	_	gloss=ame
+18	lap	lap	VERB	_	_	_	_	_	gloss=suffered
+19	tiq	tiq	NUM	_	_	_	appos	_	gloss=one|NumType=Card
+20	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+21	rung	rung	VERB	_	_	19	acl	_	gloss=sitting|Aspect=Prog|Tense=Pres|VerbForm=Part
+22	we	we	PART	_	_	_	_	_	gloss=that
+23	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+24	yà:ngòe.	yà:ngòe.	unk	_	_	_	_	_	gloss=od
+
+# sent_id = 44004004
+# ref_id = Acts 4:4
+# eng_text = But many of those who heard the word believed , and the number of the men came to be about five thousand .
+# raw_text = Wedø ínìgø mòngkà svng tá bǿa rì mvme kv́m ráì nø, lvngàrérì røbø̀ng wawā pungwà kíng dv́ngte í lú:ngì.
+1	Wedø	wedø	ADV	_	_	_	_	_	gloss=like_that
+2	ínìgø	ínìgø	CCONJ	_	_	_	_	_	gloss=but
+3	mòngkà	mòngkà	NOUN	_	_	_	_	_	gloss=word_(of_God)
+4	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+5	tá	tá	VERB	_	_	_	relcl	_	gloss=heard|Tense=Past|VerbForm=Fin
+6	bǿa	bǿa	unk	_	_	_	_	_	gloss=count
+7	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+8	mvme	mvme	ADJ	_	_	9	nsubj	_	gloss=many|Degree=Pos
+9	kv́m	kv́m	VERB	_	_	0	root	_	gloss=believed|Tense=Past|VerbForm=Fin
+10	ráì	ráì	AUX	_	_	_	_	_	gloss=PAST
+11	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+12	lvngàrérì	lvngàrérì	NOUN	_	_	_	_	_	gloss=men
+13	røbø̀ng	røbø̀ng	NUM	_	_	_	nummod	_	gloss=5,000|NumType=Card
+14	wawā	wawā	unk	_	_	_	_	_	_
+15	pungwà	pungwà	NUM	_	_	_	_	_	gloss=five
+16	kíng	kíng	NUM	_	_	_	_	_	gloss=thousand
+17	dv́ngte	dv́ngte	SCONJ	_	_	_	_	_	gloss=as_much_as
+18	í	í	AUX	_	_	_	_	_	gloss=be
+19	lú:ngì.	lú:ngì.	AUX	_	_	_	_	_	gloss=PAST
+
+# sent_id = 44007036
+# ref_id = Acts 7:36
+# eng_text = This man led them forth , having worked wonders and signs in Egypt , in the Red Sea , and in the wilderness forty years .
+# raw_text = Vsvng yapèí angmaq svng shøla:tnà nø, Ejip móng taq gø, Tinung Mvshé wàng taq gø, rvgaq mvgung móngø vbìcé nǿng vl dvgvp gø, vtiqrà nvng shálv́m mvshv́lpvrá wà yà:ngà.
+1	Vsvng	vsvng	NOUN	_	_	_	_	_	gloss=person
+2	yapèí	yapèí	unk	_	_	_	_	_	gloss=offic
+3	angmaq	angmaq	PRON	_	_	_	dobj	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+4	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+5	shøla:tnà	shøla:tnà	unk	_	_	_	_	_	gloss=oph
+6	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+7	Ejip	ejip	PROPN	_	_	_	pobj	_	gloss=Egypt|Number=Sing
+8	móng	móng	PROPN	_	_	_	pobj	_	gloss=Egypt|Number=Sing
+9	taq	taq	ADP	_	_	_	_	_	gloss=on
+10	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+11	Tinung	tinung	NOUN	_	_	_	_	_	gloss=sea
+12	Mvshé	mvshé	ADJ	_	_	_	_	_	gloss=red
+13	wàng	wàng	PROPN	_	_	_	compound	_	gloss=Red|Number=Sing
+14	taq	taq	ADP	_	_	_	_	_	gloss=on
+15	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+16	rvgaq	rvgaq	NOUN	_	_	_	_	_	gloss=earth
+17	mvgung	mvgung	unk	_	_	_	_	_	gloss=members
+18	móngø	móngø	NOUN	_	_	_	pobj	_	gloss=wilderness|Number=Sing
+19	vbìcé	vbìcé	unk	_	_	_	_	_	_
+20	nǿng	nǿng	NOUN	_	_	_	pobj	_	gloss=years|Number=Plur
+21	vl	vl	VERB	_	_	_	_	_	gloss=were
+22	dvgvp	dvgvp	ADP	_	_	_	_	_	gloss=about
+23	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+24	vtiqrà	vtiqrà	NOUN	_	_	_	pobj	_	gloss=wonders|Number=Plur
+25	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+26	shálv́m	shálv́m	ADJ	_	_	27	amod	_	gloss=miraculous|Degree=Pos
+27	mvshv́lpvrá	mvshv́lpvrá	NOUN	_	_	24	conj	_	gloss=signs|Number=Plur
+28	wà	wà	unk	_	_	_	_	_	gloss=performed
+29	yà:ngà.	yà:ngà.	AUX	_	_	_	_	_	gloss=PAST
+
+# sent_id = 44010003
+# ref_id = Acts 10:3
+# eng_text = At about the ninth hour of the day , he clearly saw in a vision an angel of God coming to him , and saying to him , " Cornelius ! "
+# raw_text = Tiqni nø, tvné nv̀mtan dvgvp, Gvray Ang muqlàng dvzv́r tiq gǿ ang yv́ng dì daqì nø, Korneliu á, wa shøn daqì we svng, shø̀ngran taq a:ngí chaqdvp yà:ngòe.
+1	Tiqni	tiqni	NOUN	_	_	_	npadvmod	_	gloss=afternoon|Number=Sing
+2	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+3	tvné	tvné	NOUN	_	_	1	appos	_	gloss=o’clock|Number=Sing
+4	nv̀mtan	nv̀mtan	unk	_	_	_	_	_	_
+5	dvgvp,	dvgvp,	ADP	_	_	_	_	_	gloss=about
+6	Gvray	gvray	PROPN	_	_	_	_	_	gloss=God
+7	Ang	ang	PRON	_	_	_	pobj	_	gloss=he/she|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+8	muqlàng	muqlàng	NOUN	_	_	_	_	_	gloss=heaven
+9	dvzv́r	dvzv́r	VERB	_	_	_	_	_	gloss=send
+10	tiq	tiq	NUM	_	_	_	_	_	gloss=one
+11	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+12	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+13	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+14	dì	dì	VERB	_	_	_	_	_	gloss=came
+15	daqì	daqì	VERB	_	_	_	_	_	gloss=came
+16	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+17	Korneliu	korneliu	PROPN	_	_	0	root	_	gloss=Cornelius|Number=Sing
+18	á,	á,	unk	_	_	_	_	_	gloss=Ex
+19	wa	wa	ADV	_	_	_	_	_	gloss=only
+20	shøn	shøn	VERB	_	_	_	_	_	gloss=to_say
+21	daqì	daqì	VERB	_	_	_	_	_	gloss=came
+22	we	we	PART	_	_	_	_	_	gloss=that
+23	svng,	svng,	ADP	_	_	17	punct	_	gloss=LOC|PunctSide=Ini|PunctType=Quot
+24	shø̀ngran	shø̀ngran	NOUN	_	_	_	dobj	_	gloss=vision|Number=Sing
+25	taq	taq	ADP	_	_	_	_	_	gloss=on
+26	a:ngí	a:ngí	PRON	_	_	_	_	_	gloss=they_two
+27	chaqdvp	chaqdvp	ADV	_	_	_	_	_	gloss=clearly
+28	yà:ngòe.	yà:ngòe.	unk	_	_	_	_	_	gloss=od
+
+# sent_id = 44010011
+# ref_id = Acts 10:11
+# eng_text = He saw heaven opened , and a certain container descending to him , like a great sheet , let down by four corners on the earth ,
+# raw_text = muqlàng vtáná:mì we nvng laqtun gwaqlàng dø vshv́m nø, vbì górtong kèní chù:ngò we dvrè tiqlòng rvgaq tø̀m svng la daqà we yà:- ngòe.
+1	muqlàng	muqlàng	NOUN	_	_	_	_	_	gloss=heaven
+2	vtáná:mì	vtáná:mì	unk	_	_	_	_	_	_
+3	we	we	PART	_	_	_	_	_	gloss=that
+4	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+5	laqtun	laqtun	NOUN	_	_	_	_	_	gloss=cloth
+6	gwaqlàng	gwaqlàng	unk	_	_	_	_	_	_
+7	dø	dø	ADP	_	_	20	prep	_	gloss=like
+8	vshv́m	vshv́m	unk	_	_	_	_	_	_
+9	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+10	vbì	vbì	NUM	_	_	_	nummod	_	gloss=four|NumType=Card
+11	górtong	górtong	NUM	_	_	_	nummod	_	gloss=four|NumType=Card
+12	kèní	kèní	ADP	_	_	_	_	_	gloss=from
+13	chù:ngò	chù:ngò	unk	_	_	_	_	_	_
+14	we	we	PART	_	_	_	_	_	gloss=that
+15	dvrè	dvrè	NOUN	_	_	_	_	_	gloss=material
+16	tiqlòng	tiqlòng	unk	_	_	_	_	_	gloss=Heaven
+17	rvgaq	rvgaq	NOUN	_	_	_	_	_	gloss=earth
+18	tø̀m	tø̀m	NOUN	_	_	_	_	_	gloss=world
+19	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+20	la	la	PRON	_	_	_	nsubjpass	_	gloss=something|Number=Sing|PronType=Ind
+21	daqà	daqà	AUX	_	_	_	_	_	gloss=ds
+22	we	we	PART	_	_	_	_	_	gloss=that
+23	yà:-	yà:-	unk	_	_	_	_	_	gloss=our
+24	ngòe.	ngòe.	unk	_	_	_	_	_	gloss=g
+
+# sent_id = 44019008
+# ref_id = Acts 19:8
+# eng_text = He entered into the synagogue , and spoke boldly for a period of three months , reasoning and persuading about the things concerning the kingdom of God .
+# raw_text = Wemèpvng júrøt chø̀m taq Polo gòngá:mì nø, nvrø̀m te we nø:- tní vshø̀m shvlá døp mvshǿl shø̀:nò nø, Gvray móngdàn dang shvngø:tnò sórí lin ma:nòe.
+1	Wemèpvng	wemèpvng	SCONJ	_	_	_	_	_	gloss=therefore
+2	júrøt	júrøt	VERB	_	_	_	_	_	gloss=pray
+3	chø̀m	chø̀m	unk	_	_	_	_	_	gloss=house
+4	taq	taq	ADP	_	_	_	_	_	gloss=on
+5	Polo	polo	PROPN	_	_	_	nsubj	_	gloss=Paul|Number=Sing
+6	gòngá:mì	gòngá:mì	unk	_	_	_	_	_	gloss=reason
+7	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+8	nvrø̀m	nvrø̀m	ADV	_	_	_	advmod	_	gloss=boldly
+9	te	te	unk	_	_	_	_	_	gloss=persu
+10	we	we	PART	_	_	_	_	_	gloss=that
+11	nø:-	nø:-	unk	_	_	_	_	_	_
+12	tní	tní	unk	_	_	_	_	_	gloss=south
+13	vshø̀m	vshø̀m	NUM	_	_	15	nummod	_	gloss=three|NumType=Card
+14	shvlá	shvlá	ADJ	_	_	_	_	_	gloss=good
+15	døp	døp	NOUN	_	_	_	pobj	_	gloss=months|Number=Plur
+16	mvshǿl	mvshǿl	unk	_	_	_	_	_	gloss=appoint
+17	shø̀:nò	shø̀:nò	unk	_	_	_	_	_	gloss=ning
+18	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+19	Gvray	gvray	PROPN	_	_	_	_	_	gloss=God
+20	móngdàn	móngdàn	PROPN	_	_	_	pobj	_	gloss=Kingdom|Number=Sing
+21	dang	dang	NOUN	_	_	_	_	_	gloss=matter
+22	shvngø:tnò	shvngø:tnò	unk	_	_	_	_	_	gloss=like
+23	sórí	sórí	SCONJ	_	_	_	_	_	gloss=while
+24	lin	lin	unk	_	_	_	_	_	gloss=persu
+25	ma:nòe.	ma:nòe.	unk	_	_	_	_	_	_
+
+# sent_id = 44023017
+# ref_id = Acts 23:17
+# eng_text = Paul summoned one of the centurions , and said , " Bring this young man to the commanding officer , for he has something to tell him . "
+# raw_text = Wekvt Poloí cìl tiqyá øpshú dù tiq pè goò nø, “Gùchàngré yapè svng cìl tiqkíng øp dupè yv́ng èshøl bǿò; yapèí ang svng dvtálv́m tiqkà v̄le,” a:lòe.
+1	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+2	Poloí	poloí	PROPN	_	_	9	nsubj	_	gloss=Paul|Number=Sing
+3	cìl	cìl	unk	_	_	_	_	_	gloss=mor
+4	tiqyá	tiqyá	NUM	_	_	_	_	_	gloss=hundred
+5	øpshú	øpshú	NOUN	_	_	_	_	_	gloss=ruler
+6	dù	dù	unk	_	_	_	_	_	gloss=rulers
+7	tiq	tiq	NUM	_	_	_	pobj	_	gloss=one|NumType=Card
+8	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+9	goò	goò	VERB	_	_	0	root	_	gloss=called|Tense=Past|VerbForm=Fin
+10	nø,	nø,	PART	_	_	9	cc	_	gloss=TOP|ConjType=Cmp
+11	“Gùchàngré	“gùchàngré	unk	_	_	_	_	_	gloss=offic
+12	yapè	yapè	unk	_	_	_	_	_	gloss=ents
+13	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+14	cìl	cìl	unk	_	_	_	_	_	gloss=mor
+15	tiqkíng	tiqkíng	NOUN	_	_	18	pobj	_	gloss=commander|Number=Sing
+16	øp	øp	unk	_	_	_	_	_	gloss=ruler
+17	dupè	dupè	ADJ	_	_	_	amod	_	gloss=important|Degree=Pos
+18	yv́ng	yv́ng	ADP	_	_	_	aux	_	gloss=LOC
+19	èshøl	èshøl	unk	_	_	_	_	_	gloss=offic
+20	bǿò;	bǿò;	unk	_	_	_	_	_	_
+21	yapèí	yapèí	unk	_	_	_	_	_	gloss=offic
+22	ang	ang	PRON	_	_	_	_	_	gloss=he/she
+23	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+24	dvtálv́m	dvtálv́m	unk	_	_	_	_	_	gloss=offic
+25	tiqkà	tiqkà	unk	_	_	_	_	_	gloss=answer
+26	v̄le,”	v̄le,”	VERB	_	_	_	_	_	gloss=bring
+27	a:lòe.	a:lòe.	VERB	_	_	_	punct	_	gloss=speak|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 46008004
+# ref_id = 1 Corinthians 8:4
+# eng_text = Therefore concerning the eating of things sacrificed to idols , we know that no idol is anything in the world , and that there is no other God but one .
+# raw_text = Pvràhang svng shvrúngshaq rì v̄m we dang nø, pvràhang nø rvgaq yalòng taqø̄ pàgø mø̀í we svng gø, Gvray Ang tiq gǿ wa mø̀í nìnø dvgá dvmø̀ màvl we svng gø sháìe.
+1	Pvràhang	pvràhang	NOUN	_	_	_	_	_	gloss=idols
+2	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+3	shvrúngshaq	shvrúngshaq	NOUN	_	_	_	nsubj	_	gloss=idol|Number=Sing
+4	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+5	v̄m	v̄m	VERB	_	_	_	pcomp	_	gloss=eating|Aspect=Prog|Tense=Pres|VerbForm=Part
+6	we	we	PART	_	_	_	mark	_	gloss=that
+7	dang	dang	NOUN	_	_	_	_	_	gloss=matter
+8	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+9	pvràhang	pvràhang	NOUN	_	_	_	pobj	_	gloss=idols|Number=Plur
+10	nø	nø	PART	_	_	32	punct	_	gloss=TOP|PunctType=Peri
+11	rvgaq	rvgaq	NOUN	_	_	_	_	_	gloss=earth
+12	yalòng	yalòng	PRON	_	_	_	_	_	gloss=this
+13	taqø̄	taqø̄	unk	_	_	_	_	_	_
+14	pàgø	pàgø	PRON	_	_	_	_	_	gloss=what
+15	mø̀í	mø̀í	AUX	_	_	_	_	_	gloss=about_to
+16	we	we	PART	_	_	_	mark	_	gloss=that
+17	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+18	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+19	Gvray	gvray	PROPN	_	_	_	_	_	gloss=God
+20	Ang	ang	PRON	_	_	_	_	_	gloss=he/she
+21	tiq	tiq	NUM	_	_	_	nummod	_	gloss=one|NumType=Card
+22	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+23	wa	wa	ADV	_	_	_	_	_	gloss=only
+24	mø̀í	mø̀í	AUX	_	_	_	_	_	gloss=about_to
+25	nìnø	nìnø	SCONJ	_	_	_	_	_	gloss=if
+26	dvgá	dvgá	ADP	_	_	_	_	_	gloss=like
+27	dvmø̀	dvmø̀	NOUN	_	_	_	attr	_	gloss=god|Number=Sing
+28	màvl	màvl	ADJ	_	_	_	_	_	gloss=badly
+29	we	we	PART	_	_	_	mark	_	gloss=that
+30	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+31	gø	gø	ADV	_	_	_	_	_	gloss=also
+32	sháìe.	sháìe.	VERB	_	_	0	root	_	gloss=know|Tense=Pres|VerbForm=Fin
+
+# sent_id = 48002001
+# ref_id = Galatians 2:1
+# eng_text = Then after a period of fourteen years I went up again to Jerusalem with Barnabas , taking Titus also with me .
+# raw_text = “Tiqcé vbì nǿng mèpvng ngà nvng Barnaba nø Titus gø shølshò nø Yerusalem svng vrá dìv́mshà.
+1	“Tiqcé	“tiqcé	NUM	_	_	_	_	_	gloss=twelve
+2	vbì	vbì	NUM	_	_	_	_	_	gloss=four
+3	nǿng	nǿng	NOUN	_	_	_	npadvmod	_	gloss=years|Number=Plur
+4	mèpvng	mèpvng	ADP	_	_	_	_	_	gloss=after
+5	ngà	ngà	PRON	_	_	_	_	_	gloss=me
+6	nvng	nvng	ADP	_	_	_	prep	_	gloss=with
+7	Barnaba	barnaba	PROPN	_	_	6	pobj	_	gloss=Barnabas|Number=Sing
+8	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+9	Titus	titus	PROPN	_	_	_	nsubj	_	gloss=Titus|Number=Sing
+10	gø	gø	ADV	_	_	_	_	_	gloss=also
+11	shølshò	shølshò	unk	_	_	_	_	_	_
+12	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+13	Yerusalem	yerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+14	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+15	vrá	vrá	ADV	_	_	_	advmod	_	gloss=again
+16	dìv́mshà.	dìv́mshà.	unk	_	_	_	_	_	_
+
+# sent_id = 49006008
+# ref_id = Ephesians 6:8
+# eng_text = knowing that whatever good thing each one does , he will receive the same again from the Lord , whether he is bound or free .
+# raw_text = Kadø íe wani vshuq gø, pèjøng gø, wegǿ nø wegǿí bv̀nlì shvlá kapv̀n wàò nìnø, Vkàngpè yv́ng kèní welòng ni lúnvmlv́m í we namaqí shá ràe.
+1	Kadø	kadø	ADV	_	_	_	_	_	gloss=where
+2	íe	íe	AUX	_	_	_	_	_	gloss=be
+3	wani	wani	ADV	_	_	_	_	_	gloss=then
+4	vshuq	vshuq	NOUN	_	_	_	attr	_	gloss=slave|Number=Plur
+5	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+6	pèjøng	pèjøng	ADJ	_	_	4	conj	_	gloss=free|Degree=Pos
+7	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+8	wegǿ	wegǿ	unk	_	_	_	_	_	gloss=drinks
+9	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+10	wegǿí	wegǿí	unk	_	_	_	_	_	gloss=whoever
+11	bv̀nlì	bv̀nlì	VERB	_	_	_	_	_	gloss=work
+12	shvlá	shvlá	ADJ	_	_	_	pobj	_	gloss=good|Number=Sing
+13	kapv̀n	kapv̀n	unk	_	_	_	_	_	gloss=de
+14	wàò	wàò	unk	_	_	_	_	_	gloss=marries
+15	nìnø,	nìnø,	SCONJ	_	_	_	_	_	gloss=if
+16	Vkàngpè	vkàngpè	PROPN	_	_	_	nsubj	_	gloss=Lord|Number=Sing
+17	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+18	kèní	kèní	ADP	_	_	_	_	_	gloss=from
+19	welòng	welòng	ADV	_	_	_	_	_	gloss=that_way
+20	ni	ni	NOUN	_	_	_	_	_	gloss=days
+21	lúnvmlv́m	lúnvmlv́m	unk	_	_	_	_	_	_
+22	í	í	AUX	_	_	_	_	_	gloss=be
+23	we	we	PART	_	_	_	mark	_	gloss=that
+24	namaqí	namaqí	PRON	_	_	_	_	_	gloss=you_(plural)
+25	shá	shá	VERB	_	_	_	_	_	gloss=know
+26	ràe.	ràe.	unk	_	_	_	_	_	gloss=ought
+
+# sent_id = 53001003
+# ref_id = 2 Thessalonians 1:3
+# eng_text = We are bound to always give thanks to God for you , brothers , even as it is appropriate , because your faith grows exceedingly , and the love of each and every one of you towards one another abounds ;
+# raw_text = Vnvm vchvng rìé, namaq kv́mnøt nø vtvngkèní té lú:ngì nø, tiq gǿ nø tiq gǿ nàshòngkénøng we nøt gø èluq lóngshà rvtnø, nøngmaq nø namaq dvpvt kadvgvp gø Gvray kaq oqà wàìe.
+1	Vnvm	vnvm	NOUN	_	_	_	conj	_	gloss=sisters|Number=Plur
+2	vchvng	vchvng	NOUN	_	_	_	conj	_	gloss=sisters|Number=Plur
+3	rìé,	rìé,	unk	_	_	_	_	_	gloss=dear
+4	namaq	namaq	PRON	_	_	26	pobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+5	kv́mnøt	kv́mnøt	NOUN	_	_	_	nsubj	_	gloss=faith|Number=Sing
+6	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+7	vtvngkèní	vtvngkèní	unk	_	_	_	_	_	gloss=j
+8	té	té	unk	_	_	_	_	_	gloss=easier
+9	lú:ngì	lú:ngì	AUX	_	_	_	_	_	gloss=PAST
+10	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+11	tiq	tiq	NUM	_	_	26	pobj	_	gloss=one|NumType=Card
+12	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+13	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+14	tiq	tiq	NUM	_	_	26	pobj	_	gloss=one|NumType=Card
+15	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+16	nàshòngkénøng	nàshòngkénøng	unk	_	_	_	_	_	_
+17	we	we	PART	_	_	_	_	_	gloss=that
+18	nøt	nøt	unk	_	_	_	_	_	gloss=hearts
+19	gø	gø	ADV	_	_	_	_	_	gloss=also
+20	èluq	èluq	unk	_	_	_	_	_	_
+21	lóngshà	lóngshà	SCONJ	_	_	_	_	_	gloss=little
+22	rvtnø,	rvtnø,	SCONJ	_	_	_	_	_	gloss=because
+23	nøngmaq	nøngmaq	PRON	_	_	_	_	_	gloss=us
+24	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+25	namaq	namaq	PRON	_	_	26	pobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+26	dvpvt	dvpvt	ADP	_	_	_	prep	_	gloss=for
+27	kadvgvp	kadvgvp	CONJ	_	_	_	_	_	gloss=when
+28	gø	gø	ADV	_	_	_	_	_	gloss=also
+29	Gvray	gvray	PROPN	_	_	_	_	_	gloss=God
+30	kaq	kaq	ADP	_	_	_	_	_	gloss=to
+31	oqà	oqà	NOUN	_	_	_	_	_	gloss=thanks
+32	wàìe.	wàìe.	unk	_	_	_	_	_	gloss=king
+
+# sent_id = 66001012
+# ref_id = Revelation 1:12
+# eng_text = I turned to see the voice that spoke with me . Having turned , I saw seven golden lampstands .
+# raw_text = Wekvt ngà svng kà tv́ngshì gǿ svng yv̀nglv́m ngà wv́l pongshø̀ng nø̀ngnø, shé svmigwìn shvngøt tv̀ng yv̀ng bǿngà.
+1	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+2	ngà	ngà	PRON	_	_	_	pobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+3	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+4	kà	kà	VERB	_	_	_	_	_	gloss=spoke
+5	tv́ngshì	tv́ngshì	NOUN	_	_	_	compound	_	gloss=gold|Number=Sing
+6	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+7	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+8	yv̀nglv́m	yv̀nglv́m	unk	_	_	_	_	_	gloss=st
+9	ngà	ngà	PRON	_	_	_	pobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+10	wv́l	wv́l	VERB	_	_	17	advcl	_	gloss=turned|Tense=Past|VerbForm=Fin
+11	pongshø̀ng	pongshø̀ng	unk	_	_	_	_	_	_
+12	nø̀ngnø,	nø̀ngnø,	unk	_	_	_	_	_	_
+13	shé	shé	NOUN	_	_	_	compound	_	gloss=gold|Number=Sing
+14	svmigwìn	svmigwìn	unk	_	_	_	_	_	gloss=lamp
+15	shvngøt	shvngøt	NUM	_	_	_	nummod	_	gloss=seven|NumType=Card
+16	tv̀ng	tv̀ng	unk	_	_	_	_	_	gloss=measuring
+17	yv̀ng	yv̀ng	VERB	_	_	0	root	_	gloss=saw|Tense=Past|VerbForm=Fin
+18	bǿngà.	bǿngà.	unk	_	_	_	_	_	gloss=case
+
+# sent_id = 66007001
+# ref_id = Revelation 7:1
+# eng_text = After this , I saw four angels standing at the four corners of the earth , holding the four winds of the earth , so that no wind would blow on the earth , or on the sea , or on any tree .
+# raw_text = We mèpvng, rvgaq vbì górtong yv́ng rip nø, rvgaq mvdv̀m gø, nv̀mukdvrā taq gø, shǿngrì svng gø nv̀mbø̀ng mvwàlv́m rvt, rvgaq nv̀mbø̀ng vbì lònglòng svng vgá:rò nø mvna:tnò we muqlàng dvzv́r vbì gǿ svng ngàí yv̀ngòe.
+1	We	we	PART	_	_	_	_	_	gloss=that
+2	mèpvng,	mèpvng,	ADP	_	_	_	_	_	gloss=after
+3	rvgaq	rvgaq	NOUN	_	_	13	pobj	_	gloss=earth|Number=Sing
+4	vbì	vbì	NUM	_	_	18	nummod	_	gloss=four|NumType=Card
+5	górtong	górtong	NUM	_	_	18	nummod	_	gloss=four|NumType=Card
+6	yv́ng	yv́ng	ADP	_	_	_	_	_	gloss=LOC
+7	rip	rip	VERB	_	_	_	ccomp	_	gloss=standing|Aspect=Prog|Tense=Pres|VerbForm=Part
+8	nø,	nø,	PART	_	_	_	_	_	gloss=TOP
+9	rvgaq	rvgaq	NOUN	_	_	13	pobj	_	gloss=earth|Number=Sing
+10	mvdv̀m	mvdv̀m	ADP	_	_	_	_	_	gloss=above
+11	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+12	nv̀mukdvrā	nv̀mukdvrā	NOUN	_	_	9	conj	_	gloss=sea|Number=Sing
+13	taq	taq	ADP	_	_	_	conj	_	gloss=on
+14	gø,	gø,	ADV	_	_	_	_	_	gloss=also
+15	shǿngrì	shǿngrì	unk	_	_	_	_	_	_
+16	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+17	gø	gø	ADV	_	_	_	_	_	gloss=also
+18	nv̀mbø̀ng	nv̀mbø̀ng	NOUN	_	_	_	dobj	_	gloss=winds|Number=Plur
+19	mvwàlv́m	mvwàlv́m	unk	_	_	_	_	_	gloss=bl
+20	rvt,	rvt,	SCONJ	_	_	_	_	_	gloss=because
+21	rvgaq	rvgaq	NOUN	_	_	13	pobj	_	gloss=earth|Number=Sing
+22	nv̀mbø̀ng	nv̀mbø̀ng	NOUN	_	_	_	dobj	_	gloss=winds|Number=Plur
+23	vbì	vbì	NUM	_	_	22	nummod	_	gloss=four|NumType=Card
+24	lònglòng	lònglòng	unk	_	_	_	_	_	_
+25	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+26	vgá:rò	vgá:rò	unk	_	_	_	_	_	_
+27	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+28	mvna:tnò	mvna:tnò	unk	_	_	_	_	_	_
+29	we	we	PART	_	_	_	_	_	gloss=that
+30	muqlàng	muqlàng	NOUN	_	_	_	_	_	gloss=heaven
+31	dvzv́r	dvzv́r	VERB	_	_	_	_	_	gloss=send
+32	vbì	vbì	NUM	_	_	22	nummod	_	gloss=four|NumType=Card
+33	gǿ	gǿ	NOUN	_	_	_	_	_	gloss=person
+34	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+35	ngàí	ngàí	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+36	yv̀ngòe.	yv̀ngòe.	unk	_	_	_	_	_	gloss=ke
+
+# sent_id = 66009018
+# ref_id = Revelation 9:18
+# eng_text = By these three plagues were one third of mankind killed : by the fire , the smoke , and the sulfur , which proceeded out of their mouths .
+# raw_text = Gø̀mrang rì nònggøp kèní būng we svmi nvng mvyǿ nvng gàn, ya vshø̀m pv̀n zø̀nlì taqkèní rvgaq tø̀m vsvng vshø̀m wál tiq wál svng shvt bǿà.
+1	Gø̀mrang	gø̀mrang	unk	_	_	_	_	_	_
+2	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+3	nònggøp	nònggøp	NOUN	_	_	_	_	_	gloss=mouths
+4	kèní	kèní	ADP	_	_	_	prep	_	gloss=from
+5	būng	būng	unk	_	_	_	_	_	gloss=Jud
+6	we	we	PART	_	_	_	nsubj	_	gloss=that|PronType=Rel
+7	svmi	svmi	NOUN	_	_	_	appos	_	gloss=fire|Number=Sing
+8	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+9	mvyǿ	mvyǿ	unk	_	_	_	_	_	gloss=wants
+10	nvng	nvng	ADP	_	_	_	_	_	gloss=with
+11	gàn,	gàn,	NOUN	_	_	_	_	_	gloss=sulfur
+12	ya	ya	DET	_	_	_	_	_	gloss=this
+13	vshø̀m	vshø̀m	NUM	_	_	_	nummod	_	gloss=three|NumType=Card
+14	pv̀n	pv̀n	unk	_	_	_	_	_	gloss=things
+15	zø̀nlì	zø̀nlì	unk	_	_	_	_	_	_
+16	taqkèní	taqkèní	ADP	_	_	25	agent	_	gloss=by
+17	rvgaq	rvgaq	NOUN	_	_	_	pobj	_	gloss=earth|Number=Sing
+18	tø̀m	tø̀m	NOUN	_	_	_	_	_	gloss=world
+19	vsvng	vsvng	NOUN	_	_	_	pobj	_	gloss=person|Number=Plur
+20	vshø̀m	vshø̀m	NUM	_	_	_	nummod	_	gloss=three|NumType=Card
+21	wál	wál	VERB	_	_	_	_	_	gloss=third_person_singular_form
+22	tiq	tiq	NUM	_	_	_	_	_	gloss=one
+23	wál	wál	VERB	_	_	_	_	_	gloss=third_person_singular_form
+24	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+25	shvt	shvt	VERB	_	_	_	acl	_	gloss=killed|Aspect=Perf|Tense=Past|VerbForm=Part
+26	bǿà.	bǿà.	ADV	_	_	_	_	_	gloss=already
+
+# sent_id = 66011011
+# ref_id = Revelation 11:11
+# eng_text = After the three and a half days , the breath of life from God entered into them , and they stood on their feet . Great fear fell on those who saw them .
+# raw_text = We vshø̀m ni rvzé mèpvng, Gvray yv́ngkèní dvcún we shaq angní vdòng svng gòng daqì nø, angní zv̄ng rip lú:ngì. Wekvt angní svng dvjaqò rì nø vtvngkèní nipnip vdv̀n svreá:mì.
+1	We	we	PART	_	_	_	_	_	gloss=that
+2	vshø̀m	vshø̀m	NUM	_	_	3	nummod	_	gloss=three|NumType=Card
+3	ni	ni	NOUN	_	_	_	pobj	_	gloss=days|Number=Plur
+4	rvzé	rvzé	NOUN	_	_	2	conj	_	gloss=half|Number=Sing
+5	mèpvng,	mèpvng,	ADP	_	_	_	_	_	gloss=after
+6	Gvray	gvray	PROPN	_	_	_	_	_	gloss=God
+7	yv́ngkèní	yv́ngkèní	unk	_	_	_	_	_	gloss=sinner
+8	dvcún	dvcún	unk	_	_	_	_	_	gloss=respected
+9	we	we	PART	_	_	_	_	_	gloss=that
+10	shaq	shaq	NOUN	_	_	_	_	_	gloss=breath
+11	angní	angní	PRON	_	_	_	_	_	gloss=they_two
+12	vdòng	vdòng	ADP	_	_	_	prep	_	gloss=inside
+13	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+14	gòng	gòng	VERB	_	_	_	_	_	gloss=enter
+15	daqì	daqì	VERB	_	_	_	_	_	gloss=came
+16	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+17	angní	angní	PRON	_	_	_	_	_	gloss=they_two
+18	zv̄ng	zv̄ng	NOUN	_	_	2	conj	_	gloss=half|Number=Sing
+19	rip	rip	VERB	_	_	_	_	_	gloss=standing
+20	lú:ngì.	lú:ngì.	AUX	_	_	_	_	_	gloss=PAST
+21	Wekvt	wekvt	ADV	_	_	_	_	_	gloss=then
+22	angní	angní	PRON	_	_	_	_	_	gloss=they_two
+23	svng	svng	ADP	_	_	_	_	_	gloss=LOC
+24	dvjaqò	dvjaqò	VERB	_	_	_	_	_	gloss=looked
+25	rì	rì	PART	_	_	_	_	_	gloss=plural_marker
+26	nø	nø	PART	_	_	_	punct	_	gloss=TOP|PunctType=Peri
+27	vtvngkèní	vtvngkèní	unk	_	_	_	_	_	gloss=j
+28	nipnip	nipnip	ADJ	_	_	_	_	_	gloss=used_with_the_word_shiver
+29	vdv̀n	vdv̀n	unk	_	_	_	_	_	gloss=fri
+30	svreá:mì.	svreá:mì.	unk	_	_	_	_	_	gloss=terrified
+
+# sent_id = 66021014
+# ref_id = Revelation 21:14
+# eng_text = The wall of the city had twelve foundations , and on them twelve names of the twelve Apostles of the Lamb .
+# raw_text = Wamà bāgv̀m wáng vra:ngò we angké lóng tiqcé vní chv̀ng vl nø, werì mvdv̀mø nø Vyv̀ngcè Ang dvzv́r tiqcé vní pè bø̀ng vrushaq íe.
+1	Wamà	wamà	NOUN	_	_	_	_	_	gloss=big_village
+2	bāgv̀m	bāgv̀m	NOUN	_	_	_	nsubj	_	gloss=wall|Number=Sing
+3	wáng	wáng	NOUN	_	_	_	nsubj	_	gloss=wall|Number=Sing
+4	vra:ngò	vra:ngò	unk	_	_	_	_	_	_
+5	we	we	PART	_	_	_	_	_	gloss=that
+6	angké	angké	NOUN	_	_	7	compound	_	gloss=foundation|Number=Sing
+7	lóng	lóng	NOUN	_	_	_	dobj	_	gloss=stones|Number=Plur
+8	tiqcé	tiqcé	NUM	_	_	_	nummod	_	gloss=twelve|NumType=Card
+9	vní	vní	NUM	_	_	_	_	_	gloss=two
+10	chv̀ng	chv̀ng	NOUN	_	_	_	_	_	gloss=loaves
+11	vl	vl	VERB	_	_	_	_	_	gloss=were
+12	nø,	nø,	PART	_	_	_	cc	_	gloss=TOP|ConjType=Cmp
+13	werì	werì	unk	_	_	_	_	_	gloss=worse
+14	mvdv̀mø	mvdv̀mø	unk	_	_	_	_	_	gloss=than
+15	nø	nø	PART	_	_	23	punct	_	gloss=TOP|PunctType=Peri
+16	Vyv̀ngcè	vyv̀ngcè	PROPN	_	_	_	pobj	_	gloss=Lamb|Number=Sing
+17	Ang	ang	PRON	_	_	_	_	_	gloss=he/she
+18	dvzv́r	dvzv́r	VERB	_	_	_	_	_	gloss=send
+19	tiqcé	tiqcé	NUM	_	_	_	nummod	_	gloss=twelve|NumType=Card
+20	vní	vní	NUM	_	_	_	_	_	gloss=two
+21	pè	pè	NOUN	_	_	_	_	_	gloss=father_/_CLF
+22	bø̀ng	bø̀ng	unk	_	_	_	_	_	gloss=name
+23	vrushaq	vrushaq	VERB	_	_	_	conj	_	gloss=written|Aspect=Perf|Tense=Past|VerbForm=Part
+24	íe.	íe.	AUX	_	_	_	_	_	gloss=be
+
