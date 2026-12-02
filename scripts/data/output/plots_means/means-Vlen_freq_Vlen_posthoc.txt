@@ -1,22 +1,22 @@
                       Contrast Word lengths     A          B Paired Parametric      T      dof alternative  p-unc      BF10  hedges
-                  Word lengths            - Verbs Verbs freq   True       True 54.278 1941.000   two-sided  0.000       inf   0.360
-               Noun_Verb_order            -    SV         VS  False       True -5.905  529.453   two-sided  0.000 1.745e+06  -0.326
-               Noun_Verb_order            -    SV       free  False       True -4.951   66.714   two-sided  0.000 1.571e+04  -0.661
-               Noun_Verb_order            -    VS       free  False       True -2.457   79.173   two-sided  0.016     2.519  -0.383
-Word lengths * Noun_Verb_order        Verbs    SV         VS  False       True -5.464  521.204   two-sided  0.000 1.531e+05  -0.306
-Word lengths * Noun_Verb_order        Verbs    SV       free  False       True -4.841   66.561   two-sided  0.000    9408.9  -0.656
-Word lengths * Noun_Verb_order        Verbs    VS       free  False       True -2.520   79.293   two-sided  0.014     2.916  -0.392
-Word lengths * Noun_Verb_order   Verbs freq    SV         VS  False       True -6.186  534.372   two-sided  0.000 9.076e+06  -0.339
-Word lengths * Noun_Verb_order   Verbs freq    SV       free  False       True -4.909   66.763   two-sided  0.000 1.289e+04  -0.652
-Word lengths * Noun_Verb_order   Verbs freq    VS       free  False       True -2.319   78.955   two-sided  0.023     1.853  -0.363
+                  Word lengths            - Verbs Verbs freq   True       True 54.172 1941.000   two-sided  0.000       inf   0.360
+               Noun_Verb_order            -    SV         VS  False       True -6.202  485.407   two-sided  0.000 1.015e+07  -0.346
+               Noun_Verb_order            -    SV       free  False       True -4.936   66.699   two-sided  0.000 1.464e+04  -0.655
+               Noun_Verb_order            -    VS       free  False       True -2.290   79.786   two-sided  0.025     1.749  -0.362
+Word lengths * Noun_Verb_order        Verbs    SV         VS  False       True -5.811  479.378   two-sided  0.000 1.042e+06  -0.327
+Word lengths * Noun_Verb_order        Verbs    SV       free  False       True -4.826   66.570   two-sided  0.000  8775.169  -0.649
+Word lengths * Noun_Verb_order        Verbs    VS       free  False       True -2.338   79.863   two-sided  0.022     1.938  -0.369
+Word lengths * Noun_Verb_order   Verbs freq    SV         VS  False       True -6.415  487.551   two-sided  0.000 3.729e+07  -0.356
+Word lengths * Noun_Verb_order   Verbs freq    SV       free  False       True -4.895   66.725   two-sided  0.000 1.206e+04  -0.648
+Word lengths * Noun_Verb_order   Verbs freq    VS       free  False       True -2.173   79.683   two-sided  0.033     1.369  -0.344
 
 VS Languages mean Noun vs Verb lengths
       T  dof alternative  p-val          CI95%  cohen-d      BF10  power
--20.168  327   two-sided    0.0 [-0.57, -0.47]    0.373 6.561e+55    1.0
+-19.403  304   two-sided    0.0 [-0.58, -0.47]    0.386 4.345e+51    1.0
 
 SV Languages mean Noun vs Verb lengths
-      T  dof alternative  p-val         CI95%  cohen-d BF10 power
--50.212 1550   two-sided    0.0 [-0.6, -0.56]    0.365  inf   NaN
+      T  dof alternative  p-val         CI95%  cohen-d BF10  power
+-50.374 1573   two-sided    0.0 [-0.6, -0.56]    0.363  inf    1.0
 
 Free Languages mean Noun vs Verb lengths
      T  dof alternative  p-val         CI95%  cohen-d      BF10  power
