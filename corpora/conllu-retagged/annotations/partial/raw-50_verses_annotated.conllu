@@ -1,8 +1,7 @@
 ## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
 ## Verses are extracted from the taggedPBC. Annotations have been developed with manual and annotated approaches, with reference to existing literature and (where possible) native speakers.
 ## ISO 639-3: raw, Language: Rawang, Number of verses: 50
-## References: LaPolla, R. J. (2006). Copula constructions in Rawang. In D. Ho, H. S. Cheung, W. Pan, & F. Wu (Eds.), Linguistic studies in Chinese and neighboring languages: Festschrift in honor of Professor Pang-hsin Ting on his 70th birthday (pp. 1059–1076). Institute of Linguistics, Academia Sinica. https://www.randylapolla.info/Papers/LaPolla_2006_Copula_Constructions_in_Rawang.pdf; LaPolla, R. J., & Sangdong, D. (2015). Rawang-English-Burmese dictionary.
-https://rawang.webonary.org/; Morse, Robert H. (1962). Hierarchical Levels of Rawang Phonology. M.A. thesis, Indiana University; Morse, S. A. (1988). A short update on Rawang phonology. Linguistics of the Tibeto-Burman Area, 11(2), 120-132. https://dx.doi.org/10.32655/LTBA.11.2.08
+## References: LaPolla, R. J. (2006). Copula constructions in Rawang. In D. Ho, H. S. Cheung, W. Pan, & F. Wu (Eds.), Linguistic studies in Chinese and neighboring languages: Festschrift in honor of Professor Pang-hsin Ting on his 70th birthday (pp. 1059–1076). Institute of Linguistics, Academia Sinica. https://www.randylapolla.info/Papers/LaPolla_2006_Copula_Constructions_in_Rawang.pdf; LaPolla, R. J., & Sangdong, D. (2015). Rawang-English-Burmese dictionary. https://rawang.webonary.org/; Morse, Robert H. (1962). Hierarchical Levels of Rawang Phonology. M.A. thesis, Indiana University; Morse, S. A. (1988). A short update on Rawang phonology. Linguistics of the Tibeto-Burman Area, 11(2), 120-132. https://dx.doi.org/10.32655/LTBA.11.2.08
 ## Contributor(s): Joann George, Tan Ray Shyuan, Saranya Mushila <github.com/saranyamushila>
 
 # sent_id = 40009020
@@ -1526,4 +1525,3 @@ https://rawang.webonary.org/; Morse, Robert H. (1962). Hierarchical Levels of Ra
 22	bø̀ng	bø̀ng	unk	_	_	_	_	_	gloss=name
 23	vrushaq	vrushaq	VERB	_	_	_	conj	_	gloss=written|Aspect=Perf|Tense=Past|VerbForm=Part
 24	íe.	íe.	AUX	_	_	_	_	_	gloss=be
-
