@@ -1,0 +1,875 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: ain, Language: Hokkaido Ainu, Number of verses: 21
+## References: The Languages of Japan by Masayoshi Shibatani (2009). https://film.lidiarock.one/biblioteca/en/Japanese%20Textbooks/Japanese%20Mega%20Learning%20Pack%20-%20Remake/Japanese%20Mega%20Learning%20Pack/08.Miscellaneous/The%20Languages%20of%20Japan.pdf ; Wordlist (Shibatani). https://www.raccoonbend.com/languages/ainuenglish.html ; Aynu Itak by Silja Ijas (2023). https://www.aynuitak.org/home ; Wordlist (Ijas) https://docs.google.com/spreadsheets/d/1K-S_CZBXEslZw6ToLo-O0YHPjDo_1Jf93U_we1TPZTk/edit?usp=sharing ; An Ainu-English-Japanese Dictionary (including A Grammar of the Ainu Language) by John Batchelor (1905). https://archive.org/details/ainuenglishjapan00batcuoft/mode/2up ; Wordlist (Swadesh), Søren Wichmann. https://asjp.clld.org/languages/HOKKAIDO_AINU ; John Batchelor's dictionary. https://www5d.biglobe.ne.jp/~the_imai/etymology/BAT_EA.html
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# ain_text = Tu sapane guru orota yaishieiwangere eashkai guru isam : inambe gusu ne yakun , shinen kowen , shinen omap ; shinen kopuri pirika , shinen kopuri wen nangoro ; Echi okai utara Kamui newa ikoro newa tup ne kane orota yaishieiwangere eaikap ruwe ne .
+1	Tu	tu	unk	unk	_	_	acomp	_	gloss=many
+2	sapane	sapane	NOUN	_	_	_	_	_	gloss=archangel
+3	guru	guru	unk	_	_	_	_	_	gloss=l
+4	orota	orota	VERB	_	_	_	_	_	gloss=accost
+5	yaishieiwangere	yaishieiwangere	VERB	_	_	_	_	_	gloss=serve
+6	eashkai	eashkai	VERB	_	_	_	_	_	gloss=able
+7	guru	guru	unk	_	_	_	_	_	gloss=l
+8	isam	isam	VERB	VERB.INTR	_	_	_	_	gloss=not to exist; not to be somewhere; to be gone. Positive form: an (SG)/oka (PL)
+9	:	:	PUNCT	_	_	_	_	_
+10	inambe	inambe	unk	_	_	_	_	_	gloss=des
+11	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+12	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+13	yakun	yakun	CONJ	CONJ	_	_	prep	_	gloss=if; if that's the case; in that case
+14	,	,	PUNCT	_	_	_	_	_
+15	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+16	kowen	kowen	VERB	_	_	_	_	_	gloss=abhor
+17	,	,	PUNCT	_	_	_	_	_
+18	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+19	omap	omap	VERB	VERB.TR	_	_	conj	_	gloss=[used when talking about children] cherish someone; to show one's love to someone; to caress someone
+20	;	;	PUNCT	_	_	_	_	_
+21	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+22	kopuri	kopuri	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+23	pirika	pirika	unk	unk	_	_	_	_	gloss=good
+24	,	,	PUNCT	_	_	_	_	_
+25	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+26	kopuri	kopuri	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+27	wen	wen	VERB	VERB.INTR	_	_	_	_	gloss=to be bad; to be poor
+28	nangoro	nangoro	_	_	_	_	_	_	gloss=perhaps
+29	;	;	PUNCT	_	_	_	_	_
+30	Echi	echi	VERB	_	_	_	_	_	gloss=blot
+31	okai	okai	VERB	_	_	_	_	_	gloss=abide
+32	utara	utara	unk	_	_	_	_	_	gloss=people
+33	Kamui	kamui	PROPN	_	_	_	dobj	_	gloss=God|Number=Sing
+34	newa	newa	unk	unk	_	_	_	_	gloss=that (demonstrative)
+35	ikoro	ikoro	VERB	_	_	_	_	_	gloss=affluent
+36	newa	newa	unk	unk	_	_	_	_	gloss=that (demonstrative)
+37	tup	tup	NOUN|VERB	NOUN|VERB.INTR	_	_	_	_	gloss=two pieces|gloss=to move house; to change residence
+38	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+39	kane	kane	unk	unk	_	_	dobj	_	gloss=gold; golden
+40	orota	orota	VERB	_	_	_	_	_	gloss=accost
+41	yaishieiwangere	yaishieiwangere	VERB	_	_	_	_	_	gloss=serve
+42	eaikap	eaikap	VERB	_	_	_	_	_	gloss=abortive
+43	ruwe	ruwe	VERB	VERB.INTR	_	_	aux	_	gloss=to be thick (circumference of objects, as an insult about humans)
+44	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+45	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# ain_text = Nekon a echi yainu ya ? ashikne hotne hitsuji chikoikip koro ainu an wa nei shinep ru turainu chiki , shinepesambe ikashima wan e ashikne hotnep are wa nupuri otta oman hine nei aturainu hike hunara shomoki ruwe he an ?
+1	Nekon	nekon	NOUN	_	_	_	_	_	gloss=how
+2	a	a	VERB|VERB	VERB.AUX|VERB.INTR	_	_	_	_	gloss=has ...ed (Expresses perfect)|gloss=to sit. PL: rok
+3	echi	echi	VERB	_	_	_	_	_	gloss=blot
+4	yainu	yainu	NOUN	_	_	_	_	_	gloss=animosity
+5	ya	ya	NOUN	NOUN.PLACE	_	_	_	_	gloss=(towards) the shore; (towards) the continent
+6	?	?	PUNCT	_	_	_	_	_
+7	ashikne	ashikne	NOUN	_	_	_	_	_	gloss=century
+8	hotne	hotne	NOUN	_	_	_	_	_	gloss=century
+9	hitsuji	hitsuji	NOUN	_	_	_	dobj	_	gloss=ram
+10	chikoikip	chikoikip	NOUN	_	_	_	_	_	gloss=animal
+11	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+12	ainu	ainu	NOUN	unk	_	_	_	_	gloss=person
+13	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+14	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+15	nei	nei	_	_	_	_	_	_	gloss=according
+16	shinep	shinep	unk	_	_	_	_	_	gloss=ety
+17	ru	ru	NOUN|NOUN|unk	NOUN|NOUN.AFF|PREF	_	_	_	_	gloss=toilet; bathroom|gloss=track; footprint; path; way; road|gloss=slightly
+18	turainu	turainu	VERB	_	_	_	_	_	gloss=aberrant
+19	chiki	chiki	NOUN	_	_	_	_	_	gloss=idol
+20	,	,	PUNCT	_	_	_	_	_
+21	shinepesambe	shinepesambe	unk	_	_	_	_	_
+22	ikashima	ikashima	unk	_	_	_	_	_	gloss=twelve
+23	wan	wan	VERB	_	_	_	_	_	gloss=eleven
+24	e	e	unk|VERB	PERSON MARKER|VERB.TR	_	_	_	_	gloss=(1) 2SG subject marker; 'You do' (2) your (3) 3SG subject marker + 2SG object marker, 'she/he/it/they to you', 'she/he/it/they xxx you'|gloss=to eat something
+25	ashikne	ashikne	NOUN	_	_	_	_	_	gloss=century
+26	hotnep	hotnep	VERB	_	_	_	pobj	_	gloss=eighty
+27	are	are	unk	_	_	_	_	_	gloss=nets
+28	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+29	nupuri	nupuri	NOUN	NOUN	_	_	_	_	gloss=mountain
+30	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+31	oman	oman	VERB	_	_	_	_	_	gloss=accompany
+32	hine	hine	CONJ	CONJ	_	_	_	_	gloss=and then
+33	nei	nei	_	_	_	_	_	_	gloss=according
+34	aturainu	aturainu	VERB	_	_	_	relcl	_	gloss=astray
+35	hike	hike	NOUN	_	_	_	_	_	gloss=thing
+36	hunara	hunara	VERB	VERB.TR	_	_	_	_	gloss=to search for something; to look for something
+37	shomoki	shomoki	unk	_	_	_	_	_	gloss=worth
+38	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+39	he	he	unk	_	_	_	_	_	gloss=await
+40	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+41	?	?	PUNCT	_	_	_	_	_
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# ain_text = Orowa , nei shiwentep otta Shinuma ene itak-hi : — Nep e kon rusui ya ? Orota shiwentep ene itak-hi : — E koro moshiri ta tan ku tu poho anak ne shinen E shimon tek samata , shinen E hariki tek samata a kuni kashpaotte wa en kore .
+1	Orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	_	_	gloss=and then; after that
+2	,	,	PUNCT	_	_	_	_	_
+3	nei	nei	_	_	_	_	_	_	gloss=according
+4	shiwentep	shiwentep	PRON	_	_	_	_	_	gloss=her
+5	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+6	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+7	ene	ene	unk	unk	_	_	_	_	gloss=any; anything; thus
+8	itak-hi	itak-hi	unk	_	_	_	_	_
+9	:	:	PUNCT	_	_	_	_	_
+10	—	—	unk	_	_	_	_	_
+11	Nep	nep	unk	Q	_	_	_	_	gloss=what? which?
+12	e	e	unk|VERB	PERSON MARKER|VERB.TR	_	_	_	_	gloss=(1) 2SG subject marker; 'You do' (2) your (3) 3SG subject marker + 2SG object marker, 'she/he/it/they to you', 'she/he/it/they xxx you'|gloss=to eat something
+13	kon	kon	VERB	_	_	_	_	_	gloss=crave
+14	rusui	rusui	VERB	_	_	_	_	_	gloss=ambitious
+15	ya	ya	NOUN	NOUN.PLACE	_	_	_	_	gloss=(towards) the shore; (towards) the continent
+16	?	?	PUNCT	_	_	_	_	_
+17	Orota	orota	VERB	_	_	_	_	_	gloss=accost
+18	shiwentep	shiwentep	PRON	_	_	_	_	_	gloss=her
+19	ene	ene	unk	unk	_	_	_	_	gloss=any; anything; thus
+20	itak-hi	itak-hi	unk	_	_	_	_	_
+21	:	:	PUNCT	_	_	_	_	_
+22	—	—	unk	_	_	_	_	_
+23	E	e	unk|VERB	PERSON MARKER|VERB.TR	_	_	_	_	gloss=(1) 2SG subject marker; 'You do' (2) your (3) 3SG subject marker + 2SG object marker, 'she/he/it/they to you', 'she/he/it/they xxx you'|gloss=to eat something
+24	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+25	moshiri	moshiri	_	_	_	_	pobj	_	gloss=abroad
+26	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+27	tan	tan	DET	DET	_	_	_	_	gloss=this
+28	ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	_	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+29	tu	tu	unk	unk	_	_	nummod	_	gloss=many
+30	poho	poho	unk	unk	_	_	_	_	gloss=child
+31	anak	anak	AUX	_	_	0	root	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+32	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+33	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+34	E	e	unk|VERB	PERSON MARKER|VERB.TR	_	_	_	_	gloss=(1) 2SG subject marker; 'You do' (2) your (3) 3SG subject marker + 2SG object marker, 'she/he/it/they to you', 'she/he/it/they xxx you'|gloss=to eat something
+35	shimon	shimon	NOUN	_	_	_	pobj	_	gloss=right|Number=Sing
+36	tek	tek	NOUN	NOUN.AFF	_	_	_	_	gloss=hand
+37	samata	samata	_	_	_	_	_	_	gloss=adjacent
+38	,	,	PUNCT	_	_	_	_	_
+39	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+40	E	e	unk|VERB	PERSON MARKER|VERB.TR	_	_	_	_	gloss=(1) 2SG subject marker; 'You do' (2) your (3) 3SG subject marker + 2SG object marker, 'she/he/it/they to you', 'she/he/it/they xxx you'|gloss=to eat something
+41	hariki	hariki	NOUN	_	_	_	pobj	_	gloss=places|Number=Plur
+42	tek	tek	NOUN	NOUN.AFF	_	_	_	_	gloss=hand
+43	samata	samata	_	_	_	_	_	_	gloss=adjacent
+44	a	a	VERB|VERB	VERB.AUX|VERB.INTR	_	_	_	_	gloss=has ...ed (Expresses perfect)|gloss=to sit. PL: rok
+45	kuni	kuni	NOUN	NOUN.FORM	_	_	_	_	gloss=like that
+46	kashpaotte	kashpaotte	NOUN	_	_	_	_	_	gloss=bib
+47	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+48	en	en	unk	PERSON MARKER	_	_	_	_	gloss=1SG object marker, 'me', 'to me'
+49	kore	kore	VERB	VERB.D	_	_	_	_	gloss=to give something to someone
+50	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# ain_text = Tut ko okaketa kama-kush marapto an kusu ne-hi echi eraman , orowa , Ainu Poho anak ne utasa chikuni otta araige gusu aekoshi ruwe ne .
+1	Tut	tut	NUM	unk	_	_	_	_	gloss=two
+2	ko	ko	VERB	_	_	_	_	_	gloss=abandon
+3	okaketa	okaketa	_	_	_	_	_	_	gloss=after
+4	kama-kush	kama-kush	unk	_	_	_	_	_
+5	marapto	marapto	NOUN	_	_	_	nsubj	_	gloss=banquet
+6	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+7	kusu	kusu	CONJ|VERB	CONJ|VERB.TR	_	_	_	_	gloss=(1) because; so; for that reason (2) in order to|gloss=to bring/take something to the other side the river with boat. PL: kuspa
+8	ne-hi	ne-hi	unk	_	_	_	_	_
+9	echi	echi	VERB	_	_	_	nsubj	_	gloss=blot
+10	eraman	eraman	VERB	VERB.TR	_	_	_	_	gloss=to know something; to understand something; to have knowledge about something; to realize something; to remember something; to learn something. PL: eramuoka. Negative form: erampewtek
+11	,	,	PUNCT	_	_	_	_	_
+12	orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	_	_	gloss=and then; after that
+13	,	,	PUNCT	_	_	_	_	_
+14	Ainu	ainu	NOUN	unk	_	_	pobj	_	gloss=person
+15	Poho	poho	unk	unk	_	_	nsubjpass	_	gloss=child
+16	anak	anak	unk	_	_	_	_	_	gloss=is
+17	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+18	utasa	utasa	VERB	_	_	_	advcl	_	gloss=acrid
+19	chikuni	chikuni	NOUN	_	_	_	_	_	gloss=cross
+20	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+21	araige	araige	unk	_	_	_	_	_	gloss=opinion
+22	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+23	aekoshi	aekoshi	unk	_	_	_	_	_	gloss=betrayed
+24	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+25	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+26	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# ain_text = Tan guru yep anak ne , — Kamui kora kenru Ku isamka wa rereko uturuta eashiri kara eashkai ruwe ne , ari itak nisa .
+1	Tan	tan	DET	DET	_	_	_	_	gloss=this
+2	guru	guru	unk	_	_	_	_	_	gloss=l
+3	yep	yep	VERB	_	_	12	conj	_	gloss=rebuild|VerbForm=Inf
+4	anak	anak	unk	_	_	_	_	_	gloss=is
+5	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+6	,	,	PUNCT	_	_	_	_	_
+7	—	—	unk	_	_	_	_	_
+8	Kamui	kamui	PROPN	_	_	_	pobj	_	gloss=God|Number=Sing
+9	kora	kora	unk	_	_	_	_	_	gloss=leading
+10	kenru	kenru	NOUN	_	_	_	_	_	gloss=house
+11	Ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	_	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+12	isamka	isamka	VERB	VERB.TR	_	_	xcomp	_	gloss=to lose something
+13	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	12	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+14	rereko	rereko	unk	_	_	_	_	_	gloss=whip
+15	uturuta	uturuta	_	_	_	_	_	_	gloss=between
+16	eashiri	eashiri	NOUN	_	_	_	_	_	gloss=change
+17	kara	kara	VERB	_	_	_	_	_	gloss=abuse
+18	eashkai	eashkai	VERB	_	_	_	_	_	gloss=able
+19	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+20	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+21	,	,	PUNCT	_	_	_	_	_
+22	ari	ari	VERB	VERB.TR	_	_	_	_	gloss=(1) to put something; to place something; to put something down (2) to set something aside; to leave something behind/unfinished. SG: anu
+23	itak	itak	NOUN|VERB	NOUN|VERB.INTR	_	_	_	_	gloss=speech; language; word|gloss=to speak; to talk
+24	nisa	nisa	unk	_	_	_	_	_	gloss=had
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# ain_text = Koroka , nei shinen ikashima wan koikara utara anak ne Yesu hoshiki Gariraya moshiri ta numge shine nupuri otta paye nisa ruwe ne .
+1	Koroka	koroka	_	_	_	_	_	_	gloss=but
+2	,	,	PUNCT	_	_	_	_	_
+3	nei	nei	_	_	_	_	_	_	gloss=according
+4	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+5	ikashima	ikashima	unk	_	_	_	_	_	gloss=twelve
+6	wan	wan	VERB	_	_	_	_	_	gloss=eleven
+7	koikara	koikara	VERB	_	_	_	nsubj	_	gloss=adherent
+8	utara	utara	unk	_	_	_	_	_	gloss=people
+9	anak	anak	unk	_	_	_	_	_	gloss=is
+10	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+11	Yesu	yesu	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+12	hoshiki	hoshiki	VERB	_	_	_	_	_	gloss=afore
+13	Gariraya	gariraya	PROPN	_	_	_	pobj	_	gloss=Galilee|Number=Sing
+14	moshiri	moshiri	_	_	_	_	_	_	gloss=abroad
+15	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+16	numge	numge	VERB	_	_	_	_	_	gloss=appoint
+17	shine	shine	unk	_	_	_	_	_	gloss=ten
+18	nupuri	nupuri	NOUN	NOUN	_	_	pobj	_	gloss=mountain
+19	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+20	paye	paye	VERB	VERB.INTR	_	_	_	_	gloss=to go. SG: arpa
+21	nisa	nisa	AUX	_	_	_	aux	_	gloss=had|Tense=Past|VerbForm=Fin
+22	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+23	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+24	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# ain_text = Orowa , Shini toho ta Shinuma mungi toi kush wa oman korʼan ; awa , koro koikara utara paye rapoketa mungi push tuiba heashi nisa ruwe ne .
+1	Orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	_	_	gloss=and then; after that
+2	,	,	PUNCT	_	_	_	_	_
+3	Shini	shini	VERB	_	_	4	compound	_	gloss=adjourn
+4	toho	toho	NOUN	_	_	24	npadvmod	_	gloss=day|Number=Sing
+5	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+6	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+7	mungi	mungi	PRON	_	_	_	_	_	gloss=wheat
+8	toi	toi	NOUN	NOUN	_	_	_	_	gloss=earth
+9	kush	kush	_	_	_	_	_	_	gloss=abeam
+10	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	_	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+11	oman	oman	VERB	_	_	_	_	_	gloss=accompany
+12	korʼan	korʼan	unk	_	_	_	_	_
+13	;	;	PUNCT	_	_	_	_	_
+14	awa	awa	unk	unk	_	_	_	_	gloss=then
+15	,	,	PUNCT	_	_	_	_	_
+16	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+17	koikara	koikara	VERB	_	_	24	nsubj	_	gloss=adherent
+18	utara	utara	unk	_	_	_	_	_	gloss=people
+19	paye	paye	VERB	VERB.INTR	_	_	_	_	gloss=to go. SG: arpa
+20	rapoketa	rapoketa	NOUN	_	_	_	_	_	gloss=during
+21	mungi	mungi	PRON	_	_	_	_	_	gloss=wheat
+22	push	push	unk	_	_	_	_	_	gloss=ield
+23	tuiba	tuiba	VERB	_	_	_	pobj	_	gloss=cut
+24	heashi	heashi	VERB	_	_	0	root	_	gloss=begin
+25	nisa	nisa	unk	_	_	_	_	_	gloss=had
+26	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+27	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+28	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# ain_text = Shinuma orota nei kambi-nuye guru ene itak-hi : — Son no poka , Epakashnu guru , Shinuma anak ne shinep ne , orowa , nei Kamui moshima Utarapa isam , ani E ye katu pirikap ne ruwe ne ;
+1	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+2	orota	orota	VERB	_	_	_	_	_	gloss=accost
+3	nei	nei	_	_	_	_	_	_	gloss=according
+4	kambi-nuye	kambi-nuye	unk	_	_	_	_	_
+5	guru	guru	unk	_	_	_	_	_	gloss=l
+6	ene	ene	unk	unk	_	_	_	_	gloss=any; anything; thus
+7	itak-hi	itak-hi	unk	_	_	_	_	_
+8	:	:	PUNCT	_	_	_	_	_
+9	—	—	unk	_	_	_	_	_
+10	Son	son	VERB	_	_	_	dobj	_	gloss=accurate
+11	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+12	poka	poka	unk	_	_	_	_	_	gloss=causes
+13	,	,	PUNCT	_	_	_	_	_
+14	Epakashnu	epakashnu	VERB	_	_	_	npadvmod	_	gloss=caution
+15	guru	guru	unk	_	_	_	_	_	gloss=l
+16	,	,	PUNCT	_	_	_	_	_
+17	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+18	anak	anak	VERB	_	_	_	ccomp	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+19	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+20	shinep	shinep	unk	_	_	_	_	_	gloss=ety
+21	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+22	,	,	PUNCT	_	_	_	_	_
+23	orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	_	_	gloss=and then; after that
+24	,	,	PUNCT	_	_	_	_	_
+25	nei	nei	_	_	_	_	_	_	gloss=according
+26	Kamui	kamui	PROPN	_	_	18	attr	_	gloss=God|Number=Sing
+27	moshima	moshima	unk	_	_	_	_	_	gloss=becomes
+28	Utarapa	utarapa	VERB	_	_	_	_	_	gloss=lord
+29	isam	isam	VERB	VERB.INTR	_	_	_	_	gloss=not to exist; not to be somewhere; to be gone. Positive form: an (SG)/oka (PL)
+30	,	,	PUNCT	_	_	_	_	_
+31	ani	ani	ADV|VERB	ADV.POST|VERB.TR	_	_	_	_	gloss=by; with; by means of; using|gloss=to hold something; to carry something in one's hands/arms; to have something in one's hands/arms; hold in one's arms. PL: anpa
+32	E	e	unk|VERB	PERSON MARKER|VERB.TR	_	_	_	_	gloss=(1) 2SG subject marker; 'You do' (2) your (3) 3SG subject marker + 2SG object marker, 'she/he/it/they to you', 'she/he/it/they xxx you'|gloss=to eat something
+33	ye	ye	VERB	VERB.TR	_	_	_	_	gloss=(1) to say something (2) to speak (a language)
+34	katu	katu	NOUN	_	_	_	_	_	gloss=action
+35	pirikap	pirikap	unk	_	_	_	_	_	gloss=pleasures
+36	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+37	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+38	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+39	;	;	PUNCT	_	_	_	_	_
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# ain_text = Orowa , Shinuma ek wa nei utara mokoro wa okai i nukara , aige , Petros otta ene itak-hi : —
+1	Orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	advmod	_	gloss=and then; after that
+2	,	,	PUNCT	_	_	_	_	_
+3	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+4	ek	ek	VERB	VERB.INTR	_	_	_	_	gloss=to come. PL: arki
+5	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+6	nei	nei	_	_	_	_	_	_	gloss=according
+7	utara	utara	unk	_	_	_	_	_	gloss=people
+8	mokoro	mokoro	_	_	_	_	acomp	_	gloss=abed
+9	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+10	okai	okai	VERB	_	_	_	_	_	gloss=abide
+11	i	i	unk|unk|unk	unk|unk|unk	_	_	_	_	gloss=(nominalizing suffix indicating ‘place where’ or ‘time when’)|gloss=me, us (classical 1Sg/Pl verbal obj. prefix)|gloss=us (incl.) (colloq. 1Pl intrans. verbal obj. suffix)
+12	nukara	nukara	VERB	unk	_	_	_	_	gloss=see
+13	,	,	PUNCT	_	_	_	_	_
+14	aige	aige	_	_	_	_	_	_	gloss=meanwhile
+15	,	,	PUNCT	_	_	_	_	_
+16	Petros	petros	PROPN	_	_	_	pobj	_	gloss=Peter|Number=Sing
+17	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+18	ene	ene	unk	unk	_	_	_	_	gloss=any; anything; thus
+19	itak-hi	itak-hi	unk	_	_	_	_	_
+20	:	:	PUNCT	_	_	_	_	_
+21	—	—	unk	_	_	_	_	_
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# ain_text = Shinuma nei toho rapoketa nep ne yakka ibe shomoki : awa , nei toho epa okere chiki sambe-tasaske nisa ruwe ne .
+1	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+2	nei	nei	_	_	_	_	_	_	gloss=according
+3	toho	toho	unk	_	_	_	_	_	gloss=day
+4	rapoketa	rapoketa	NOUN	_	_	_	_	_	gloss=during
+5	nep	nep	unk	Q	_	_	_	_	gloss=what? which?
+6	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+7	yakka	yakka	CONJ	CONJ	_	_	_	_	gloss=even if; even though
+8	ibe	ibe	VERB	unk	_	_	_	_	gloss=eat
+9	shomoki	shomoki	unk	_	_	_	_	_	gloss=worth
+10	:	:	PUNCT	_	_	_	_	_
+11	awa	awa	unk	unk	_	_	_	_	gloss=then
+12	,	,	PUNCT	_	_	_	_	_
+13	nei	nei	_	_	_	_	_	_	gloss=according
+14	toho	toho	unk	_	_	_	_	_	gloss=day
+15	epa	epa	VERB	_	_	_	_	_	gloss=attain
+16	okere	okere	VERB	VERB.TR	_	_	_	_	gloss=to finish something; to conclude something; to complete something. PL: okerpa
+17	chiki	chiki	NOUN	_	_	_	_	_	gloss=idol
+18	sambe-tasaske	sambe-tasaske	unk	_	_	_	_	_
+19	nisa	nisa	unk	_	_	_	_	_	gloss=had
+20	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+21	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+22	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# ain_text = Tu sapane guru orota yaishieiwangere eashkai uitek guru isam , yak anak ne , shinen kowen , shinen to-omap ; shinen ko-oshkoro , shinen etunne kusu ne na . Echi utara okai , Kamui hemhem , aeoteknup hemhem tup ne kane otta yaishieiwangere eaikap ruwe ne .
+1	Tu	tu	unk	unk	_	_	acomp	_	gloss=many
+2	sapane	sapane	NOUN	_	_	_	_	_	gloss=archangel
+3	guru	guru	unk	_	_	_	_	_	gloss=l
+4	orota	orota	VERB	_	_	_	_	_	gloss=accost
+5	yaishieiwangere	yaishieiwangere	VERB	_	_	_	_	_	gloss=serve
+6	eashkai	eashkai	VERB	_	_	_	_	_	gloss=able
+7	uitek	uitek	NOUN	_	_	_	_	_	gloss=domestic
+8	guru	guru	unk	_	_	_	_	_	gloss=l
+9	isam	isam	VERB	VERB.INTR	_	_	_	_	gloss=not to exist; not to be somewhere; to be gone. Positive form: an (SG)/oka (PL)
+10	,	,	PUNCT	_	_	_	_	_
+11	yak	yak	CONJ	CONJ	_	_	_	_	gloss=if you do the consequences will be ...
+12	anak	anak	unk	_	_	_	_	_	gloss=is
+13	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+14	,	,	PUNCT	_	_	_	_	_
+15	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+16	kowen	kowen	VERB	_	_	_	_	_	gloss=abhor
+17	,	,	PUNCT	_	_	_	_	_
+18	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+19	to-omap	to-omap	unk	_	_	_	_	_
+20	;	;	PUNCT	_	_	_	_	_
+21	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+22	ko-oshkoro	ko-oshkoro	unk	_	_	_	_	_
+23	,	,	PUNCT	_	_	_	_	_
+24	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+25	etunne	etunne	VERB	_	_	_	_	_	gloss=abhor
+26	kusu	kusu	CONJ|VERB	CONJ|VERB.TR	_	_	_	_	gloss=(1) because; so; for that reason (2) in order to|gloss=to bring/take something to the other side the river with boat. PL: kuspa
+27	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+28	na	na	ADV|CONJ|PART	ADV|CONJ|PART.FIN	_	_	_	_	gloss=still; still more; (not) yet|gloss=so ... [request/suggestion]|gloss=[A sentence final particle that adds force to what is said and expresses a reason for a request. The request itself is omitted: "I give you this so (take/have/eat it etc.)"]
+29	.	.	PUNCT	_	_	_	_	_
+30	Echi	echi	VERB	_	_	_	_	_	gloss=blot
+31	utara	utara	unk	_	_	_	_	_	gloss=people
+32	okai	okai	VERB	_	_	_	_	_	gloss=abide
+33	,	,	PUNCT	_	_	_	_	_
+34	Kamui	kamui	PROPN	_	_	_	dobj	_	gloss=God|Number=Sing
+35	hemhem	hemhem	_	_	_	_	_	_	gloss=also
+36	,	,	PUNCT	_	_	_	_	_
+37	aeoteknup	aeoteknup	unk	_	_	_	_	_
+38	hemhem	hemhem	_	_	_	_	_	_	gloss=also
+39	tup	tup	NOUN|VERB	NOUN|VERB.INTR	_	_	_	_	gloss=two pieces|gloss=to move house; to change residence
+40	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+41	kane	kane	unk	unk	_	_	dobj	_	gloss=gold; golden
+42	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+43	yaishieiwangere	yaishieiwangere	VERB	_	_	_	_	_	gloss=serve
+44	eaikap	eaikap	VERB	_	_	_	_	_	gloss=abortive
+45	ruwe	ruwe	VERB	VERB.INTR	_	_	aux	_	gloss=to be thick (circumference of objects, as an insult about humans)
+46	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+47	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# ain_text = Orowa , Kireopas ani an reihei koro nei shinen anak ne ese wa orota ene itak-hi : — Aokai shinen ne Yerusarem kotan ta okai wa tan toho ta hetuku orushpe erampeutek ya ? sekoro itak .
+1	Orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	advmod	_	gloss=and then; after that
+2	,	,	PUNCT	_	_	_	_	_
+3	Kireopas	kireopas	unk	_	_	_	_	_
+4	ani	ani	ADV|VERB	ADV.POST|VERB.TR	_	_	_	_	gloss=by; with; by means of; using|gloss=to hold something; to carry something in one's hands/arms; to have something in one's hands/arms; hold in one's arms. PL: anpa
+5	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+6	reihei	reihei	NOUN	_	_	_	_	_	gloss=alias
+7	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+8	nei	nei	_	_	_	_	_	_	gloss=according
+9	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+10	anak	anak	unk	_	_	_	_	_	gloss=is
+11	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+12	ese	ese	_	_	_	_	_	_	gloss=answer
+13	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	_	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+14	orota	orota	VERB	_	_	_	_	_	gloss=accost
+15	ene	ene	unk	unk	_	_	_	_	gloss=any; anything; thus
+16	itak-hi	itak-hi	unk	_	_	_	_	_
+17	:	:	PUNCT	_	_	_	_	_
+18	—	—	unk	_	_	_	_	_
+19	Aokai	aokai	PRON	_	_	_	_	_	gloss=thee
+20	shinen	shinen	unk	_	_	_	_	_	gloss=desp
+21	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+22	Yerusarem	yerusarem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+23	kotan	kotan	NOUN	NOUN.AFF; NOUN.PLACE	_	_	_	_	gloss=village; settlement. My village: ku-kotanu; ku-kor kotan.
+24	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+25	okai	okai	VERB	_	_	_	_	_	gloss=abide
+26	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	_	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+27	tan	tan	DET	DET	_	_	_	_	gloss=this
+28	toho	toho	unk	_	_	_	_	_	gloss=day
+29	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+30	hetuku	hetuku	VERB	VERB.INTR	_	_	_	_	gloss=(1) to come out; to rise (of the Sun; the Moon) (2) to appear; to turn up; to come out; to show one's face (3) to be born (4) to sprout; to put forth buds; to grow (of plants). PL: hetukpa
+31	orushpe	orushpe	VERB	_	_	_	relcl	_	gloss=account
+32	erampeutek	erampeutek	unk	_	_	_	_	_	gloss=simply
+33	ya	ya	NOUN	NOUN.PLACE	_	_	_	_	gloss=(towards) the shore; (towards) the continent
+34	?	?	PUNCT	_	_	_	_	_
+35	sekoro	sekoro	unk	_	_	_	_	_	gloss=ar
+36	itak	itak	NOUN|VERB	NOUN|VERB.INTR	_	_	_	_	gloss=speech; language; word|gloss=to speak; to talk
+37	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# ain_text = Orota Shinuma ene ye-hi : — Araki wa ingara yan . Tambe gusu , nei utara araki wa Shinuma oshiroma ushike nukara ; pakihi anak wan ikinne no an pakihi hi ne ruwe ne gusu nei toho ta Shinuma tura no reushi nisa ruwe ne .
+1	Orota	orota	VERB	_	_	_	_	_	gloss=accost
+2	Shinuma	shinuma	PRON	_	_	_	pobj	_	gloss=he
+3	ene	ene	unk	unk	_	_	_	_	gloss=any; anything; thus
+4	ye-hi	ye-hi	unk	_	_	_	_	_
+5	:	:	PUNCT	_	_	_	_	_
+6	—	—	unk	_	_	_	_	_
+7	Araki	araki	VERB	_	_	_	_	_	gloss=come
+8	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+9	ingara	ingara	unk	_	_	_	_	_	gloss=looked
+10	yan	yan	PART|VERB	PART.FIN|VERB.INTR	_	_	_	_	gloss=please do|gloss=(1) to land; to go ashore; to come ashore (2) to go to Hokkaido; to come to Hokkaido; to return to Hokkaido. PL: yap
+11	.	.	PUNCT	_	_	_	_	_
+12	Tambe	tambe	DET	unk	_	_	_	_	gloss=this
+13	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+14	,	,	PUNCT	_	_	_	_	_
+15	nei	nei	_	_	_	_	_	_	gloss=according
+16	utara	utara	unk	_	_	_	_	_	gloss=people
+17	araki	araki	VERB	_	_	_	_	_	gloss=come
+18	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+19	Shinuma	shinuma	PRON	_	_	_	pobj	_	gloss=he
+20	oshiroma	oshiroma	VERB	_	_	_	_	_	gloss=abide
+21	ushike	ushike	unk	_	_	_	_	_	gloss=Place
+22	nukara	nukara	VERB	unk	_	_	_	_	gloss=see
+23	;	;	PUNCT	_	_	_	_	_
+24	pakihi	pakihi	unk	_	_	_	_	_	gloss=hour
+25	anak	anak	unk	_	_	_	_	_	gloss=is
+26	wan	wan	VERB	_	_	_	_	_	gloss=eleven
+27	ikinne	ikinne	_	_	_	_	_	_	gloss=again
+28	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+29	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+30	pakihi	pakihi	unk	_	_	_	_	_	gloss=hour
+31	hi	hi	NOUN	NOUN.BOUND	_	_	_	_	gloss=place (where to do something); time (when; time when something was done; time to do something); the thing of doing
+32	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+33	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+34	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+35	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+36	nei	nei	_	_	_	_	_	_	gloss=according
+37	toho	toho	NOUN	_	_	_	pobj	_	gloss=day|Number=Sing
+38	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+39	Shinuma	shinuma	PRON	_	_	_	pobj	_	gloss=he
+40	tura	tura	ADV|VERB	ADV.POST|VERB.TR	_	_	_	_	gloss=together with|gloss=to go/come together with somebody; to take somebody with; to take somebody along; to accompany someone
+41	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+42	reushi	reushi	VERB	_	_	_	_	_	gloss=abide
+43	nisa	nisa	unk	_	_	_	_	_	gloss=had
+44	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+45	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+46	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# ain_text = Inambe gusu ne yakun , Kamui anak ne koro Shinen ne Poho koropare pakno moshiri omap ruwe ne , nen ne yakka nei Poho eishokoro guru obitta aisamka shomoki no nei pakno ne yakka ishu ramat koro kuni ne kore nisa ruwe ne .
+1	Inambe	inambe	unk	_	_	_	_	_	gloss=giving
+2	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+3	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+4	yakun	yakun	CONJ	CONJ	_	_	prep	_	gloss=if; if that's the case; in that case
+5	,	,	PUNCT	_	_	_	_	_
+6	Kamui	kamui	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+7	anak	anak	unk	_	_	_	_	_	gloss=is
+8	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+9	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+10	Shinen	shinen	VERB	_	_	_	advcl	_	gloss=perish|VerbForm=Inf
+11	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+12	Poho	poho	unk	unk	_	_	appos	_	gloss=child
+13	koropare	koropare	VERB	_	_	_	_	_	gloss=administer
+14	pakno	pakno	ADV	ADV.POST	_	_	_	_	gloss=until; to; up to
+15	moshiri	moshiri	_	_	_	_	_	_	gloss=abroad
+16	omap	omap	VERB	VERB.TR	_	_	_	_	gloss=[used when talking about children] cherish someone; to show one's love to someone; to caress someone
+17	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+18	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+19	,	,	PUNCT	_	_	_	_	_
+20	nen	nen	unk	unk	_	_	_	_	gloss=who
+21	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+22	yakka	yakka	CONJ	CONJ	_	_	_	_	gloss=even if; even though
+23	nei	nei	_	_	_	_	_	_	gloss=according
+24	Poho	poho	unk	unk	_	_	appos	_	gloss=child
+25	eishokoro	eishokoro	VERB	_	_	_	_	_	gloss=believe
+26	guru	guru	unk	_	_	_	_	_	gloss=l
+27	obitta	obitta	VERB	_	_	10	nsubj	_	gloss=aggregate
+28	aisamka	aisamka	VERB	_	_	_	_	_	gloss=perish
+29	shomoki	shomoki	unk	_	_	_	_	_	gloss=worth
+30	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+31	nei	nei	_	_	_	_	_	_	gloss=according
+32	pakno	pakno	ADV	ADV.POST	_	_	_	_	gloss=until; to; up to
+33	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+34	yakka	yakka	CONJ	CONJ	_	_	_	_	gloss=even if; even though
+35	ishu	ishu	VERB	_	_	_	_	_	gloss=alive
+36	ramat	ramat	VERB	_	_	_	_	_	gloss=alive
+37	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+38	kuni	kuni	NOUN	NOUN.FORM	_	_	_	_	gloss=like that
+39	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+40	kore	kore	VERB	VERB.D	_	_	_	_	gloss=to give something to someone
+41	nisa	nisa	unk	_	_	_	_	_	gloss=had
+42	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+43	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+44	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# ain_text = Shinuma anak ne uweingara guru ne wa gusu , orosama , koro araset kata rok kuni guru shinuma etumam noshke wa hetuku kusu ne ari an ambe ani Kamui shiyuppa no itak wa uitaknu nisa ruwe ne sekoro eraman gusu ;
+1	Shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+2	anak	anak	unk	_	_	_	_	_	gloss=is
+3	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+4	uweingara	uweingara	VERB	_	_	_	_	_	gloss=foretell
+5	guru	guru	unk	_	_	_	_	_	gloss=l
+6	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+7	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+8	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+9	,	,	PUNCT	_	_	_	_	_
+10	orosama	orosama	_	_	_	_	_	_	gloss=besides
+11	,	,	PUNCT	_	_	_	_	_
+12	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+13	araset	araset	VERB	_	_	30	acl	_	gloss=sit|VerbForm=Inf
+14	kata	kata	_	_	_	_	pobj	_	gloss=abed
+15	rok	rok	VERB	VERB.INTR	_	30	acl	_	gloss=to sit. SG: a
+16	kuni	kuni	NOUN	NOUN.FORM	_	_	_	_	gloss=like that
+17	guru	guru	unk	_	_	_	_	_	gloss=l
+18	shinuma	shinuma	PRON	_	_	_	_	_	gloss=he
+19	etumam	etumam	unk	_	_	_	_	_
+20	noshke	noshke	unk	_	_	_	_	_
+21	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+22	hetuku	hetuku	VERB	VERB.INTR	_	_	_	_	gloss=(1) to come out; to rise (of the Sun; the Moon) (2) to appear; to turn up; to come out; to show one's face (3) to be born (4) to sprout; to put forth buds; to grow (of plants). PL: hetukpa
+23	kusu	kusu	CONJ|VERB	CONJ|VERB.TR	_	15	aux	_	gloss=(1) because; so; for that reason (2) in order to|gloss=to bring/take something to the other side the river with boat. PL: kuspa
+24	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+25	ari	ari	VERB	VERB.TR	_	_	_	_	gloss=(1) to put something; to place something; to put something down (2) to set something aside; to leave something behind/unfinished. SG: anu
+26	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+27	ambe	ambe	NOUN	_	_	_	_	_	gloss=abeyance
+28	ani	ani	ADV|VERB	ADV.POST|VERB.TR	_	_	_	_	gloss=by; with; by means of; using|gloss=to hold something; to carry something in one's hands/arms; to have something in one's hands/arms; hold in one's arms. PL: anpa
+29	Kamui	kamui	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+30	shiyuppa	shiyuppa	NOUN	_	_	_	pobj	_	gloss=oath|Number=Sing
+31	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+32	itak	itak	NOUN|VERB	NOUN|VERB.INTR	_	_	_	_	gloss=speech; language; word|gloss=to speak; to talk
+33	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+34	uitaknu	uitaknu	unk	_	_	_	_	_
+35	nisa	nisa	AUX	_	_	_	aux	_	gloss=had|Tense=Past|VerbForm=Fin
+36	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+37	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+38	sekoro	sekoro	unk	_	_	_	_	_	gloss=ar
+39	eraman	eraman	VERB	VERB.TR	_	_	conj	_	gloss=to know something; to understand something; to have knowledge about something; to realize something; to remember something; to learn something. PL: eramuoka. Negative form: erampewtek
+40	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+41	;	;	PUNCT	_	_	_	_	_
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# ain_text = Aine , Ridda kotan anak ne Yoppa kotan ehange wa gusu , koikara utara anak ne Petros nei kotan ta an sekoro nu chiki , orota utara teshkara hine , tunashi no ek kuui koramkon nisa .
+1	Aine	aine	_	_	_	_	_	_	gloss=during
+2	,	,	PUNCT	_	_	_	_	_
+3	Ridda	ridda	unk	_	_	_	_	_
+4	kotan	kotan	NOUN	NOUN.AFF; NOUN.PLACE	_	_	_	_	gloss=village; settlement. My village: ku-kotanu; ku-kor kotan.
+5	anak	anak	unk	_	_	_	_	_	gloss=is
+6	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+7	Yoppa	yoppa	unk	_	_	_	_	_	gloss=Joppa
+8	kotan	kotan	NOUN	NOUN.AFF; NOUN.PLACE	_	_	_	_	gloss=village; settlement. My village: ku-kotanu; ku-kor kotan.
+9	ehange	ehange	unk	_	_	_	_	_	gloss=near
+10	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	_	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+11	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+12	,	,	PUNCT	_	_	_	_	_
+13	koikara	koikara	VERB	_	_	_	_	_	gloss=adherent
+14	utara	utara	unk	_	_	_	_	_	gloss=people
+15	anak	anak	unk	_	_	_	_	_	gloss=is
+16	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+17	Petros	petros	PROPN	_	_	_	nsubj	_	gloss=Peter|Number=Sing
+18	nei	nei	_	_	_	_	_	_	gloss=according
+19	kotan	kotan	NOUN	NOUN.AFF; NOUN.PLACE	_	_	_	_	gloss=village; settlement. My village: ku-kotanu; ku-kor kotan.
+20	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+21	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+22	sekoro	sekoro	unk	_	_	_	_	_	gloss=ar
+23	nu	nu	VERB	VERB.TR	_	_	ccomp	_	gloss=to listen to something; to hear something
+24	chiki	chiki	NOUN	_	_	_	_	_	gloss=idol
+25	,	,	PUNCT	_	_	_	_	_
+26	orota	orota	VERB	_	_	_	_	_	gloss=accost
+27	utara	utara	unk	_	_	_	_	_	gloss=people
+28	teshkara	teshkara	unk	_	_	_	_	_	gloss=sum
+29	hine	hine	CONJ	CONJ	_	_	_	_	gloss=and then
+30	,	,	PUNCT	_	_	_	_	_
+31	tunashi	tunashi	VERB	_	_	_	advmod	_	gloss=quick
+32	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+33	ek	ek	VERB	VERB.INTR	_	_	_	_	gloss=to come. PL: arki
+34	kuui	kuui	unk	_	_	_	_	_
+35	koramkon	koramkon	unk	_	_	_	_	_	gloss=deser
+36	nisa	nisa	AUX	_	_	23	aux	_	gloss=had|Tense=Past|VerbForm=Fin
+37	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# ain_text = Orowa , ingarʼan , Kaisaria kotan wano en orun araki otta chi okai chisei erupshi ta re ainu roshki .
+1	Orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	_	_	gloss=and then; after that
+2	,	,	PUNCT	_	_	_	_	_
+3	ingarʼan	ingarʼan	unk	_	_	_	_	_
+4	,	,	PUNCT	_	_	_	_	_
+5	Kaisaria	kaisaria	PROPN	_	_	_	pobj	_	gloss=Caesarea|Number=Sing
+6	kotan	kotan	NOUN	NOUN.AFF; NOUN.PLACE	_	_	_	_	gloss=village; settlement. My village: ku-kotanu; ku-kor kotan.
+7	wano	wano	PART	PART.CASE	_	_	_	_	gloss=from; starting from on
+8	en	en	unk	PERSON MARKER	_	_	_	_	gloss=1SG object marker, 'me', 'to me'
+9	orun	orun	unk	unk	_	_	_	_	gloss=to (directed toward)
+10	araki	araki	VERB	_	_	_	_	_	gloss=come
+11	otta	otta	unk	unk	_	_	_	_	gloss=in, at (postposition)
+12	chi	chi	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+13	okai	okai	VERB	_	_	_	_	_	gloss=abide
+14	chisei	chisei	NOUN	_	_	_	pobj	_	gloss=abode
+15	erupshi	erupshi	unk	_	_	_	_	_
+16	ta	ta	PART	PART.CASE	_	_	_	_	gloss=(1) at; in; (2) (with verbs of movement) to
+17	re	re	unk|unk	unk|unk	_	_	_	_	gloss=(causative suffix)|gloss=three
+18	ainu	ainu	NOUN	unk	_	_	_	_	gloss=person
+19	roshki	roshki	VERB	_	_	_	_	_	gloss=rear
+20	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# ain_text = Awa , inne utara tumta tapne hawe okai utara ka okai , moshimap ye wa hawe okai utara ka okai : aige , nei sakayo son no ikkewe eraman ka eaikap chiki , chashi orota atura kuni ne kashpaotte nisa ruwe ne .
+1	Awa	awa	unk	unk	_	_	_	_	gloss=then
+2	,	,	PUNCT	_	_	_	_	_
+3	inne	inne	VERB|VERB	VERB.INTR|VERB.INTR	_	_	_	_	gloss=to be many people; to be a lot of people|gloss=to be many people; to be numerous people; to be densely populated
+4	utara	utara	unk	_	_	_	_	_	gloss=people
+5	tumta	tumta	VERB	_	_	_	_	_	gloss=amid
+6	tapne	tapne	_	_	_	_	_	_	gloss=thus
+7	hawe	hawe	unk	unk	_	_	_	_	gloss=it is said that
+8	okai	okai	VERB	_	_	_	_	_	gloss=abide
+9	utara	utara	unk	_	_	_	_	_	gloss=people
+10	ka	ka	NOUN|PART	NOUN.REL|PART	_	_	_	_	gloss=(on) top of (touching)|gloss=also; even; at all
+11	okai	okai	VERB	_	_	_	_	_	gloss=abide
+12	,	,	PUNCT	_	_	_	_	_
+13	moshimap	moshimap	unk	_	_	_	_	_	gloss=unfaithful
+14	ye	ye	VERB	VERB.TR	_	_	_	_	gloss=(1) to say something (2) to speak (a language)
+15	wa	wa	CONJ|PART|PART	CONJ|PART.CASE|PART.FIN	_	_	cc	_	gloss=and; and then; and as a result; and that's why|gloss=from; starting from on|gloss=I tell you; you know [a sentence final particle that adds emphasis to and softens the tone of what has been said.]
+16	hawe	hawe	unk	unk	_	_	_	_	gloss=it is said that
+17	okai	okai	VERB	_	_	_	_	_	gloss=abide
+18	utara	utara	unk	_	_	_	_	_	gloss=people
+19	ka	ka	NOUN|PART	NOUN.REL|PART	_	_	_	_	gloss=(on) top of (touching)|gloss=also; even; at all
+20	okai	okai	VERB	_	_	_	_	_	gloss=abide
+21	:	:	PUNCT	_	_	_	_	_
+22	aige	aige	_	_	_	_	_	_	gloss=meanwhile
+23	,	,	PUNCT	_	_	_	_	_
+24	nei	nei	_	_	_	_	_	_	gloss=according
+25	sakayo	sakayo	VERB	_	_	_	_	_	gloss=broll
+26	son	son	VERB	_	_	_	_	_	gloss=accurate
+27	no	no	CONJ	CONJ	_	_	_	_	gloss=(1) (after a negated clause) without doing; not doing and; by not doing (2) (after a positive clause) by doing; so that; as (being something); while (being something)
+28	ikkewe	ikkewe	VERB	_	_	_	_	_	gloss=absurd
+29	eraman	eraman	VERB	VERB.TR	_	_	_	_	gloss=to know something; to understand something; to have knowledge about something; to realize something; to remember something; to learn something. PL: eramuoka. Negative form: erampewtek
+30	ka	ka	NOUN|PART	NOUN.REL|PART	_	_	_	_	gloss=(on) top of (touching)|gloss=also; even; at all
+31	eaikap	eaikap	VERB	_	_	_	_	_	gloss=abortive
+32	chiki	chiki	NOUN	_	_	_	_	_	gloss=idol
+33	,	,	PUNCT	_	_	_	_	_
+34	chashi	chashi	VERB	_	_	_	_	_	gloss=castle
+35	orota	orota	VERB	_	_	_	_	_	gloss=accost
+36	atura	atura	VERB	_	_	_	_	_	gloss=led
+37	kuni	kuni	NOUN	NOUN.FORM	_	_	_	_	gloss=like that
+38	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+39	kashpaotte	kashpaotte	NOUN	_	_	0	root	_	gloss=bib
+40	nisa	nisa	unk	_	_	_	_	_	gloss=had
+41	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+42	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+43	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# ain_text = Kiristo oshiketa shine ainu ku eamkiri , ine pa ikashima wan pa etoko ( netobake oshiketa an hene ne ya ku eramushkare ; netobake soigeta an hene ne ya ku eramushkare ; Kamui eraman ) , nei a an guru anak ne re ikinne an kando orun auk nisa ruwe ne .
+1	Kiristo	kiristo	unk	_	_	_	_	_	gloss=Christ
+2	oshiketa	oshiketa	_	_	_	_	_	_	gloss=aboard
+3	shine	shine	unk	_	_	_	_	_	gloss=ten
+4	ainu	ainu	NOUN	unk	_	_	_	_	gloss=person
+5	ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	nsubj	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+6	eamkiri	eamkiri	VERB	_	_	_	_	_	gloss=recognize
+7	,	,	PUNCT	_	_	_	_	_
+8	ine	ine	VERB	_	_	_	_	_	gloss=being
+9	pa	pa	NOUN|VERB	NOUN|VERB.TR	_	_	npadvmod	_	gloss=year|gloss=to find something; to discover something; to detect something. Antonym: turaynu
+10	ikashima	ikashima	unk	_	_	_	_	_	gloss=twelve
+11	wan	wan	VERB	_	_	_	_	_	gloss=eleven
+12	pa	pa	NOUN|VERB	NOUN|VERB.TR	_	_	npadvmod	_	gloss=year|gloss=to find something; to discover something; to detect something. Antonym: turaynu
+13	etoko	etoko	VERB	_	_	_	_	_	gloss=afoot
+14	(	(	PUNCT	_	_	_	_	_
+15	netobake	netobake	NOUN	_	_	_	pobj	_	gloss=body
+16	oshiketa	oshiketa	_	_	_	_	_	_	gloss=aboard
+17	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+18	hene	hene	_	_	_	_	cc	_	gloss=and
+19	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+20	ya	ya	NOUN	NOUN.PLACE	_	_	_	_	gloss=(towards) the shore; (towards) the continent
+21	ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	nsubj	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+22	eramushkare	eramushkare	unk	_	_	_	_	_	gloss=Step
+23	;	;	PUNCT	_	_	_	_	_
+24	netobake	netobake	NOUN	_	_	_	pobj	_	gloss=body
+25	soigeta	soigeta	unk	_	_	_	_	_	gloss=hether
+26	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+27	hene	hene	_	_	_	_	cc	_	gloss=and
+28	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+29	ya	ya	NOUN	NOUN.PLACE	_	_	_	_	gloss=(towards) the shore; (towards) the continent
+30	ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	nsubj	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+31	eramushkare	eramushkare	unk	_	_	_	_	_	gloss=Step
+32	;	;	PUNCT	_	_	_	_	_
+33	Kamui	kamui	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+34	eraman	eraman	VERB	VERB.TR	_	_	_	_	gloss=to know something; to understand something; to have knowledge about something; to realize something; to remember something; to learn something. PL: eramuoka. Negative form: erampewtek
+35	)	)	PUNCT	_	_	_	_	_
+36	,	,	PUNCT	_	_	_	_	_
+37	nei	nei	_	_	_	_	_	_	gloss=according
+38	a	a	VERB|VERB	VERB.AUX|VERB.INTR	_	_	_	_	gloss=has ...ed (Expresses perfect)|gloss=to sit. PL: rok
+39	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+40	guru	guru	unk	_	_	_	_	_	gloss=l
+41	anak	anak	unk	_	_	_	_	_	gloss=is
+42	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+43	re	re	unk|unk	unk|unk	_	_	_	_	gloss=(causative suffix)|gloss=three
+44	ikinne	ikinne	_	_	_	_	_	_	gloss=again
+45	an	an	VERB	VERB.INTR	_	_	_	_	gloss=PL: oka. Negative form: isam. (1) to exist; to be (somewhere) (2) to live (somewhere)
+46	kando	kando	VERB	_	_	_	pobj	_	gloss=celestial
+47	orun	orun	unk	unk	_	_	_	_	gloss=to (directed toward)
+48	auk	auk	NOUN	_	_	_	_	_	gloss=allowance
+49	nisa	nisa	unk	_	_	_	_	_	gloss=had
+50	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+51	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+52	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# ain_text = Shinuma rengap gusu chi utara ishu kuni ne Kamui anak ne yaikota koro Shinen ne Poho moshirʼotta sange nisa ruwe ne gusu , tambe ani chi utara gusu Kamui omap ambe anukare nisa ruwe ne na .
+1	Shinuma	shinuma	PRON	_	_	_	pobj	_	gloss=he
+2	rengap	rengap	unk	_	_	_	_	_	gloss=benefit
+3	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+4	chi	chi	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+5	utara	utara	unk	_	_	_	_	_	gloss=people
+6	ishu	ishu	VERB	_	_	_	_	_	gloss=alive
+7	kuni	kuni	NOUN	NOUN.FORM	_	_	_	_	gloss=like that
+8	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+9	Kamui	kamui	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+10	anak	anak	unk	_	_	_	_	_	gloss=is
+11	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+12	yaikota	yaikota	VERB	_	_	_	_	_	gloss=appropriate
+13	koro	koro	VERB	_	_	_	_	_	gloss=abduct
+14	Shinen	shinen	unk	_	_	_	_	_	gloss=perish
+15	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+16	Poho	poho	unk	unk	_	_	conj	_	gloss=child
+17	moshirʼotta	moshirʼotta	unk	_	_	_	_	_
+18	sange	sange	NOUN	_	_	_	_	_	gloss=adduce
+19	nisa	nisa	unk	_	_	_	_	_	gloss=had
+20	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+21	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+22	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+23	,	,	PUNCT	_	_	_	_	_
+24	tambe	tambe	DET	unk	_	_	_	_	gloss=this
+25	ani	ani	ADV|VERB	ADV.POST|VERB.TR	_	_	_	_	gloss=by; with; by means of; using|gloss=to hold something; to carry something in one's hands/arms; to have something in one's hands/arms; hold in one's arms. PL: anpa
+26	chi	chi	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+27	utara	utara	unk	_	_	_	_	_	gloss=people
+28	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+29	Kamui	kamui	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+30	omap	omap	VERB	VERB.TR	_	_	_	_	gloss=[used when talking about children] cherish someone; to show one's love to someone; to caress someone
+31	ambe	ambe	NOUN	_	_	_	_	_	gloss=abeyance
+32	anukare	anukare	unk	_	_	_	_	_	gloss=arm
+33	nisa	nisa	unk	_	_	_	_	_	gloss=had
+34	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+35	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+36	na	na	ADV|CONJ|PART	ADV|CONJ|PART.FIN	_	_	_	_	gloss=still; still more; (not) yet|gloss=so ... [request/suggestion]|gloss=[A sentence final particle that adds force to what is said and expresses a reason for a request. The request itself is omitted: "I give you this so (take/have/eat it etc.)"]
+37	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# ain_text = Orowa , tane akoro shiwentep , onishnishi ku ki-hi ; ashiri ikashpaotte aokai gusu ku nuye korachi shomo ne , koroka , atpake wano chikorobe ne , nei ambe anak ne , uweutashpa uweomap ash ambe ne ruwe ne .
+1	Orowa	orowa	ADV/CONJ	ADV/CONJ	_	_	_	_	gloss=and then; after that
+2	,	,	PUNCT	_	_	_	_	_
+3	tane	tane	ADV	ADV	_	_	_	_	gloss=(1) now; just now; a moment ago; soon; in a moment (2) already
+4	akoro	akoro	_	_	_	_	_	_	gloss=our
+5	shiwentep	shiwentep	PRON	_	_	_	_	_	gloss=her
+6	,	,	PUNCT	_	_	_	_	_
+7	onishnishi	onishnishi	VERB	_	_	_	_	_	gloss=abet
+8	ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	nsubj	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+9	ki-hi	ki-hi	NOUN	_	_	_	_	_	gloss=action
+10	;	;	PUNCT	_	_	_	_	_
+11	ashiri	ashiri	_	_	_	_	amod	_	gloss=afresh
+12	ikashpaotte	ikashpaotte	VERB	_	_	_	_	_	gloss=command
+13	aokai	aokai	PRON	_	_	_	_	_	gloss=thee
+14	gusu	gusu	_	_	_	_	_	_	gloss=accordingly
+15	ku	ku	NOUN|unk|VERB	NOUN.AFF|PERSON MARKER|VERB.TR	_	_	nsubj	_	gloss=bow; bow trap|gloss=[Used in front of words starting with a consonant or /i/ sound] (1) the first person singular subject marker; 'I do' (2) my|gloss=(1) to drink something; to take something (medicine) (2) to smoke something (cigarette; pipe)
+16	nuye	nuye	VERB	VERB.TR	_	_	_	_	gloss=to write
+17	korachi	korachi	VERB	_	_	_	_	_	gloss=abominable
+18	shomo	shomo	PART	_	_	30	neg	_	gloss=not|Polarity=Neg
+19	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+20	,	,	PUNCT	_	_	_	_	_
+21	koroka	koroka	_	_	_	30	cc	_	gloss=but
+22	,	,	PUNCT	_	_	_	_	_
+23	atpake	atpake	unk	_	_	_	_	_	gloss=ound
+24	wano	wano	PART	PART.CASE	_	_	_	_	gloss=from; starting from on
+25	chikorobe	chikorobe	unk	_	_	_	_	_
+26	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+27	,	,	PUNCT	_	_	_	_	_
+28	nei	nei	_	_	_	_	_	_	gloss=according
+29	ambe	ambe	NOUN	_	_	_	_	_	gloss=abeyance
+30	anak	anak	AUX	_	_	0	root	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+31	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+32	,	,	PUNCT	_	_	_	_	_
+33	uweutashpa	uweutashpa	unk	_	_	_	_	_	gloss=U
+34	uweomap	uweomap	unk	_	_	_	_	_	gloss=express
+35	ash	ash	VERB	_	_	_	_	_	gloss=aloud
+36	ambe	ambe	NOUN	_	_	_	_	_	gloss=abeyance
+37	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+38	ruwe	ruwe	VERB	VERB.INTR	_	_	_	_	gloss=to be thick (circumference of objects, as an insult about humans)
+39	ne	ne	VERB|DET|PART	COP|DET|PART.CASE	_	_	_	_	gloss=to be|gloss=that (already mentioned); aforementioned|gloss=in (the role of); as
+40	.	.	PUNCT	_	_	_	_	_
+

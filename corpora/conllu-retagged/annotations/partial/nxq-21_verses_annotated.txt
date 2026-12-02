@@ -1,0 +1,940 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: nxq, Language: Naxi, Number of verses: 21
+## References: Hammarström, H., Forkel, R., Haspelmath, M., & Bank, S. (n.d.). Naxi (naxi1245). In Glottolog. Max Planck Institute for Evolutionary Anthropology. Retrieved November 1, 2026, from https://glottolog.org/resource/languoid/id/naxi1245 ; LaPolla, R. J. (2013, January). Fwd: New Naxi dictionary [Electronic mailing list message]. Tibeto-Burman Linguistics. https://listserv.linguistlist.org/pipermail/tibeto-burman-linguistics/2013-January/000215.html ; Michaud, A. (2013). [Review of the book A Naxi–Chinese–English dictionary, by T. M. Pinson]. Linguistics of the Tibeto-Burman Area, 36(2), 129–137. https://halshs.archives-ouvertes.fr/halshs-00867348 ; Pinson, T. M. (2000). The Naxi aspectual particles 'teiq' and 'neiq'. HAL. https://halshs.archives-ouvertes.fr/halshs-02126137 ; Pinson, T. M. (2012). Naqxi–Habaq–Yiyu ceeqdiail [A Naxi–Chinese–English dictionary]. Yunnan Minorities Publishing House. ; Pinson, T. M. (2024). Naxi–Chinese–English dictionary [Online dictionary]. SIL International ; Webonary. https://www.webonary.org/naxi/ ; Wichmann, S., Holman, E. W., & Brown, C. H. (Eds.). (2022). Naxi [Word list, compiled by A. Müller, from Deng & Wang, 2009]. In The ASJP database (Version 20). https://asjp.clld.org/languages/NAXI_2
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# nxq_text = Xi ddeegvl nee ddaha nigvl vqree bie me tal. Cheegvl gol lei pieq seil, elcheegvl gol lei zzerq, cheegvl gol lei liuq ddeeq seil, elcheegvl gol lei liuq jil seiq. Neeggeeq meegv Pv'laq la liuq ddeeq bbee, jelye gol la liuq ddeeq bbee chee zzaiq me tal.
+1	Xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=ess|conf=H
+2	ddeegvl	ddeegvl	NUM	_	NumType=Card	12	pobj	_	gloss=one:CLF|orig_gloss=one|conf=H
+3	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+4	ddaha	ddaha	NOUN	_	_	6	dobj	_	gloss=lord|orig_gloss=masters|conf=H
+5	nigvl	nigvl	NUM	_	NumType=Card	4	nummod	_	gloss=two:CLF|orig_gloss=two|conf=H
+6	vqree	vqree	VERB	_	_	0	root	_	gloss=serve|orig_gloss=serve|conf=H
+7	bie	bie	AUX	_	_	_	_	_	gloss=succeed|orig_gloss=that|conf=H
+8	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+9	tal	tal	AUX	_	_	_	_	_	gloss=can|orig_gloss=able|conf=H|SpaceAfter=No
+10	.	.	PUNCT	_	_	_	_	_	conf=H
+11	Cheegvl	cheegvl	PRON	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=ough|conf=H
+12	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+13	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+14	pieq	pieq	VERB	_	_	20	conj	_	gloss=love|orig_gloss=love|conf=H
+15	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+16	,	,	PUNCT	_	_	_	_	_	conf=H
+17	elcheegvl	elcheegvl	PRON	_	PronType=Dem	_	_	_	gloss=other:CLF|orig_gloss=You’re|conf=H
+18	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+19	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+20	zzerq	zzerq	VERB	_	_	_	ccomp	_	gloss=hate|orig_gloss=hate|conf=M|SpaceAfter=No
+21	,	,	PUNCT	_	_	_	_	_	conf=H
+22	cheegvl	cheegvl	PRON	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=man|conf=H
+23	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+24	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+25	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+26	ddeeq	ddeeq	ADJ	_	_	_	_	_	gloss=big|orig_gloss=grew|conf=H
+27	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+28	,	,	PUNCT	_	_	_	_	_	conf=H
+29	elcheegvl	elcheegvl	PRON	_	PronType=Dem	_	_	_	gloss=other:CLF|orig_gloss=You’re|conf=H
+30	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+31	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+32	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+33	jil	jil	ADJ	_	_	_	conj	_	gloss=small|orig_gloss=despise|conf=H
+34	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=as|conf=H|SpaceAfter=No
+35	.	.	PUNCT	_	_	_	_	_	conf=H
+36	Neeggeeq	neeggeeq	PRON	_	Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=2PL|orig_gloss=Stay|conf=M
+37	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+38	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+39	la	la	ADV	_	_	_	_	_	gloss=also|orig_gloss=also|conf=H
+40	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+41	ddeeq	ddeeq	ADJ	_	_	_	_	_	gloss=big|orig_gloss=grew|conf=H
+42	bbee	bbee	AUX	_	_	_	_	_	gloss=want|orig_gloss=worry|conf=H|SpaceAfter=No
+43	,	,	PUNCT	_	_	_	_	_	conf=H
+44	jelye	jelye	NOUN	_	_	_	conj	_	gloss=money|orig_gloss=money|conf=H
+45	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+46	la	la	ADV	_	_	_	_	_	gloss=also|orig_gloss=also|conf=H
+47	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+48	ddeeq	ddeeq	ADJ	_	_	_	_	_	gloss=big|orig_gloss=grew|conf=H
+49	bbee	bbee	AUX	_	_	_	_	_	gloss=want|orig_gloss=urn|conf=H
+50	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+51	zzaiq	zzaiq	AUX	_	_	_	_	_	gloss=accomplish|orig_gloss=city|conf=H
+52	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+53	tal	tal	AUX	_	_	_	_	_	gloss=can|orig_gloss=able|conf=H|SpaceAfter=No
+54	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# nxq_text = Nafggeeq ddee seeddv neif, xi ddeegvl chee yuq ddeeximei jjuq nal, ddeemei reedder pil ddubbei seil, xi cheegvl chee ggvcerq ggvmei teiq keel bel reedder gge cheemei lei shuq bbee me zo lail?
+1	Nafggeeq	nafggeeq	PRON	_	Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=2PL|orig_gloss=Th|conf=H
+2	ddee	ddee	NUM	_	NumType=Card	_	_	_	gloss=one|orig_gloss=cried|conf=H
+3	seeddv	seeddv	VERB	_	_	_	_	_	gloss=think|orig_gloss=imag|conf=H
+4	neif	neif	CCONJ	_	_	_	_	_	gloss=and|orig_gloss=sacred|conf=M|SpaceAfter=No
+5	,	,	PUNCT	_	_	_	_	_	conf=H
+6	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+7	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	pobj	_	gloss=one:CLF|orig_gloss=one|conf=H
+8	chee	chee	PART	_	_	_	auxpass	_	gloss=TOP|orig_gloss=is|conf=H
+9	yuq	yuq	NOUN	_	_	_	dobj	_	gloss=sheep|orig_gloss=sheep|conf=M
+10	ddeeximei	ddeeximei	NUM	_	NumType=Card	_	_	_	gloss=one:hundred|orig_gloss=Won’t|conf=M
+11	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H
+12	nal	nal	SCONJ	_	_	_	_	_	gloss=if|orig_gloss=seasoning|conf=M|SpaceAfter=No
+13	,	,	PUNCT	_	_	_	_	_	conf=H
+14	ddeemei	ddeemei	NUM	_	NumType=Card	_	_	_	gloss=one:CLF|orig_gloss=donkey|conf=M
+15	reedder	reedder	VERB	_	_	_	_	_	gloss=go.astray|orig_gloss=andered|conf=M
+16	pil	pil	PART	_	_	_	_	_	gloss=PRF|orig_gloss=then|conf=H
+17	ddubbei	ddubbei	SCONJ	_	_	_	_	_	gloss=if|orig_gloss=gets|conf=H
+18	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+19	,	,	PUNCT	_	_	_	_	_	conf=H
+20	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+21	cheegvl	cheegvl	DET	_	PronType=Dem	_	nsubj	_	gloss=this:CLF|orig_gloss=man|conf=H
+22	chee	chee	PART	_	_	_	auxpass	_	gloss=TOP|orig_gloss=is|conf=H
+23	ggvcerq	ggvcerq	NUM	_	NumType=Card	_	_	_	gloss=ninety|orig_gloss=Won’t|conf=M
+24	ggvmei	ggvmei	NUM	_	NumType=Card	_	_	_	gloss=nine|orig_gloss=Won’t|conf=M
+25	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+26	keel	keel	VERB	_	_	_	_	_	gloss=leave|orig_gloss=marries|conf=M
+27	bel	bel	PART	_	_	_	_	_	gloss=PTCP|orig_gloss=ol|conf=H
+28	reedder	reedder	VERB	_	_	_	_	_	gloss=go.astray|orig_gloss=andered|conf=M
+29	gge	gge	PART	_	_	7	prep	_	gloss=REL|orig_gloss=of|conf=H
+30	cheemei	cheemei	PRON	_	PronType=Dem	_	_	_	gloss=that:CLF|orig_gloss=beast|conf=M
+31	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+32	shuq	shuq	VERB	_	_	_	advcl	_	gloss=seek|orig_gloss=search|conf=H
+33	bbee	bbee	VERB	_	_	_	_	_	gloss=go|orig_gloss=urn|conf=H
+34	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+35	zo	zo	AUX	_	_	_	_	_	gloss=will|orig_gloss=completely|conf=H
+36	lail	lail	PART	_	_	_	_	_	gloss=Q|orig_gloss=Haven’t|conf=H|SpaceAfter=No
+37	?	?	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# nxq_text = Yisu nee “Ezee bbei yel ner lei?” shel milddo. Sibitail gge ninvq nee shel mei, “Ngvl kaq zzeeqgv teiq zzeeq cheekaq seil, ngaf sso nigvl gol ddeegvl ngvl gge yiqjuq zzeeq zherq hol, ddeegvl ngvl gge waijuq zzeeq zherq hol.”
+1	Yisu	yisu	PROPN	_	_	_	_	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+2	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+3	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+4	Ezee	ezee	PRON	_	PronType=Int	_	_	_	gloss=what|orig_gloss=use|conf=H
+5	bbei	bbei	VERB	_	_	_	punct	_	gloss=do|conf=H
+6	yel	yel	AUX	_	_	_	_	_	gloss=BEN|orig_gloss=given|conf=H
+7	ner	ner	AUX	_	_	_	_	_	gloss=should|orig_gloss=needs|conf=H
+8	lei	lei	PART	_	_	0	root	_	gloss=Q|orig_gloss=asked|conf=H|SpaceAfter=No
+9	?”	?”	PUNCT	_	_	_	_	_	conf=H
+10	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+11	milddo	milddo	VERB	_	_	_	_	_	gloss=ask|orig_gloss=tled|conf=H|SpaceAfter=No
+12	.	.	PUNCT	_	_	_	_	_	conf=H
+13	Sibitail	sibitail	PROPN	_	_	_	nsubj	_	gloss=Zebedee|orig_gloss=sons|conf=H
+14	gge	gge	PART	_	_	_	prep	_	gloss=GEN|orig_gloss=of|conf=H
+15	ninvq	ninvq	NOUN	_	_	_	_	_	gloss=wife|orig_gloss=wife|conf=H
+16	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+17	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+18	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+19	,	,	PUNCT	_	_	_	_	_	conf=H
+20	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+21	Ngvl	ngvl	PRON	_	Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG|orig_gloss=def|conf=H
+22	kaq	kaq	NOUN	_	_	_	_	_	gloss=king|orig_gloss=king|conf=H
+23	zzeeqgv	zzeeqgv	NOUN	_	_	_	_	_	gloss=throne|orig_gloss=throne|conf=H
+24	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+25	zzeeq	zzeeq	VERB	_	_	_	_	_	gloss=sit|orig_gloss=crossed|conf=H
+26	cheekaq	cheekaq	ADV	_	_	_	_	_	gloss=when|orig_gloss=deserve|conf=H
+27	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+28	,	,	PUNCT	_	_	_	_	_	conf=H
+29	ngaf	ngaf	PRON	_	Number=Sing|Person=1|Poss=Yes|PronType=Prs	13	poss	_	gloss=1SG.POSS|orig_gloss=my|conf=M
+30	sso	sso	NOUN	_	_	_	_	_	gloss=son|orig_gloss=son|conf=H
+31	nigvl	nigvl	NUM	_	NumType=Card	13	nummod	_	gloss=two:CLF|orig_gloss=two|conf=H
+32	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+33	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	npadvmod	_	gloss=one:CLF|orig_gloss=one|conf=H
+34	ngvl	ngvl	PRON	_	Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG|orig_gloss=Master|conf=H
+35	gge	gge	PART	_	_	_	prep	_	gloss=GEN|orig_gloss=of|conf=H
+36	yiqjuq	yiqjuq	NOUN	_	_	_	pobj	_	gloss=right.side|orig_gloss=right|conf=H
+37	zzeeq	zzeeq	VERB	_	_	_	_	_	gloss=sit|orig_gloss=crossed|conf=H
+38	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+39	hol	hol	PART	_	_	_	_	_	gloss=OPT|orig_gloss=glorious|conf=H|SpaceAfter=No
+40	,	,	PUNCT	_	_	_	_	_	conf=H
+41	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	npadvmod	_	gloss=one:CLF|orig_gloss=one|conf=H
+42	ngvl	ngvl	PRON	_	Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG|orig_gloss=Master|conf=H
+43	gge	gge	PART	_	_	_	prep	_	gloss=GEN|orig_gloss=of|conf=H
+44	waijuq	waijuq	NOUN	_	_	_	_	_	gloss=left.side|orig_gloss=crimin|conf=H
+45	zzeeq	zzeeq	VERB	_	_	_	_	_	gloss=sit|orig_gloss=crossed|conf=H
+46	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+47	hol	hol	PART	_	_	_	_	_	gloss=OPT|orig_gloss=ra|conf=H|SpaceAfter=No
+48	.”	.”	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# nxq_text = “Nini gguq seil Yuqyuilzif waq chee neeggeeq see meq. Xi Gge Sso cheegvl chee xi gge laqpu teiq guq yil, sheeqzeeljal gv dil zoq.”
+1	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+2	Nini	nini	NOUN	_	_	_	_	_	gloss=two:day|conf=M
+3	gguq	gguq	ADP	_	_	_	_	_	gloss=after|orig_gloss=sick|conf=M
+4	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=special|conf=H
+5	Yuqyuilzif	yuqyuilzif	PROPN	_	_	_	nsubj	_	gloss=Passover|orig_gloss=Passover|conf=H
+6	waq	waq	AUX	_	_	_	_	_	gloss=COP|orig_gloss=ures|conf=H
+7	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+8	neeggeeq	neeggeeq	PRON	_	Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=2PL|orig_gloss=e|conf=M
+9	see	see	VERB	_	_	_	advcl	_	gloss=know|orig_gloss=know|conf=H
+10	meq	meq	PART	_	_	_	_	_	gloss=ASSERT|orig_gloss=ili|conf=H|SpaceAfter=No
+11	.	.	PUNCT	_	_	_	_	_	conf=H
+12	Xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=ess|conf=H
+13	Gge	gge	PART	_	_	18	pobj	_	gloss=GEN|orig_gloss=Man|conf=H
+14	Sso	sso	NOUN	_	_	21	nsubjpass	_	gloss=son|orig_gloss=Son|conf=H
+15	cheegvl	cheegvl	DET	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=man|conf=H
+16	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+17	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+18	gge	gge	PART	_	_	14	prep	_	gloss=GEN|orig_gloss=of|conf=H
+19	laqpu	laqpu	NOUN	_	_	_	_	_	gloss=hand|orig_gloss=betrayed|conf=M
+20	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+21	guq	guq	VERB	_	_	_	conj	_	gloss=hand.over|orig_gloss=handed|conf=M
+22	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+23	,	,	PUNCT	_	_	_	_	_	conf=H
+24	sheeqzeeljal	sheeqzeeljal	NOUN	_	_	_	_	_	gloss=cross|orig_gloss=cross|conf=H
+25	gv	gv	ADP	_	_	_	_	_	gloss=on|orig_gloss=mountain|conf=M
+26	dil	dil	VERB	_	_	21	advcl	_	gloss=crucify|orig_gloss=crucified|conf=H
+27	zoq	zoq	AUX	_	_	_	_	_	gloss=must|orig_gloss=flog|conf=M|SpaceAfter=No
+28	.”	.”	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# nxq_text = “Tee nee shel jji mei, meegv Pv'laq jjiq chee tee nee kailkai pil seil, seelha loq nee lei ceel tv loq zeel.”
+1	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+2	Tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=prince|conf=H
+3	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+4	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+5	jji	jji	PART	_	_	_	_	_	gloss=EXP|orig_gloss=cr|conf=H
+6	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+7	,	,	PUNCT	_	_	_	_	_	conf=H
+8	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+9	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+10	jjiq	jjiq	NOUN	_	_	_	_	_	gloss=house|orig_gloss=water|conf=H
+11	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+12	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+13	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+14	kailkai	kailkai	VERB	_	_	_	_	_	gloss=destroy|orig_gloss=emple|conf=M
+15	pil	pil	PART	_	_	_	_	_	gloss=PRF|orig_gloss=then|conf=H
+16	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+17	,	,	PUNCT	_	_	_	_	_	conf=H
+18	seelha	seelha	NOUN	_	_	_	nummod	_	gloss=three:day|orig_gloss=three|conf=H
+19	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+20	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+21	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+22	ceel	ceel	VERB	_	_	_	_	_	gloss=build|orig_gloss=kn|conf=H
+23	tv	tv	AUX	_	_	_	_	_	gloss=complete|orig_gloss=enter|conf=H
+24	loq	loq	AUX	_	_	_	_	_	gloss=can|orig_gloss=lo|conf=H
+25	zeel	zeel	PART	_	_	_	_	_	gloss=QUOT|orig_gloss=rebu|conf=H|SpaceAfter=No
+26	.”	.”	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# nxq_text = Meiqtvq ceiqddeegvl bbei Ja'lillil tv pil seil, Yisu nee teiq guaguaq gge jjuq cheejjuq gv lei heq.
+1	Meiqtvq	meiqtvq	NOUN	_	_	_	_	_	gloss=disciple|orig_gloss=meant|conf=H
+2	ceiqddeegvl	ceiqddeegvl	NUM	_	NumType=Card	_	_	_	gloss=eleven:CLF|conf=H
+3	bbei	bbei	ADV	_	_	_	punct	_	gloss=all|conf=H
+4	Ja'lillil	ja'lillil	PROPN	_	_	_	pobj	_	gloss=Galilee|orig_gloss=Galilee|conf=H
+5	tv	tv	VERB	_	_	_	_	_	gloss=arrive|orig_gloss=enter|conf=H
+6	pil	pil	PART	_	_	_	_	_	gloss=PRF|orig_gloss=then|conf=H
+7	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+8	,	,	PUNCT	_	_	_	_	_	conf=H
+9	Yisu	yisu	PROPN	_	_	_	nsubj	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+10	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+11	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+12	guaguaq	guaguaq	VERB	_	_	_	_	_	gloss=command|conf=M
+13	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+14	jjuq	jjuq	NOUN	_	_	_	_	_	gloss=mountain|orig_gloss=birth|conf=H
+15	cheejjuq	cheejjuq	NOUN	_	_	_	_	_	gloss=that.place|orig_gloss=very|conf=M
+16	gv	gv	ADP	_	_	_	pobj	_	gloss=on|orig_gloss=mountain|conf=M
+17	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+18	heq	heq	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=Mount|conf=H|SpaceAfter=No
+19	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# nxq_text = Aisifreef cheeni Yisu neif meiqtvq zzei lee ku nee jji neiq mei, meiqtvq nee zzeibeq peel zzee neiq ye.
+1	Aisifreef	aisifreef	PROPN	_	_	_	compound	_	gloss=Sabbath|orig_gloss=Sabbath|conf=H
+2	cheeni	cheeni	NOUN	_	_	_	_	_	gloss=that:day|orig_gloss=cust|conf=H
+3	Yisu	yisu	PROPN	_	_	_	nsubj	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+4	neif	neif	CCONJ	_	_	_	_	_	gloss=and|orig_gloss=nor|conf=H
+5	meiqtvq	meiqtvq	NOUN	_	_	_	nsubj	_	gloss=disciple|orig_gloss=disciples|conf=H
+6	zzei	zzei	NOUN	_	_	_	pobj	_	gloss=grain|orig_gloss=grain|conf=H
+7	lee	lee	NOUN	_	_	_	_	_	gloss=field|orig_gloss=turn|conf=H
+8	ku	ku	ADP	_	_	_	_	_	gloss=along|orig_gloss=gates|conf=H
+9	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+10	jji	jji	VERB	_	_	_	_	_	gloss=walk|orig_gloss=cr|conf=H
+11	neiq	neiq	PART	_	_	_	_	_	gloss=PROG|orig_gloss=’s|conf=H
+12	mei	mei	PART	_	_	_	_	_	gloss=NMLZ|conf=H|SpaceAfter=No
+13	,	,	PUNCT	_	_	_	_	_	conf=H
+14	meiqtvq	meiqtvq	NOUN	_	_	_	nsubj	_	gloss=disciple|orig_gloss=disciples|conf=H
+15	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+16	zzeibeq	zzeibeq	NOUN	_	_	_	_	_	gloss=ear.of.grain|conf=M
+17	peel	peel	VERB	_	_	_	_	_	gloss=pluck|orig_gloss=igs|conf=M
+18	zzee	zzee	VERB	_	_	_	_	_	gloss=eat|orig_gloss=ars|conf=H
+19	neiq	neiq	PART	_	_	_	_	_	gloss=PROG|orig_gloss=’s|conf=H
+20	ye	ye	PART	_	_	_	_	_	gloss=DECL|orig_gloss=stick|conf=H|SpaceAfter=No
+21	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# nxq_text = Zujal seeqzzee cheegvl nee Yisu gol shel mei, “Seeqzzee, ngvl nee shel chee eseelggeeq bbei hof meq, meegv Pv'laq chee ddeegvl dal jjuq meq, bif gge pv'laq ddeegvl la me jjuq.
+1	Zujal	zujal	NOUN	_	_	_	amod	_	gloss=scribe|orig_gloss=religious|conf=M
+2	seeqzzee	seeqzzee	NOUN	_	_	_	amod	_	gloss=teacher|orig_gloss=religious|conf=H
+3	cheegvl	cheegvl	DET	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=man|conf=H
+4	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+5	Yisu	yisu	PROPN	_	_	_	_	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+6	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+7	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+8	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+9	,	,	PUNCT	_	_	_	_	_	conf=H
+10	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+11	Seeqzzee	seeqzzee	NOUN	_	_	_	npadvmod	_	gloss=teacher|orig_gloss=Teacher|conf=H|SpaceAfter=No
+12	,	,	PUNCT	_	_	_	_	_	conf=H
+13	ngvl	ngvl	PRON	_	Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG|orig_gloss=Master|conf=H
+14	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+15	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+16	chee	chee	PART	_	_	_	ccomp	_	gloss=TOP|orig_gloss=is|conf=H
+17	eseelggeeq	eseelggeeq	NOUN	_	_	_	_	_	gloss=truth|orig_gloss=fac|conf=M
+18	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+19	hof	hof	ADJ	_	_	_	_	_	gloss=good|orig_gloss=fate|conf=M
+20	meq	meq	PART	_	_	_	_	_	gloss=ASSERT|orig_gloss=Human|conf=H|SpaceAfter=No
+21	,	,	PUNCT	_	_	_	_	_	conf=H
+22	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+23	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+24	chee	chee	PART	_	_	_	ccomp	_	gloss=TOP|orig_gloss=is|conf=H
+25	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	nummod	_	gloss=one:CLF|orig_gloss=one|conf=H
+26	dal	dal	ADV	_	_	25	advmod	_	gloss=only|orig_gloss=only|conf=H
+27	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H
+28	meq	meq	PART	_	_	_	_	_	gloss=ASSERT|orig_gloss=Human|conf=H|SpaceAfter=No
+29	,	,	PUNCT	_	_	_	_	_	conf=H
+30	bif	bif	ADJ	_	_	_	_	_	gloss=other|orig_gloss=else|conf=M
+31	gge	gge	PART	_	_	_	prep	_	gloss=ATTR|orig_gloss=of|conf=H
+32	pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=gods|conf=H
+33	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	nummod	_	gloss=one:CLF|orig_gloss=one|conf=H
+34	la	la	ADV	_	_	_	_	_	gloss=even|orig_gloss=also|conf=H
+35	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+36	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H|SpaceAfter=No
+37	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# nxq_text = Yisu lei wul ceeq seil, meiqtvq chee seelgv teiq yilngvq bbei ddoq yil, Bideif gol shel mei, “Simeiq, neeq teiq yilngvq seiq lail? Nvlmei zeiq bbei ddeekaq teiq hu me tal lail?
+1	Yisu	yisu	PROPN	_	_	_	_	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+2	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+3	wul	wul	VERB	_	_	_	_	_	gloss=return|orig_gloss=oc|conf=M
+4	ceeq	ceeq	VERB	_	_	_	_	_	gloss=come|orig_gloss=demons|conf=H
+5	seil	seil	PART	_	_	_	prep	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+6	,	,	PUNCT	_	_	_	_	_	conf=H
+7	meiqtvq	meiqtvq	NOUN	_	_	11	nsubj	_	gloss=disciple|orig_gloss=disciples|conf=H
+8	chee	chee	DET	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=is|conf=H
+9	seelgv	seelgv	NUM	_	NumType=Card	_	_	_	gloss=three:CLF|orig_gloss=sickle|conf=H
+10	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+11	yilngvq	yilngvq	VERB	_	_	_	acomp	_	gloss=sleep|orig_gloss=asleep|conf=H
+12	bbei	bbei	SCONJ	_	_	_	punct	_	gloss=COMP|conf=H
+13	ddoq	ddoq	VERB	_	_	_	_	_	gloss=see|orig_gloss=shin|conf=H
+14	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+15	,	,	PUNCT	_	_	_	_	_	conf=H
+16	Bideif	bideif	PROPN	_	_	17	pobj	_	gloss=Peter|orig_gloss=Peter|conf=H
+17	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+18	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+19	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+20	,	,	PUNCT	_	_	_	_	_	conf=H
+21	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+22	Simeiq	simeiq	PROPN	_	_	_	npadvmod	_	gloss=Simon|orig_gloss=Simon|conf=H|SpaceAfter=No
+23	,	,	PUNCT	_	_	_	_	_	conf=H
+24	neeq	neeq	PRON	_	Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG|orig_gloss=E|conf=M
+25	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+26	yilngvq	yilngvq	VERB	_	_	_	acomp	_	gloss=sleep|orig_gloss=asleep|conf=H
+27	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=matters|conf=H
+28	lail	lail	PART	_	_	_	_	_	gloss=Q|orig_gloss=Haven’t|conf=H|SpaceAfter=No
+29	?	?	PUNCT	_	_	_	_	_	conf=H
+30	Nvlmei	nvlmei	NOUN	_	_	_	_	_	gloss=heart|orig_gloss=ert|conf=H
+31	zeiq	zeiq	VERB	_	_	_	_	_	gloss=use|orig_gloss=edly|conf=M
+32	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+33	ddeekaq	ddeekaq	NOUN	_	_	_	_	_	gloss=a.moment|orig_gloss=ying|conf=M
+34	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+35	hu	hu	VERB	_	_	_	_	_	gloss=watch|orig_gloss=cust|conf=M
+36	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+37	tal	tal	AUX	_	_	_	_	_	gloss=can|orig_gloss=ea|conf=H
+38	lail	lail	PART	_	_	_	_	_	gloss=Q|orig_gloss=Haven’t|conf=H|SpaceAfter=No
+39	?	?	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# nxq_text = Elchee'loq nee ceeq gge kaq Sadail nee tee gol lucerqhal nvlmei zhelzhe seiq. Elcheenihal Yisu ddeesiuq la me zzee yil, lucerqhal ggv seil, ha ruf ceeq ye.
+1	Elchee'loq	elchee'loq	ADV	_	PronType=Dem	_	_	_	gloss=there|orig_gloss=mist|conf=M
+2	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+3	ceeq	ceeq	VERB	_	_	_	_	_	gloss=come|orig_gloss=demons|conf=H
+4	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+5	kaq	kaq	NOUN	_	_	_	_	_	gloss=time|orig_gloss=king|conf=H
+6	Sadail	sadail	PROPN	_	_	_	_	_	gloss=Satan|orig_gloss=Satan|conf=H
+7	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+8	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+9	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+10	lucerqhal	lucerqhal	NOUN	_	_	_	_	_	gloss=forty:day|orig_gloss=tempt|conf=M
+11	nvlmei	nvlmei	NOUN	_	_	_	_	_	gloss=heart|orig_gloss=encouraged|conf=H
+12	zhelzhe	zhelzhe	VERB	_	_	_	_	_	gloss=tempt|orig_gloss=trap|conf=H
+13	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=as|conf=H|SpaceAfter=No
+14	.	.	PUNCT	_	_	_	_	_	conf=H
+15	Elcheenihal	elcheenihal	ADV	_	_	_	_	_	gloss=afterwards|conf=M
+16	Yisu	yisu	PROPN	_	_	_	nsubj	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+17	ddeesiuq	ddeesiuq	NOUN	_	_	_	dobj	_	gloss=anything|orig_gloss=nothing|conf=M
+18	la	la	ADV	_	_	_	_	_	gloss=even|orig_gloss=also|conf=H
+19	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+20	zzee	zzee	VERB	_	_	_	_	_	gloss=eat|orig_gloss=ars|conf=H
+21	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+22	,	,	PUNCT	_	_	_	_	_	conf=H
+23	lucerqhal	lucerqhal	NOUN	_	_	_	_	_	gloss=forty:day|orig_gloss=tempt|conf=M
+24	ggv	ggv	VERB	_	_	_	_	_	gloss=pass|orig_gloss=later|conf=H
+25	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+26	,	,	PUNCT	_	_	_	_	_	conf=H
+27	ha	ha	NOUN	_	_	_	_	_	gloss=food|orig_gloss=feeding|conf=H
+28	ruf	ruf	ADJ	_	_	_	_	_	gloss=hungry|conf=L
+29	ceeq	ceeq	VERB	_	_	_	_	_	gloss=come|orig_gloss=demons|conf=H
+30	ye	ye	PART	_	_	_	_	_	gloss=DECL|orig_gloss=stick|conf=H|SpaceAfter=No
+31	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# nxq_text = Zherqweq ddeegvl nee ddaha nigvl vqree bie me tal. Cheegvl gol lei pieq seil, elcheegvl gol lei zzerq seiq; cheegvl gol lei liuq ddeeq seil, elcheegvl gol lei liuq jil seiq. Neeggeeq meegv Pv'laq gol la liuq ddeeq bbee, jelye gol la liuq ddeeq bbee chee zzaiq me tal.”
+1	Zherqweq	zherqweq	NOUN	_	_	_	_	_	gloss=servant|orig_gloss=turning|conf=H
+2	ddeegvl	ddeegvl	NUM	_	NumType=Card	12	pobj	_	gloss=one:CLF|orig_gloss=one|conf=H
+3	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+4	ddaha	ddaha	NOUN	_	_	6	dobj	_	gloss=lord|orig_gloss=masters|conf=H
+5	nigvl	nigvl	NUM	_	NumType=Card	4	nummod	_	gloss=two:CLF|orig_gloss=two|conf=H
+6	vqree	vqree	VERB	_	_	0	root	_	gloss=serve|orig_gloss=serve|conf=H
+7	bie	bie	AUX	_	_	_	_	_	gloss=succeed|orig_gloss=that|conf=H
+8	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+9	tal	tal	AUX	_	_	_	_	_	gloss=can|orig_gloss=able|conf=H|SpaceAfter=No
+10	.	.	PUNCT	_	_	_	_	_	conf=H
+11	Cheegvl	cheegvl	PRON	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=ough|conf=H
+12	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+13	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+14	pieq	pieq	VERB	_	_	_	conj	_	gloss=love|orig_gloss=love|conf=H
+15	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+16	,	,	PUNCT	_	_	_	_	_	conf=H
+17	elcheegvl	elcheegvl	PRON	_	PronType=Dem	_	_	_	gloss=other:CLF|orig_gloss=You’re|conf=H
+18	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+19	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+20	zzerq	zzerq	VERB	_	_	_	_	_	gloss=hate|orig_gloss=hates|conf=M
+21	seiq	seiq	PART	_	_	_	det	_	gloss=CRS|orig_gloss=both|conf=H|SpaceAfter=No
+22	;	;	PUNCT	_	_	_	_	_	conf=H
+23	cheegvl	cheegvl	PRON	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=man|conf=H
+24	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+25	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+26	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+27	ddeeq	ddeeq	ADJ	_	_	_	_	_	gloss=big|orig_gloss=grew|conf=H
+28	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+29	,	,	PUNCT	_	_	_	_	_	conf=H
+30	elcheegvl	elcheegvl	PRON	_	PronType=Dem	_	_	_	gloss=other:CLF|orig_gloss=You’re|conf=H
+31	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+32	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+33	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+34	jil	jil	ADJ	_	_	_	conj	_	gloss=small|orig_gloss=despise|conf=H
+35	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=as|conf=H|SpaceAfter=No
+36	.	.	PUNCT	_	_	_	_	_	conf=H
+37	Neeggeeq	neeggeeq	PRON	_	Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=2PL|orig_gloss=Stay|conf=M
+38	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+39	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+40	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+41	la	la	ADV	_	_	_	_	_	gloss=also|orig_gloss=also|conf=H
+42	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+43	ddeeq	ddeeq	ADJ	_	_	_	_	_	gloss=big|orig_gloss=grew|conf=H
+44	bbee	bbee	AUX	_	_	_	_	_	gloss=want|orig_gloss=worry|conf=H|SpaceAfter=No
+45	,	,	PUNCT	_	_	_	_	_	conf=H
+46	jelye	jelye	NOUN	_	_	_	conj	_	gloss=money|orig_gloss=money|conf=H
+47	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+48	la	la	ADV	_	_	_	_	_	gloss=also|orig_gloss=also|conf=H
+49	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+50	ddeeq	ddeeq	ADJ	_	_	_	_	_	gloss=big|orig_gloss=grew|conf=H
+51	bbee	bbee	AUX	_	_	_	_	_	gloss=want|orig_gloss=urn|conf=H
+52	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+53	zzaiq	zzaiq	AUX	_	_	_	_	_	gloss=accomplish|orig_gloss=city|conf=H
+54	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+55	tal	tal	AUX	_	_	_	_	_	gloss=can|orig_gloss=cannot|conf=H|SpaceAfter=No
+56	.”	.”	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# nxq_text = Geflieqba shel miq gge meiqtvq cheegvl nee shel mei, “Yi'lulsa'leiq jjuq mei, cheenihal Yi'lulsa'leiq nee tv gge sher me see gge xi chee ngvl dal jjuq zo me.”
+1	Geflieqba	geflieqba	PROPN	_	_	_	_	_	gloss=Cleopas|conf=H
+2	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+3	miq	miq	NOUN	_	_	_	_	_	gloss=name|orig_gloss=name|conf=H
+4	gge	gge	PART	_	_	_	prep	_	gloss=GEN|orig_gloss=of|conf=H
+5	meiqtvq	meiqtvq	NOUN	_	_	_	_	_	gloss=disciple|orig_gloss=disciples|conf=H
+6	cheegvl	cheegvl	DET	_	PronType=Dem	_	_	_	gloss=this:CLF|orig_gloss=man|conf=H
+7	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+8	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+9	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+10	,	,	PUNCT	_	_	_	_	_	conf=H
+11	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+12	Yi'lulsa'leiq	yi'lulsa'leiq	PROPN	_	_	_	_	_	gloss=Jerusalem|orig_gloss=aughters|conf=H
+13	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H
+14	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+15	,	,	PUNCT	_	_	_	_	_	conf=H
+16	cheenihal	cheenihal	NOUN	_	_	_	amod	_	gloss=these.days|orig_gloss=few|conf=M
+17	Yi'lulsa'leiq	yi'lulsa'leiq	PROPN	_	_	_	pobj	_	gloss=Jerusalem|orig_gloss=Jerusalem|conf=H
+18	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+19	tv	tv	VERB	_	_	_	_	_	gloss=arrive|orig_gloss=enter|conf=H
+20	gge	gge	PART	_	_	_	prep	_	gloss=REL|orig_gloss=of|conf=H
+21	sher	sher	NOUN	_	_	_	_	_	gloss=thing|orig_gloss=done|conf=H
+22	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+23	see	see	VERB	_	_	_	_	_	gloss=know|orig_gloss=know|conf=H
+24	gge	gge	PART	_	_	_	prep	_	gloss=REL|orig_gloss=of|conf=H
+25	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+26	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+27	ngvl	ngvl	PRON	_	Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG|orig_gloss=Master|conf=H
+28	dal	dal	ADV	_	_	_	amod	_	gloss=only|orig_gloss=only|conf=H
+29	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H
+30	zo	zo	AUX	_	_	_	_	_	gloss=will|orig_gloss=completely|conf=H
+31	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=wonder|conf=H|SpaceAfter=No
+32	.”	.”	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# nxq_text = Yisu nee shel mei, “Nafggeeq liuq bbee laq.” Tafggeeq chee tee ddeecei bbei hee yil, tee sseifgv teiq zzeeq mei liuq hee. Elcheekaq chee mailnilko gge seeldiai ddaq waq. Elcheehal tafggeeq Yisu kee yil seiq.
+1	Yisu	yisu	PROPN	_	_	_	_	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+2	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+3	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+4	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+5	,	,	PUNCT	_	_	_	_	_	conf=H
+6	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+7	Nafggeeq	nafggeeq	PRON	_	Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=2PL|orig_gloss=ub|conf=H
+8	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+9	bbee	bbee	VERB	_	_	_	_	_	gloss=go|orig_gloss=urn|conf=H
+10	laq	laq	PART	_	_	_	_	_	gloss=HORT|orig_gloss=Sit|conf=H|SpaceAfter=No
+11	.”	.”	PUNCT	_	_	_	_	_	conf=H
+12	Tafggeeq	tafggeeq	PRON	_	Number=Plur|Person=3|PronType=Prs	36	nsubj	_	gloss=3PL|orig_gloss=they|conf=H
+13	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+14	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	pobj	_	gloss=3SG|orig_gloss=him|conf=H
+15	ddeecei	ddeecei	ADV	_	_	_	_	_	gloss=together|orig_gloss=I|conf=M
+16	bbei	bbei	PART	_	_	36	punct	_	gloss=ADVZ|conf=H
+17	hee	hee	VERB	_	_	_	advcl	_	gloss=go.PST|orig_gloss=went|conf=H
+18	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+19	,	,	PUNCT	_	_	_	_	_	conf=H
+20	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	pobj	_	gloss=3SG|orig_gloss=him|conf=H
+21	sseifgv	sseifgv	NOUN	_	_	_	advmod	_	gloss=place.where|orig_gloss=where|conf=M
+22	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+23	zzeeq	zzeeq	VERB	_	_	_	_	_	gloss=sit|orig_gloss=crossed|conf=H
+24	mei	mei	PART	_	_	_	_	_	gloss=NMLZ|orig_gloss=so|conf=H
+25	liuq	liuq	VERB	_	_	_	_	_	gloss=look|orig_gloss=ressed|conf=H
+26	hee	hee	VERB	_	_	_	advcl	_	gloss=go.PST|orig_gloss=went|conf=H|SpaceAfter=No
+27	.	.	PUNCT	_	_	_	_	_	conf=H
+28	Elcheekaq	elcheekaq	ADV	_	_	_	_	_	gloss=then|orig_gloss=buy|conf=M
+29	chee	chee	DET	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=is|conf=H
+30	mailnilko	mailnilko	NOUN	_	_	_	attr	_	gloss=afternoon|orig_gloss=o’clock|conf=L
+31	gge	gge	PART	_	_	_	prep	_	gloss=GEN|orig_gloss=of|conf=H
+32	seeldiai	seeldiai	NOUN	_	_	_	_	_	gloss=hour|conf=L
+33	ddaq	ddaq	ADV	_	_	_	_	_	gloss=about|orig_gloss=noon|conf=M
+34	waq	waq	AUX	_	_	_	_	_	gloss=COP|orig_gloss=ularly|conf=H|SpaceAfter=No
+35	.	.	PUNCT	_	_	_	_	_	conf=H
+36	Elcheehal	elcheehal	ADV	_	_	_	conj	_	gloss=then|orig_gloss=remained|conf=M
+37	tafggeeq	tafggeeq	PRON	_	Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL|orig_gloss=them|conf=H
+38	Yisu	yisu	PROPN	_	_	_	_	_	gloss=Jesus|orig_gloss=Jesus|conf=H
+39	kee	kee	ADP	_	_	_	_	_	gloss=at|orig_gloss=visit|conf=H
+40	yil	yil	VERB	_	_	_	_	_	gloss=stay|orig_gloss=bed|conf=H
+41	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=as|conf=H|SpaceAfter=No
+42	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# nxq_text = “Meegv Pv'laq nee ddiuq loq xi gol pieq yil, tee gge haiqssoji neegaif xi gol yel seiq. Chee zeeggeeq nee tee gol ggee gge xi leel waf seil, ceeq ddiuq loq nee mie sei me zherq dal messaq, dvqcherl baqssee bbei meegv Pv'laq kee hiul tal gge mie ddee zherq zo melsee.
+1	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+2	Meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Heaven|conf=H
+3	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+4	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+5	ddiuq	ddiuq	NOUN	_	_	_	_	_	gloss=world|orig_gloss=Kingdom|conf=H
+6	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+7	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+8	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+9	pieq	pieq	VERB	_	_	_	_	_	gloss=love|orig_gloss=love|conf=H
+10	yil	yil	SCONJ	_	_	_	mark	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+11	,	,	PUNCT	_	_	_	_	_	conf=H
+12	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	pobj	_	gloss=3SG|orig_gloss=him|conf=H
+13	gge	gge	PART	_	_	_	_	_	gloss=GEN|orig_gloss=of|conf=H
+14	haiqssoji	haiqssoji	NOUN	_	_	0	root	_	gloss=only.son|orig_gloss=loved|conf=M
+15	neegaif	neegaif	ADV	_	_	_	_	_	gloss=even|orig_gloss=unt|conf=H
+16	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+17	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+18	yel	yel	VERB	_	_	_	_	_	gloss=give|orig_gloss=given|conf=H
+19	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=as|conf=H|SpaceAfter=No
+20	.	.	PUNCT	_	_	_	_	_	conf=H
+21	Chee	chee	DET	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=ily|conf=H
+22	zeeggeeq	zeeggeeq	NOUN	_	_	_	_	_	gloss=reason|orig_gloss=earlier|conf=H
+23	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+24	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	pobj	_	gloss=3SG|orig_gloss=him|conf=H
+25	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+26	ggee	ggee	VERB	_	_	_	_	_	gloss=believe|orig_gloss=believe|conf=H
+27	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+28	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+29	leel	leel	PART	_	_	_	_	_	gloss=TOP|orig_gloss=meat|conf=H
+30	waf	waf	SCONJ	_	_	_	_	_	gloss=if|orig_gloss=statue|conf=M
+31	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+32	,	,	PUNCT	_	_	_	_	_	conf=H
+33	ceeq	ceeq	VERB	_	_	_	_	_	gloss=come|orig_gloss=demons|conf=H
+34	ddiuq	ddiuq	NOUN	_	_	_	_	_	gloss=world|orig_gloss=Kingdom|conf=H
+35	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+36	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+37	mie	mie	NOUN	_	_	_	dobj	_	gloss=life|orig_gloss=life|conf=H
+38	sei	sei	VERB	_	_	_	_	_	gloss=perish|orig_gloss=finished|conf=M
+39	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+40	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+41	dal	dal	ADV	_	_	_	conj	_	gloss=only|orig_gloss=only|conf=H
+42	messaq	messaq	CCONJ	_	_	_	_	_	gloss=but.rather|orig_gloss=enemies|conf=H|SpaceAfter=No
+43	,	,	PUNCT	_	_	_	_	_	conf=H
+44	dvqcherl	dvqcherl	NOUN	_	_	_	_	_	gloss=forever|orig_gloss=forever|conf=H
+45	baqssee	baqssee	NOUN	_	_	37	amod	_	gloss=forever|orig_gloss=eternal|conf=H
+46	bbei	bbei	PART	_	_	14	punct	_	gloss=ADVZ|conf=H
+47	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+48	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+49	kee	kee	ADP	_	_	_	_	_	gloss=at|orig_gloss=visit|conf=H
+50	hiul	hiul	VERB	_	_	_	_	_	gloss=stand|orig_gloss=standing|conf=M
+51	tal	tal	AUX	_	_	_	_	_	gloss=can|orig_gloss=ea|conf=H
+52	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+53	mie	mie	NOUN	_	_	_	dobj	_	gloss=life|orig_gloss=life|conf=H
+54	ddee	ddee	NUM	_	NumType=Card	_	_	_	gloss=one|orig_gloss=cried|conf=H
+55	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+56	zo	zo	AUX	_	_	_	_	_	gloss=will|orig_gloss=completely|conf=H
+57	melsee	melsee	PART	_	_	_	_	_	gloss=IPFV|orig_gloss=better|conf=H|SpaceAfter=No
+58	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# nxq_text = Dalweil chee siaizhee waq. Chee seiqmei tee see meq, meegv Pv'laq nee tee gol faqsheel bbei shel jji mei, tee gge mailcherl gol nee ddeegvl ggeq seeq yil, tee gge kaq zzeeqgv zzeeq zherq bbee zeel.
+1	Dalweil	dalweil	PROPN	_	_	_	poss	_	gloss=David|orig_gloss=David|conf=H
+2	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+3	siaizhee	siaizhee	NOUN	_	_	_	attr	_	gloss=prophet|orig_gloss=prophet|conf=H
+4	waq	waq	AUX	_	_	_	_	_	gloss=COP|orig_gloss=ularly|conf=H|SpaceAfter=No
+5	.	.	PUNCT	_	_	_	_	_	conf=H
+6	Chee	chee	PRON	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=ily|conf=H
+7	seiqmei	seiqmei	CCONJ	_	_	_	_	_	gloss=and.also|orig_gloss=listens|conf=H
+8	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+9	see	see	VERB	_	_	_	_	_	gloss=know|orig_gloss=know|conf=H
+10	meq	meq	PART	_	_	_	_	_	gloss=ASSERT|orig_gloss=Human|conf=H|SpaceAfter=No
+11	,	,	PUNCT	_	_	_	_	_	conf=H
+12	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+13	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+14	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+15	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+16	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+17	faqsheel	faqsheel	NOUN	_	_	_	pobj	_	gloss=oath|orig_gloss=oath|conf=H
+18	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+19	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+20	jji	jji	PART	_	_	_	_	_	gloss=EXP|orig_gloss=cr|conf=H
+21	mei	mei	PART	_	_	_	_	_	gloss=NMLZ|conf=H|SpaceAfter=No
+22	,	,	PUNCT	_	_	_	_	_	conf=H
+23	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+24	gge	gge	PART	_	_	28	prep	_	gloss=GEN|orig_gloss=of|conf=H
+25	mailcherl	mailcherl	NOUN	_	_	_	_	_	gloss=descendant|orig_gloss=descend|conf=M
+26	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+27	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+28	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	nsubj	_	gloss=one:CLF|orig_gloss=one|conf=H
+29	ggeq	ggeq	VERB	_	_	_	_	_	gloss=rise|orig_gloss=raised|conf=M
+30	seeq	seeq	VERB	_	_	_	_	_	gloss=choose|orig_gloss=chosen|conf=H
+31	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+32	,	,	PUNCT	_	_	_	_	_	conf=H
+33	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+34	gge	gge	PART	_	_	28	prep	_	gloss=GEN|orig_gloss=of|conf=H
+35	kaq	kaq	NOUN	_	_	_	_	_	gloss=king|orig_gloss=king|conf=H
+36	zzeeqgv	zzeeqgv	NOUN	_	_	_	pobj	_	gloss=throne|orig_gloss=throne|conf=H
+37	zzeeq	zzeeq	VERB	_	_	_	_	_	gloss=sit|orig_gloss=crossed|conf=H
+38	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+39	bbee	bbee	AUX	_	_	_	_	_	gloss=want|orig_gloss=urn|conf=H
+40	zeel	zeel	PART	_	_	_	_	_	gloss=QUOT|orig_gloss=Ch|conf=H|SpaceAfter=No
+41	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# nxq_text = Bideif chee Yuerpal juq nvlnv gge Liudal zzaiq loq jjuq bbei mi pil seil, Yuerpal jjuq gge meiqtvq nee xi nigvl gol Bideif kee hee zherq. Chee nigvl nee Bideif gol ggeeqyi bbei shel mei, “Ddeemerq chuq bbei me daigof bbei ngeggeeq chee'loq ddeezail bbee yel” shel.
+1	Bideif	bideif	PROPN	_	_	_	nsubj	_	gloss=Peter|orig_gloss=Peter|conf=H
+2	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+3	Yuerpal	yuerpal	PROPN	_	_	_	_	_	gloss=Joppa|orig_gloss=Joppa|conf=H
+4	juq	juq	ADP	_	_	_	_	_	gloss=towards|orig_gloss=gam|conf=H
+5	nvlnv	nvlnv	ADJ	_	_	_	advmod	_	gloss=near|orig_gloss=nearby|conf=H
+6	gge	gge	PART	_	_	_	_	_	gloss=ATTR|orig_gloss=of|conf=H
+7	Liudal	liudal	PROPN	_	_	_	_	_	gloss=Lydda|conf=H
+8	zzaiq	zzaiq	NOUN	_	_	_	_	_	gloss=city|orig_gloss=city|conf=H
+9	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+10	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H
+11	bbei	bbei	SCONJ	_	_	_	_	_	gloss=COMP|conf=H
+12	mi	mi	VERB	_	_	_	_	_	gloss=hear|orig_gloss=fire|conf=M
+13	pil	pil	PART	_	_	_	_	_	gloss=PRF|orig_gloss=then|conf=H
+14	seil	seil	PART	_	_	_	_	_	gloss=SEQ|orig_gloss=with|conf=H|SpaceAfter=No
+15	,	,	PUNCT	_	_	_	_	_	conf=H
+16	Yuerpal	yuerpal	PROPN	_	_	_	_	_	gloss=Joppa|orig_gloss=Joppa|conf=H
+17	jjuq	jjuq	VERB	_	_	_	_	_	gloss=exist|orig_gloss=birth|conf=H
+18	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+19	meiqtvq	meiqtvq	NOUN	_	_	_	_	_	gloss=disciple|orig_gloss=disciples|conf=H
+20	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+21	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+22	nigvl	nigvl	NUM	_	NumType=Card	_	nummod	_	gloss=two:CLF|orig_gloss=two|conf=H
+23	gol	gol	ADP	_	_	_	aux	_	gloss=OBJ|orig_gloss=to|conf=H
+24	Bideif	bideif	PROPN	_	_	_	nsubj	_	gloss=Peter|orig_gloss=Peter|conf=H
+25	kee	kee	ADP	_	_	_	_	_	gloss=at|orig_gloss=visit|conf=H
+26	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+27	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=various|conf=H|SpaceAfter=No
+28	.	.	PUNCT	_	_	_	_	_	conf=H
+29	Chee	chee	DET	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=ily|conf=H
+30	nigvl	nigvl	NUM	_	NumType=Card	_	nummod	_	gloss=two:CLF|orig_gloss=two|conf=H
+31	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+32	Bideif	bideif	PROPN	_	_	_	nsubj	_	gloss=Peter|orig_gloss=Peter|conf=H
+33	gol	gol	ADP	_	_	_	aux	_	gloss=OBJ|orig_gloss=to|conf=H
+34	ggeeqyi	ggeeqyi	ADV	_	_	_	_	_	gloss=imploringly|orig_gloss=begged|conf=M
+35	bbei	bbei	PART	_	_	_	_	_	gloss=ADVZ|conf=H
+36	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=mighty|conf=H
+37	mei	mei	PART	_	_	_	punct	_	gloss=NMLZ|conf=H|SpaceAfter=No
+38	,	,	PUNCT	_	_	_	_	_	conf=H
+39	“	“	PUNCT	_	_	_	_	_	conf=H|SpaceAfter=No
+40	Ddeemerq	ddeemerq	ADV	_	_	_	_	_	gloss=at.once|conf=M
+41	chuq	chuq	ADJ	_	_	_	_	_	gloss=quick|orig_gloss=quickly|conf=M
+42	bbei	bbei	PART	_	_	_	_	_	gloss=ADVZ|conf=H
+43	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+44	daigof	daigof	VERB	_	_	_	_	_	gloss=delay|orig_gloss=case|conf=H
+45	bbei	bbei	PART	_	_	_	_	_	gloss=ADVZ|conf=H
+46	ngeggeeq	ngeggeeq	PRON	_	Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL.EXCL|orig_gloss=us|conf=M
+47	chee'loq	chee'loq	ADV	_	PronType=Dem	_	_	_	gloss=here|orig_gloss=here|conf=H
+48	ddeezail	ddeezail	ADV	_	_	_	_	_	gloss=once|orig_gloss=behind|conf=H
+49	bbee	bbee	VERB	_	_	_	_	_	gloss=go|orig_gloss=urn|conf=H
+50	yel	yel	PART	_	_	_	amod	_	gloss=please|orig_gloss=possible|conf=H|SpaceAfter=No
+51	”	”	PUNCT	_	_	_	_	_	conf=H
+52	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=itha|conf=H|SpaceAfter=No
+53	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# nxq_text = Teiq hof bbei elcheekaq xi seelgv chee nge nee teiq zzeeq gge cheejjef kukeel tv ceeq ye. Tafggeeq chee Kaisa'lilyal nee ceeq yil, xi nee ngeq gashuq hee zherq gge waq.
+1	Teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=bes|conf=H
+2	hof	hof	ADJ	_	_	_	_	_	gloss=good|orig_gloss=fate|conf=M
+3	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+4	elcheekaq	elcheekaq	ADV	_	_	_	_	_	gloss=then|orig_gloss=spoken|conf=M
+5	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+6	seelgv	seelgv	NUM	_	NumType=Card	_	_	_	gloss=three:CLF|orig_gloss=sickle|conf=H
+7	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+8	nge	nge	PRON	_	Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG|orig_gloss=pat|conf=M
+9	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+10	teiq	teiq	PART	_	_	_	_	_	gloss=STAT|orig_gloss=by|conf=H
+11	zzeeq	zzeeq	VERB	_	_	_	_	_	gloss=sit|orig_gloss=crossed|conf=H
+12	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+13	cheejjef	cheejjef	NOUN	_	_	_	_	_	gloss=this.household|orig_gloss=hid|conf=H
+14	kukeel	kukeel	NOUN	_	_	_	_	_	gloss=front|orig_gloss=door|conf=M
+15	tv	tv	VERB	_	_	_	_	_	gloss=arrive|orig_gloss=enter|conf=H
+16	ceeq	ceeq	VERB	_	_	_	_	_	gloss=come|orig_gloss=demons|conf=H
+17	ye	ye	PART	_	_	_	_	_	gloss=DECL|orig_gloss=stick|conf=H|SpaceAfter=No
+18	.	.	PUNCT	_	_	_	_	_	conf=H
+19	Tafggeeq	tafggeeq	PRON	_	Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL|orig_gloss=they|conf=H
+20	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+21	Kaisa'lilyal	kaisa'lilyal	PROPN	_	_	_	pobj	_	gloss=Caesarea|orig_gloss=Caesarea|conf=H
+22	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+23	ceeq	ceeq	VERB	_	_	_	_	_	gloss=come|orig_gloss=demons|conf=H
+24	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+25	,	,	PUNCT	_	_	_	_	_	conf=H
+26	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+27	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+28	ngeq	ngeq	PRON	_	Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG|orig_gloss=nets|conf=H
+29	gashuq	gashuq	ADP	_	_	_	_	_	gloss=to|orig_gloss=offic|conf=M
+30	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+31	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+32	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+33	waq	waq	AUX	_	_	_	_	_	gloss=COP|orig_gloss=ularly|conf=H|SpaceAfter=No
+34	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# nxq_text = Xi cheehu nee ddeehu che bbei lerq, ddeehu elche bbei lerq. Ddee luail rua nee, ciai'fvzai chee seiq waq mei keke me bie yil, Ba'loq gol see bel bvlduil gge jjiq loq derl hee zherq.
+1	Xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=ess|conf=H
+2	cheehu	cheehu	PRON	_	_	_	_	_	gloss=some|orig_gloss=conf|conf=M
+3	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+4	ddeehu	ddeehu	PRON	_	_	_	predet	_	gloss=some|orig_gloss=some|conf=H
+5	che	che	PRON	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=shame|conf=M
+6	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+7	lerq	lerq	VERB	_	_	_	_	_	gloss=call|conf=H|SpaceAfter=No
+8	,	,	PUNCT	_	_	_	_	_	conf=H
+9	ddeehu	ddeehu	PRON	_	_	_	predet	_	gloss=some|orig_gloss=some|conf=H
+10	elche	elche	PRON	_	_	_	_	_	gloss=another|conf=M
+11	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+12	lerq	lerq	VERB	_	_	_	_	_	gloss=call|orig_gloss=afternoon|conf=H|SpaceAfter=No
+13	.	.	PUNCT	_	_	_	_	_	conf=H
+14	Ddee	ddee	NUM	_	NumType=Card	_	_	_	gloss=one|orig_gloss=conf|conf=H
+15	luail	luail	NOUN	_	_	_	_	_	gloss=noise|orig_gloss=conf|conf=L
+16	rua	rua	ADJ	_	_	_	_	_	gloss=intense|orig_gloss=ut|conf=H
+17	nee	nee	ADP	_	_	_	_	_	gloss=ERG|orig_gloss=prov|conf=H|SpaceAfter=No
+18	,	,	PUNCT	_	_	_	_	_	conf=H
+19	ciai'fvzai	ciai'fvzai	NOUN	_	_	_	_	_	gloss=commander|orig_gloss=commander|conf=H
+20	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+21	seiq	seiq	ADV	_	PronType=Int	_	_	_	gloss=how|orig_gloss=matters|conf=H
+22	waq	waq	AUX	_	_	_	_	_	gloss=COP|orig_gloss=ures|conf=H
+23	mei	mei	PART	_	_	_	_	_	gloss=NMLZ|orig_gloss=so|conf=H
+24	keke	keke	ADV	_	_	_	_	_	gloss=clearly|orig_gloss=understand|conf=M
+25	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+26	bie	bie	VERB	_	_	_	mark	_	gloss=succeed|orig_gloss=that|conf=H
+27	yil	yil	SCONJ	_	_	_	_	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+28	,	,	PUNCT	_	_	_	_	_	conf=H
+29	Ba'loq	ba'loq	PROPN	_	_	_	nsubjpass	_	gloss=Paul|orig_gloss=Paul|conf=H
+30	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+31	see	see	VERB	_	_	_	_	_	gloss=lead|orig_gloss=know|conf=M
+32	bel	bel	PART	_	_	_	_	_	gloss=PTCP|orig_gloss=ol|conf=H
+33	bvlduil	bvlduil	NOUN	_	_	_	_	_	gloss=barracks|orig_gloss=ar|conf=L
+34	gge	gge	PART	_	_	_	_	_	gloss=GEN|orig_gloss=of|conf=H
+35	jjiq	jjiq	NOUN	_	_	_	_	_	gloss=house|orig_gloss=water|conf=H
+36	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+37	derl	derl	VERB	_	_	_	_	_	gloss=shut.in|orig_gloss=prisoner|conf=H
+38	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+39	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=various|conf=H|SpaceAfter=No
+40	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# nxq_text = Ngeq Jidv loq yi gge xi ddeegvl see, ceiqlulkv gai cheekaq tee gol see bel meegv gge dilsaiceiq loq tv hee; ggumu nee tv hee nvl oqhei nee tv hee mei, ngeq me see, meegv Pv'laq dal see meq.
+1	Ngeq	ngeq	PRON	_	Number=Sing|Person=1|PronType=Prs	_	nsubj	_	gloss=1SG|orig_gloss=I|conf=H
+2	Jidv	jidv	PROPN	_	_	_	_	_	gloss=Christ|orig_gloss=Christ|conf=H
+3	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+4	yi	yi	VERB	_	_	_	_	_	gloss=be.at|orig_gloss=thing|conf=H
+5	gge	gge	PART	_	_	_	prep	_	gloss=REL|orig_gloss=of|conf=H
+6	xi	xi	NOUN	_	_	_	_	_	gloss=person|orig_gloss=people|conf=H
+7	ddeegvl	ddeegvl	NUM	_	NumType=Card	_	_	_	gloss=one:CLF|orig_gloss=one|conf=H
+8	see	see	VERB	_	_	_	_	_	gloss=know|orig_gloss=ell|conf=H|SpaceAfter=No
+9	,	,	PUNCT	_	_	_	_	_	conf=H
+10	ceiqlulkv	ceiqlulkv	NOUN	_	_	_	_	_	gloss=fourteen:year|conf=M
+11	gai	gai	ADP	_	_	_	_	_	gloss=before|orig_gloss=mb|conf=M
+12	cheekaq	cheekaq	ADV	_	_	_	_	_	gloss=when|orig_gloss=deserve|conf=H
+13	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG|orig_gloss=him|conf=H
+14	gol	gol	ADP	_	_	_	prep	_	gloss=OBJ|orig_gloss=to|conf=H
+15	see	see	VERB	_	_	_	_	_	gloss=lead|orig_gloss=know|conf=M
+16	bel	bel	PART	_	_	_	_	_	gloss=PTCP|orig_gloss=ol|conf=H
+17	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+18	gge	gge	PART	_	_	_	prep	_	gloss=GEN|orig_gloss=of|conf=H
+19	dilsaiceiq	dilsaiceiq	NOUN	_	_	_	_	_	gloss=third.heaven|conf=M
+20	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+21	tv	tv	VERB	_	_	_	_	_	gloss=arrive|orig_gloss=enter|conf=H
+22	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|conf=H|SpaceAfter=No
+23	;	;	PUNCT	_	_	_	_	_	conf=H
+24	ggumu	ggumu	NOUN	_	_	_	_	_	gloss=body|orig_gloss=ght|conf=H
+25	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+26	tv	tv	VERB	_	_	_	_	_	gloss=arrive|orig_gloss=enter|conf=H
+27	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+28	nvl	nvl	CCONJ	_	_	_	_	_	gloss=or|orig_gloss=confirms|conf=H
+29	oqhei	oqhei	NOUN	_	_	_	_	_	gloss=spirit|orig_gloss=moment|conf=H
+30	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+31	tv	tv	VERB	_	_	_	_	_	gloss=arrive|orig_gloss=enter|conf=H
+32	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+33	mei	mei	PART	_	_	_	_	_	gloss=NMLZ|conf=H|SpaceAfter=No
+34	,	,	PUNCT	_	_	_	_	_	conf=H
+35	ngeq	ngeq	PRON	_	Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG|orig_gloss=nets|conf=H
+36	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+37	see	see	VERB	_	_	_	_	_	gloss=know|orig_gloss=ell|conf=H|SpaceAfter=No
+38	,	,	PUNCT	_	_	_	_	_	conf=H
+39	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+40	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+41	dal	dal	ADV	_	_	_	_	_	gloss=only|orig_gloss=only|conf=H
+42	see	see	VERB	_	_	_	_	_	gloss=know|orig_gloss=know|conf=H
+43	meq	meq	PART	_	_	_	_	_	gloss=ASSERT|orig_gloss=ili|conf=H|SpaceAfter=No
+44	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# nxq_text = Meegv Pv'laq nee tee gge haiqssoji gol ddiuq loq hee zherq yil, elggeeq tee gol teiq ziel bbei dvqcherl baqssee gge mie mai zherq. Chee gol nee meegv Pv'laq chee elggeeq gol pieq bbei meeqdiul ddoq seiq.
+1	Meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=ri|conf=H
+2	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+3	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+4	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	pobj	_	gloss=3SG|orig_gloss=him|conf=H
+5	gge	gge	PART	_	_	_	_	_	gloss=GEN|orig_gloss=of|conf=H
+6	haiqssoji	haiqssoji	NOUN	_	_	_	ccomp	_	gloss=only.son|orig_gloss=loved|conf=M
+7	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+8	ddiuq	ddiuq	NOUN	_	_	_	_	_	gloss=world|orig_gloss=Kingdom|conf=H
+9	loq	loq	ADP	_	_	_	_	_	gloss=in|orig_gloss=lo|conf=H
+10	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+11	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+12	yil	yil	SCONJ	_	_	_	mark	_	gloss=so|orig_gloss=so|conf=H|SpaceAfter=No
+13	,	,	PUNCT	_	_	_	_	_	conf=H
+14	elggeeq	elggeeq	PRON	_	Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL.INCL|orig_gloss=Here|conf=M
+15	tee	tee	PRON	_	Number=Sing|Person=3|PronType=Prs	_	pobj	_	gloss=3SG|orig_gloss=him|conf=H
+16	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+17	teiq	teiq	PART	_	_	6	prep	_	gloss=STAT|orig_gloss=by|conf=H
+18	ziel	ziel	VERB	_	_	_	_	_	gloss=rely.on|orig_gloss=prayers|conf=M
+19	bbei	bbei	PART	_	_	_	punct	_	gloss=ADVZ|conf=H
+20	dvqcherl	dvqcherl	NOUN	_	_	_	_	_	gloss=forever|orig_gloss=forever|conf=H
+21	baqssee	baqssee	NOUN	_	_	23	amod	_	gloss=forever|orig_gloss=eternal|conf=H
+22	gge	gge	PART	_	_	_	_	_	gloss=GEN|orig_gloss=of|conf=H
+23	mie	mie	NOUN	_	_	_	dobj	_	gloss=life|orig_gloss=life|conf=H
+24	mai	mai	VERB	_	_	_	_	_	gloss=get|orig_gloss=joined|conf=H
+25	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=various|conf=H|SpaceAfter=No
+26	.	.	PUNCT	_	_	_	_	_	conf=H
+27	Chee	chee	PRON	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=ily|conf=H
+28	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+29	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+30	meegv	meegv	NOUN	_	_	_	_	_	gloss=heaven|orig_gloss=Holy|conf=H
+31	Pv'laq	pv'laq	NOUN	_	_	_	_	_	gloss=god|orig_gloss=Heaven|conf=H
+32	chee	chee	PART	_	_	_	_	_	gloss=TOP|orig_gloss=is|conf=H
+33	elggeeq	elggeeq	PRON	_	Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL.INCL|orig_gloss=Here|conf=M
+34	gol	gol	ADP	_	_	_	_	_	gloss=OBJ|orig_gloss=to|conf=H
+35	pieq	pieq	VERB	_	_	_	_	_	gloss=love|orig_gloss=love|conf=H
+36	bbei	bbei	SCONJ	_	_	_	punct	_	gloss=COMP|conf=M
+37	meeqdiul	meeqdiul	VERB	_	_	_	_	_	gloss=reveal|orig_gloss=vis|conf=M
+38	ddoq	ddoq	VERB	_	_	_	_	_	gloss=see|orig_gloss=shin|conf=H
+39	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=as|conf=H|SpaceAfter=No
+40	.	.	PUNCT	_	_	_	_	_	conf=H
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# nxq_text = Goq gge ninvqmei wei, ngeq cheekaq nee gol shel, elggeeq ddeehual bbei ddeegvl nee ddeegvl gol piepieq naiq. Chee chee nge nee sheel gge ddeesher lei bbei zherq neiq mei me waq, nafggeeq gaifgai cheekaq nee komi jji seiqmei ggee bel hee gge seiq me.
+1	Goq	goq	ADJ	_	_	_	npadvmod	_	gloss=dear|orig_gloss=friends|conf=M
+2	gge	gge	PART	_	_	_	_	_	gloss=ATTR|orig_gloss=of|conf=H
+3	ninvqmei	ninvqmei	NOUN	_	_	_	_	_	gloss=woman|orig_gloss=ene|conf=H
+4	wei	wei	PART	_	_	1	amod	_	gloss=VOC|orig_gloss=dear|conf=M|SpaceAfter=No
+5	,	,	PUNCT	_	_	_	_	_	conf=H
+6	ngeq	ngeq	PRON	_	Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG|orig_gloss=nets|conf=H
+7	cheekaq	cheekaq	ADV	_	_	_	_	_	gloss=now|orig_gloss=deserve|conf=H
+8	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+9	gol	gol	ADP	_	_	_	aux	_	gloss=OBJ|orig_gloss=to|conf=H
+10	shel	shel	VERB	_	_	_	_	_	gloss=say|orig_gloss=tell|conf=H|SpaceAfter=No
+11	,	,	PUNCT	_	_	_	_	_	conf=H
+12	elggeeq	elggeeq	PRON	_	Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL.INCL|orig_gloss=Here|conf=M
+13	ddeehual	ddeehual	ADV	_	_	_	_	_	gloss=mutually|orig_gloss=L|conf=M
+14	bbei	bbei	PART	_	_	23	punct	_	gloss=ADVZ|conf=H
+15	ddeegvl	ddeegvl	NUM	_	NumType=Card	23	conj	_	gloss=one:CLF|orig_gloss=one|conf=H
+16	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+17	ddeegvl	ddeegvl	NUM	_	NumType=Card	23	conj	_	gloss=one:CLF|orig_gloss=one|conf=H
+18	gol	gol	ADP	_	_	_	aux	_	gloss=OBJ|orig_gloss=to|conf=H
+19	piepieq	piepieq	VERB	_	_	_	_	_	gloss=love:RECP|orig_gloss=surely|conf=M
+20	naiq	naiq	AUX	_	_	_	_	_	gloss=should|orig_gloss=Always|conf=M|SpaceAfter=No
+21	.	.	PUNCT	_	_	_	_	_	conf=H
+22	Chee	chee	PRON	_	PronType=Dem	_	_	_	gloss=this|orig_gloss=ily|conf=H
+23	chee	chee	PART	_	_	0	root	_	gloss=TOP|orig_gloss=is|conf=H
+24	nge	nge	PRON	_	Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG|orig_gloss=pat|conf=M
+25	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+26	sheel	sheel	ADJ	_	_	_	amod	_	gloss=new|orig_gloss=new|conf=H
+27	gge	gge	PART	_	_	_	_	_	gloss=ATTR|orig_gloss=of|conf=H
+28	ddeesher	ddeesher	NOUN	_	_	_	_	_	gloss=one:thing|orig_gloss=ince|conf=M
+29	lei	lei	ADV	_	_	_	_	_	gloss=again|orig_gloss=she|conf=H
+30	bbei	bbei	VERB	_	_	23	punct	_	gloss=do|conf=H
+31	zherq	zherq	AUX	_	_	_	_	_	gloss=CAUS|orig_gloss=h|conf=H
+32	neiq	neiq	PART	_	_	_	_	_	gloss=PROG|orig_gloss=’s|conf=H
+33	mei	mei	PART	_	_	_	_	_	gloss=NMLZ|orig_gloss=so|conf=H
+34	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=don’t|conf=H
+35	waq	waq	AUX	_	_	_	_	_	gloss=COP|orig_gloss=tells|conf=H|SpaceAfter=No
+36	,	,	PUNCT	_	_	_	_	_	conf=H
+37	nafggeeq	nafggeeq	PRON	_	Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=2PL|orig_gloss=short|conf=H
+38	gaifgai	gaifgai	NOUN	_	_	_	pobj	_	gloss=beginning|orig_gloss=beginning|conf=M
+39	cheekaq	cheekaq	ADV	_	_	_	_	_	gloss=when|orig_gloss=deserve|conf=H
+40	nee	nee	ADP	_	_	_	_	_	gloss=ERG|conf=H
+41	komi	komi	VERB	_	_	_	_	_	gloss=hear|orig_gloss=listen|conf=M
+42	jji	jji	PART	_	_	_	_	_	gloss=EXP|orig_gloss=cr|conf=H
+43	seiqmei	seiqmei	CCONJ	_	_	_	_	_	gloss=and.also|orig_gloss=listens|conf=H
+44	ggee	ggee	VERB	_	_	_	_	_	gloss=believe|orig_gloss=believe|conf=H
+45	bel	bel	PART	_	_	_	_	_	gloss=PTCP|orig_gloss=ol|conf=H
+46	hee	hee	VERB	_	_	_	_	_	gloss=go.PST|orig_gloss=went|conf=H
+47	gge	gge	PART	_	_	_	_	_	gloss=REL|orig_gloss=of|conf=H
+48	seiq	seiq	PART	_	_	_	_	_	gloss=CRS|orig_gloss=matters|conf=H
+49	me	me	PART	_	Polarity=Neg	_	_	_	gloss=NEG|orig_gloss=ou|conf=H|SpaceAfter=No
+50	.	.	PUNCT	_	_	_	_	_	conf=H
+

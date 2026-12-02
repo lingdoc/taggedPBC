@@ -1,0 +1,1053 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: xmm, Language: Manado Malay, Number of verses: 21
+## References: Fortin, C. R. (2006, January 21). Review of Focus in Manado Malay: Grammar, particles, and intonation. LINGUIST List, 17(203). https://linguistlist.org/issues/17/203/ ; Paauw, S. H. (2008). The Malay contact varieties of eastern Indonesia: A typological comparison [Doctoral dissertation, State University of New York at Buffalo]. https://www.acsu.buffalo.edu/~dryer/PaauwMalayIndonesia.pdf
+## Contributors: # Ng Rong # 
+
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# xmm_text = Yesus bilang lei , “ Satu orang karja nimbole mo bakarja pa dua bos . Soalnya kalu dia ada dua bos , dia pasti mo binci tu bos yang satu kong sayang tu bos yang laeng , dia lei mo setia pa tu bos yang satu kong nyanda farduli deng tu bos laeng . Bagitu lei deng ngoni , nyanda mungkin ngoni mo layani pa Tuhan Allah kalu ngoni lei masi ja pikir-pikir tu kekayaan dunia . ”
+1	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+2	bilang	bilang	VERB	_	_	_	_	_	gloss=say
+3	lei	lei	ADV	_	_	_	_	_	gloss=also
+4	,	,	PUNCT	_	_	_	_	_	_
+5	“	“	PUNCT	_	_	_	_	_	_
+6	Satu	satu	NUM	_	_	_	_	_	gloss=one
+7	orang	orang	NOUN	_	_	_	_	_	gloss=person
+8	karja	karja	NOUN	_	_	_	_	_	gloss=work
+9	nimbole	nimbole	AUX	_	_	_	_	_	gloss=cannot
+10	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+11	bakarja	bakarja	VERB	_	_	_	_	_	gloss=work
+12	pa	pa	ADP	_	_	_	_	_	gloss=to
+13	dua	dua	NUM	_	_	_	_	_	gloss=two
+14	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+15	.	.	PUNCT	_	_	_	_	_	_
+16	Soalnya	soalnya	ADP	_	_	_	prep	_	gloss=because
+17	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+18	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+19	ada	ada	VERB	_	_	_	_	_	gloss=exist
+20	dua	dua	NUM	_	_	_	_	_	gloss=two
+21	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+22	,	,	PUNCT	_	_	_	_	_	_
+23	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+24	pasti	pasti	ADV	_	_	_	_	_	gloss=certainly
+25	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+26	binci	binci	VERB	_	_	_	_	_	gloss=hate
+27	tu	tu	DET	_	_	_	_	_	gloss=the
+28	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+29	yang	yang	PRON	_	_	_	_	_	gloss=REL
+30	satu	satu	NUM	_	_	_	_	_	gloss=one
+31	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+32	sayang	sayang	VERB	_	_	_	conj	_	VerbForm=Inf|gloss=love
+33	tu	tu	DET	_	_	_	_	_	gloss=the
+34	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+35	yang	yang	PRON	_	_	_	_	_	gloss=REL
+36	laeng	laeng	ADJ	_	_	_	dobj	_	Degree=Pos|gloss=other
+37	,	,	PUNCT	_	_	_	_	_	_
+38	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+39	lei	lei	ADV	_	_	_	_	_	gloss=also
+40	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+41	setia	setia	ADJ	_	_	_	_	_	gloss=faithful
+42	pa	pa	ADP	_	_	_	_	_	gloss=to
+43	tu	tu	DET	_	_	_	_	_	gloss=the
+44	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+45	yang	yang	PRON	_	_	_	_	_	gloss=REL
+46	satu	satu	NUM	_	_	_	_	_	gloss=one
+47	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+48	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+49	farduli	farduli	VERB	_	_	_	_	_	gloss=care
+50	deng	deng	ADP	_	_	_	_	_	gloss=with
+51	tu	tu	DET	_	_	_	_	_	gloss=the
+52	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+53	laeng	laeng	ADJ	_	_	_	dobj	_	Degree=Pos|gloss=other
+54	.	.	PUNCT	_	_	_	_	_	_
+55	Bagitu	bagitu	ADV	_	_	_	_	_	gloss=like_that
+56	lei	lei	ADV	_	_	_	_	_	gloss=also
+57	deng	deng	ADP	_	_	_	_	_	gloss=with
+58	ngoni	ngoni	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=you
+59	,	,	PUNCT	_	_	_	_	_	_
+60	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+61	mungkin	mungkin	ADV	_	_	_	_	_	gloss=maybe
+62	ngoni	ngoni	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=you
+63	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+64	layani	layani	VERB	_	_	0	root	_	VerbForm=Inf|gloss=serve
+65	pa	pa	ADP	_	_	_	_	_	gloss=to
+66	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+67	Allah	allah	PROPN	_	_	64	dobj	_	Number=Sing|gloss=God
+68	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+69	ngoni	ngoni	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=you
+70	lei	lei	ADV	_	_	_	_	_	gloss=also
+71	masi	masi	ADV	_	_	_	_	_	gloss=still
+72	ja	ja	AUX	_	_	_	_	_	gloss=habitually
+73	pikir-pikir	pikir-pikir	VERB	_	_	_	_	_	gloss=think
+74	tu	tu	DET	_	_	_	_	_	gloss=the
+75	kekayaan	kekayaan	NOUN	_	_	_	_	_	gloss=wealth
+76	dunia	dunia	NOUN	_	_	_	_	_	gloss=world
+77	.	.	PUNCT	_	_	_	_	_	_
+78	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# xmm_text = Yesus bilang lei , “ Ngoni pikir bae-bae ni prumpamaan ini . Kalu ada satu orang yang punya sratus ekor domba kong satu ekor dari tu domba-domba itu tailang akang jalang , apa dia mo kase tinggal tu sambilan pulu sambilan ekor domba di tampa yang bagunung kong pi cari tu satu ekor domba yang da tailang akang jalang ? Iyo to ?
+1	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+2	bilang	bilang	VERB	_	_	_	_	_	gloss=say
+3	lei	lei	ADV	_	_	_	_	_	gloss=also
+4	,	,	PUNCT	_	_	_	_	_	_
+5	“	“	PUNCT	_	_	_	_	_	_
+6	Ngoni	ngoni	PRON	_	_	_	_	_	gloss=you
+7	pikir	pikir	VERB	_	_	_	_	_	gloss=think
+8	bae-bae	bae-bae	ADV	_	_	_	_	_	gloss=carefully
+9	ni	ni	DET	_	_	_	_	_	gloss=this
+10	prumpamaan	prumpamaan	NOUN	_	_	_	_	_	gloss=parables
+11	ini	ini	DET	_	_	_	_	_	gloss=this
+12	.	.	PUNCT	_	_	_	_	_	_
+13	Kalu	kalu	SCONJ	_	_	_	mark	_	gloss=if
+14	ada	ada	VERB	_	_	_	_	_	gloss=exist
+15	satu	satu	NUM	_	_	_	_	_	gloss=one
+16	orang	orang	NOUN	_	_	_	_	_	gloss=person
+17	yang	yang	PRON	_	_	_	_	_	gloss=REL
+18	punya	punya	VERB	_	_	_	_	_	gloss=have
+19	sratus	sratus	NUM	_	_	21	nummod	_	NumType=Card|gloss=hundred
+20	ekor	ekor	NOUN	_	_	_	_	_	gloss=classifier
+21	domba	domba	NOUN	_	_	_	dobj	_	Number=Plur|gloss=sheep
+22	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+23	satu	satu	NUM	_	_	_	_	_	gloss=one
+24	ekor	ekor	NOUN	_	_	_	_	_	gloss=classifier
+25	dari	dari	ADP	_	_	_	_	_	gloss=from
+26	tu	tu	DET	_	_	_	_	_	gloss=the
+27	domba-domba	domba-domba	NOUN	_	_	_	_	_	gloss=sheep
+28	itu	itu	DET	_	_	_	_	_	gloss=that
+29	tailang	tailang	VERB	_	_	_	_	_	gloss=lost
+30	akang	akang	PRON	_	_	_	_	_	gloss=it
+31	jalang	jalang	VERB	_	_	_	_	_	gloss=walk
+32	,	,	PUNCT	_	_	_	_	_	_
+33	apa	apa	PRON	_	_	_	_	_	gloss=what
+34	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+35	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+36	kase	kase	VERB	_	_	_	_	_	gloss=give
+37	tinggal	tinggal	VERB	_	_	_	_	_	gloss=stay
+38	tu	tu	DET	_	_	_	_	_	gloss=the
+39	sambilan	sambilan	NUM	_	_	_	_	_	gloss=nine
+40	pulu	pulu	NUM	_	_	_	_	_	gloss=ten
+41	sambilan	sambilan	NUM	_	_	_	_	_	gloss=nine
+42	ekor	ekor	NOUN	_	_	_	_	_	gloss=classifier
+43	domba	domba	NOUN	_	_	_	dobj	_	Number=Plur|gloss=sheep
+44	di	di	ADP	_	_	_	prep	_	gloss=at
+45	tampa	tampa	NOUN	_	_	_	_	_	gloss=place
+46	yang	yang	PRON	_	_	_	_	_	gloss=REL
+47	bagunung	bagunung	ADJ	_	_	_	_	_	gloss=mountainous
+48	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+49	pi	pi	VERB	_	_	_	_	_	gloss=go
+50	cari	cari	VERB	_	_	_	advcl	_	VerbForm=Inf|gloss=search
+51	tu	tu	DET	_	_	_	_	_	gloss=the
+52	satu	satu	NUM	_	_	_	_	_	gloss=one
+53	ekor	ekor	NOUN	_	_	_	_	_	gloss=classifier
+54	domba	domba	NOUN	_	_	_	dobj	_	Number=Plur|gloss=sheep
+55	yang	yang	PRON	_	_	_	_	_	gloss=REL
+56	da	da	AUX	_	_	_	_	_	gloss=already
+57	tailang	tailang	VERB	_	_	_	_	_	gloss=lost
+58	akang	akang	PRON	_	_	_	_	_	gloss=it
+59	jalang	jalang	VERB	_	_	_	_	_	gloss=walk
+60	?	?	PUNCT	_	_	_	_	_	_
+61	Iyo	iyo	INTJ	_	_	_	_	_	gloss=yes
+62	to	to	PART	_	_	_	_	_	gloss=right
+63	?	?	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# xmm_text = Yesus batanya pa dia , “ Apa dang tu ibu suka mo minta ? ” Dia bilang pa Yesus , “ Bapak , nanti kalu Bapak so jadi Raja yang Berkuasa , Bapa suru jo supaya kita pe dua anak ini bole dudu di sabla pa Bapak , tu satu di sabla kanan kong tu satu lei di sabla kiri . ”
+1	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+2	batanya	batanya	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=ask
+3	pa	pa	ADP	_	_	_	_	_	gloss=to
+4	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+5	,	,	PUNCT	_	_	_	_	_	_
+6	“	“	PUNCT	_	_	_	_	_	_
+7	Apa	apa	PRON	_	_	_	_	_	gloss=what
+8	dang	dang	PART	_	_	_	_	_	gloss=please
+9	tu	tu	DET	_	_	_	_	_	gloss=the
+10	ibu	ibu	NOUN	_	_	_	_	_	gloss=mother
+11	suka	suka	AUX	_	_	_	_	_	gloss=like
+12	mo	mo	AUX	_	_	_	_	_	gloss=will
+13	minta	minta	VERB	_	_	_	_	_	gloss=ask
+14	?	?	PUNCT	_	_	_	_	_	_
+15	”	”	PUNCT	_	_	_	_	_	_
+16	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+17	bilang	bilang	VERB	_	_	_	_	_	gloss=say
+18	pa	pa	ADP	_	_	_	_	_	gloss=to
+19	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+20	,	,	PUNCT	_	_	_	_	_	_
+21	“	“	PUNCT	_	_	_	_	_	_
+22	Bapak	bapak	NOUN	_	_	_	_	_	gloss=father
+23	,	,	PUNCT	_	_	_	_	_	_
+24	nanti	nanti	ADV	_	_	_	_	_	gloss=later
+25	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+26	Bapak	bapak	NOUN	_	_	_	_	_	gloss=father
+27	so	so	AUX	_	_	_	_	_	gloss=already
+28	jadi	jadi	VERB	_	_	_	_	_	gloss=become
+29	Raja	raja	NOUN	_	_	_	_	_	gloss=king
+30	yang	yang	PRON	_	_	_	_	_	gloss=REL
+31	Berkuasa	berkuasa	ADJ	_	_	_	pobj	_	gloss=powerful
+32	,	,	PUNCT	_	_	_	_	_	_
+33	Bapa	bapa	NOUN	_	_	_	_	_	gloss=father
+34	suru	suru	VERB	_	_	_	_	_	gloss=order
+35	jo	jo	PART	_	_	_	_	_	gloss=just
+36	supaya	supaya	SCONJ	_	_	_	_	_	gloss=so that
+37	kita	kita	PRON	_	_	_	_	_	gloss=I
+38	pe	pe	PART	_	_	_	_	_	gloss=possessive
+39	dua	dua	NUM	_	_	_	_	_	gloss=two
+40	anak	anak	NOUN	_	_	_	_	_	gloss=child
+41	ini	ini	DET	_	_	_	_	_	gloss=this
+42	bole	bole	AUX	_	_	_	_	_	gloss=can
+43	dudu	dudu	VERB	_	_	_	_	_	gloss=sit
+44	di	di	ADP	_	_	_	prep	_	gloss=at
+45	sabla	sabla	NOUN	_	_	_	_	_	gloss=side
+46	pa	pa	ADP	_	_	_	_	_	gloss=to
+47	Bapak	bapak	NOUN	_	_	_	_	_	gloss=father
+48	,	,	PUNCT	_	_	_	_	_	_
+49	tu	tu	DET	_	_	_	_	_	gloss=the
+50	satu	satu	NUM	_	_	_	_	_	gloss=one
+51	di	di	ADP	_	_	_	prep	_	gloss=at
+52	sabla	sabla	NOUN	_	_	_	_	_	gloss=side
+53	kanan	kanan	NOUN	_	_	51	pobj	_	Number=Sing|gloss=right
+54	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+55	tu	tu	DET	_	_	_	_	_	gloss=the
+56	satu	satu	NUM	_	_	_	_	_	gloss=one
+57	lei	lei	ADV	_	_	_	_	_	gloss=also
+58	di	di	ADP	_	_	_	prep	_	gloss=at
+59	sabla	sabla	NOUN	_	_	_	_	_	gloss=side
+60	kiri	kiri	NOUN	_	_	_	pobj	_	Number=Plur|gloss=left
+61	.	.	PUNCT	_	_	_	_	_	_
+62	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# xmm_text = “ Ngoni tau kalu so kurang dua hari lei , torang orang Yahudi mo rayakan Paskah tu hari for pringati waktu Tuhan Allah se bebas torang pe nene moyang dari Mesir . Kong di hari raya itu , ada orang yang mo srahkan Anak Manusia for se salib . ”
+1	“	“	PUNCT	_	_	_	_	_	_
+2	Ngoni	ngoni	PRON	_	_	_	_	_	gloss=you
+3	tau	tau	VERB	_	_	_	_	_	gloss=know
+4	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+5	so	so	AUX	_	_	_	_	_	gloss=already
+6	kurang	kurang	ADJ	_	_	_	_	_	gloss=less
+7	dua	dua	NUM	_	_	_	_	_	gloss=two
+8	hari	hari	NOUN	_	_	_	pobj	_	Number=Plur|gloss=day
+9	lei	lei	ADV	_	_	_	_	_	gloss=also
+10	,	,	PUNCT	_	_	_	_	_	_
+11	torang	torang	PRON	_	_	_	_	_	gloss=we
+12	orang	orang	NOUN	_	_	_	_	_	gloss=person
+13	Yahudi	yahudi	PROPN	_	_	_	_	_	gloss=Jewish
+14	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+15	rayakan	rayakan	VERB	_	_	_	_	_	gloss=celebrate
+16	Paskah	paskah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Passover
+17	tu	tu	DET	_	_	_	_	_	gloss=the
+18	hari	hari	NOUN	_	_	_	pobj	_	Number=Plur|gloss=day
+19	for	for	SCONJ	_	_	_	_	_	gloss=PURP
+20	pringati	pringati	VERB	_	_	_	_	_	gloss=commemorate
+21	waktu	waktu	SCONJ	_	_	_	_	_	gloss=when
+22	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+23	Allah	allah	PROPN	_	_	_	_	_	gloss=God
+24	se	se	VERB	_	_	_	_	_	gloss=make
+25	bebas	bebas	VERB	_	_	_	_	_	gloss=free
+26	torang	torang	PRON	_	_	_	_	_	gloss=we
+27	pe	pe	PART	_	_	_	_	_	gloss=possessive
+28	nene	nene	NOUN	_	_	_	_	_	gloss=grandparent
+29	moyang	moyang	NOUN	_	_	_	_	_	gloss=ancestor
+30	dari	dari	ADP	_	_	_	_	_	gloss=from
+31	Mesir	mesir	PROPN	_	_	_	_	_	gloss=Egypt
+32	.	.	PUNCT	_	_	_	_	_	_
+33	Kong	kong	CCONJ	_	_	_	_	_	gloss=and
+34	di	di	ADP	_	_	_	_	_	gloss=at
+35	hari	hari	NOUN	_	_	_	pobj	_	Number=Plur|gloss=day
+36	raya	raya	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=festival
+37	itu	itu	DET	_	_	_	_	_	gloss=that
+38	,	,	PUNCT	_	_	_	_	_	_
+39	ada	ada	VERB	_	_	_	_	_	gloss=exist
+40	orang	orang	NOUN	_	_	_	_	_	gloss=person
+41	yang	yang	PRON	_	_	_	_	_	gloss=REL
+42	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+43	srahkan	srahkan	VERB	_	_	_	_	_	gloss=hand over
+44	Anak	anak	PROPN	_	_	_	nsubjpass	_	gloss=Son|Number=Sing
+45	Manusia	manusia	PROPN	_	_	_	pobj	_	Number=Sing|gloss=human
+46	for	for	SCONJ	_	_	_	_	_	gloss=PURP
+47	se	se	VERB	_	_	_	_	_	gloss=make
+48	salib	salib	NOUN	_	_	_	_	_	gloss=cross
+49	.	.	PUNCT	_	_	_	_	_	_
+50	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# xmm_text = kong dorang babilang pa tu anggota Mahkamah Agama , “ Tu Orang ini perna da babilang kalu Dia mo kase rubu tu Ruma Ibada Pusat kong dalam waktu tiga hari Dia mo se badiri ulang . ”
+1	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+2	dorang	dorang	PRON	_	_	_	_	_	gloss=they
+3	babilang	babilang	VERB	_	_	_	_	_	gloss=say
+4	pa	pa	ADP	_	_	_	_	_	gloss=to
+5	tu	tu	DET	_	_	_	_	_	gloss=the
+6	anggota	anggota	NOUN	_	_	_	_	_	gloss=member
+7	Mahkamah	mahkamah	NOUN	_	_	_	_	_	gloss=council
+8	Agama	agama	NOUN	_	_	_	_	_	gloss=religion
+9	,	,	PUNCT	_	_	_	_	_	_
+10	“	“	PUNCT	_	_	_	_	_	_
+11	Tu	tu	DET	_	_	_	_	_	gloss=the
+12	Orang	orang	NOUN	_	_	_	_	_	gloss=person
+13	ini	ini	DET	_	_	_	_	_	gloss=this
+14	perna	perna	ADV	_	_	_	_	_	gloss=ever
+15	da	da	AUX	_	_	_	_	_	gloss=already
+16	babilang	babilang	VERB	_	_	_	_	_	gloss=say
+17	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+18	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+19	mo	mo	AUX	_	_	_	_	_	gloss=will
+20	kase	kase	VERB	_	_	_	_	_	gloss=give
+21	rubu	rubu	VERB	_	_	_	_	_	gloss=demolish
+22	tu	tu	DET	_	_	_	_	_	gloss=the
+23	Ruma	ruma	NOUN	_	_	_	_	_	gloss=house
+24	Ibada	ibada	PROPN	_	_	_	dobj	_	Number=Sing|gloss=worship
+25	Pusat	pusat	PROPN	_	_	_	dobj	_	Number=Sing|gloss=central
+26	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+27	dalam	dalam	ADP	_	_	_	_	_	gloss=inside
+28	waktu	waktu	NOUN	_	_	_	_	_	gloss=time
+29	tiga	tiga	NUM	_	_	30	nummod	_	NumType=Card|gloss=three
+30	hari	hari	NOUN	_	_	_	pobj	_	Number=Plur|gloss=day
+31	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+32	mo	mo	AUX	_	_	_	_	_	gloss=will
+33	se	se	VERB	_	_	_	_	_	gloss=make
+34	badiri	badiri	VERB	_	_	_	_	_	gloss=stand
+35	ulang	ulang	ADV	_	_	_	_	_	gloss=again
+36	.	.	PUNCT	_	_	_	_	_	_
+37	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# xmm_text = Yesus pe seblas murit pigi ka daera Galilea , ka satu bukit yang Yesus da suru pa dorang pigi akang .
+1	Yesus	yesus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+2	pe	pe	PART	_	_	_	_	_	gloss=possessive
+3	seblas	seblas	NUM	_	_	_	_	_	gloss=eleven
+4	murit	murit	NOUN	_	_	_	nsubj	_	Number=Plur|gloss=disciple
+5	pigi	pigi	VERB	_	_	_	_	_	gloss=go
+6	ka	ka	ADP	_	_	_	_	_	gloss=to
+7	daera	daera	NOUN	_	_	_	_	_	gloss=region
+8	Galilea	galilea	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Galilee
+9	,	,	PUNCT	_	_	_	_	_	_
+10	ka	ka	ADP	_	_	_	_	_	gloss=to
+11	satu	satu	NUM	_	_	_	_	_	gloss=one
+12	bukit	bukit	NOUN	_	_	_	_	_	gloss=hill
+13	yang	yang	PRON	_	_	_	_	_	gloss=REL
+14	Yesus	yesus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+15	da	da	AUX	_	_	_	_	_	gloss=already
+16	suru	suru	VERB	_	_	_	_	_	gloss=order
+17	pa	pa	ADP	_	_	_	_	_	gloss=to
+18	dorang	dorang	PRON	_	_	_	dobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|gloss=they
+19	pigi	pigi	VERB	_	_	_	_	_	gloss=go
+20	akang	akang	PRON	_	_	_	_	_	gloss=it
+21	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# xmm_text = Satu hari pas hari Sabat , tu hari yang orang nimbole bakarja , Yesus deng Dia pe murit-murit bajalang lewat di kobong gandum . Samantara bajalang di situ , Dia pe murit-murit mulai bapete gandum .
+1	Satu	satu	NUM	_	_	_	nummod	_	NumType=Card|gloss=one
+2	hari	hari	NOUN	_	_	_	_	_	gloss=day
+3	pas	pas	ADP	_	_	_	_	_	gloss=when
+4	hari	hari	NOUN	_	_	_	_	_	gloss=day
+5	Sabat	sabat	PROPN	_	_	_	compound	_	Number=Sing|gloss=Sabbath
+6	,	,	PUNCT	_	_	_	_	_	_
+7	tu	tu	DET	_	_	_	_	_	gloss=the
+8	hari	hari	NOUN	_	_	_	_	_	gloss=day
+9	yang	yang	PRON	_	_	_	_	_	gloss=REL
+10	orang	orang	NOUN	_	_	_	_	_	gloss=person
+11	nimbole	nimbole	AUX	_	_	_	pobj	_	Number=Sing|gloss=cannot
+12	bakarja	bakarja	VERB	_	_	_	_	_	gloss=work
+13	,	,	PUNCT	_	_	_	_	_	_
+14	Yesus	yesus	PROPN	_	_	19	nsubj	_	Number=Sing|gloss=Jesus
+15	deng	deng	CCONJ	_	_	_	_	_	gloss=and
+16	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+17	pe	pe	PART	_	_	_	_	_	gloss=possessive
+18	murit-murit	murit-murit	NOUN	_	_	_	_	_	gloss=disciples
+19	bajalang	bajalang	VERB	_	_	33	advcl	_	Aspect=Prog|Tense=Pres|VerbForm=Part|gloss=walk
+20	lewat	lewat	VERB	_	_	_	_	_	gloss=through
+21	di	di	ADP	_	_	_	_	_	gloss=at
+22	kobong	kobong	NOUN	_	_	_	_	_	gloss=field
+23	gandum	gandum	NOUN	_	_	_	_	_	gloss=wheat
+24	.	.	PUNCT	_	_	_	_	_	_
+25	Samantara	samantara	SCONJ	_	_	_	_	_	gloss=meanwhile
+26	bajalang	bajalang	VERB	_	_	33	advcl	_	Aspect=Prog|Tense=Pres|VerbForm=Part|gloss=walk
+27	di	di	ADP	_	_	_	_	_	gloss=at
+28	situ	situ	ADV	_	_	_	_	_	gloss=there
+29	,	,	PUNCT	_	_	_	_	_	_
+30	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+31	pe	pe	PART	_	_	_	_	_	gloss=possessive
+32	murit-murit	murit-murit	NOUN	_	_	_	_	_	gloss=disciples
+33	mulai	mulai	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=begin
+34	bapete	bapete	VERB	_	_	_	_	_	gloss=pick
+35	gandum	gandum	NOUN	_	_	_	_	_	gloss=wheat
+36	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# xmm_text = Abis itu , tu ahli Taurat bilang pa Yesus , “ Butul skali , tu Guru da bilang itu memang butul . Tuhan Allah itu memang cuma satu , nyanda ada laeng kacuali Dia .
+1	Abis	abis	ADP	_	_	_	_	_	gloss=after
+2	itu	itu	PRON	_	_	_	_	_	gloss=that
+3	,	,	PUNCT	_	_	_	_	_	_
+4	tu	tu	DET	_	_	_	_	_	gloss=the
+5	ahli	ahli	NOUN	_	_	_	amod	_	gloss=expert
+6	Taurat	taurat	PROPN	_	_	_	_	_	gloss=Torah
+7	bilang	bilang	VERB	_	_	_	_	_	gloss=say
+8	pa	pa	ADP	_	_	_	_	_	gloss=to
+9	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+10	,	,	PUNCT	_	_	_	_	_	_
+11	“	“	PUNCT	_	_	_	_	_	_
+12	Butul	butul	ADJ	_	_	_	nsubj	_	gloss=correct
+13	skali	skali	ADV	_	_	_	_	_	gloss=very
+14	,	,	PUNCT	_	_	_	_	_	_
+15	tu	tu	DET	_	_	_	_	_	gloss=the
+16	Guru	guru	NOUN	_	_	_	npadvmod	_	Number=Sing|gloss=teacher
+17	da	da	AUX	_	_	_	_	_	gloss=already
+18	bilang	bilang	VERB	_	_	_	_	_	gloss=say
+19	itu	itu	PRON	_	_	_	_	_	gloss=that
+20	memang	memang	ADV	_	_	_	_	_	gloss=indeed
+21	butul	butul	ADJ	_	_	_	dobj	_	gloss=correct
+22	.	.	PUNCT	_	_	_	_	_	_
+23	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+24	Allah	allah	PROPN	_	_	_	attr	_	Number=Sing|gloss=God
+25	itu	itu	DET	_	_	_	_	_	gloss=that
+26	memang	memang	ADV	_	_	_	_	_	gloss=indeed
+27	cuma	cuma	ADV	_	_	_	_	_	gloss=only
+28	satu	satu	NUM	_	_	_	_	_	gloss=one
+29	,	,	PUNCT	_	_	_	_	_	_
+30	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+31	ada	ada	VERB	_	_	_	_	_	gloss=exist
+32	laeng	laeng	ADJ	_	_	24	conj	_	Degree=Pos|gloss=other
+33	kacuali	kacuali	ADP	_	_	_	_	_	gloss=except
+34	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+35	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# xmm_text = Abis itu Yesus babale pa De pe tiga murit , kong Dia lia dorang da tasono . Dia se bangong deng bilang pa Simon Petrus , “ Simon , ngana da tatidor kang ? Nyanda mampu so ngana bajaga-jaga biar cuma satu jam ?
+1	Abis	abis	ADP	_	_	_	_	_	gloss=after
+2	itu	itu	PRON	_	_	_	_	_	gloss=that
+3	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+4	babale	babale	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=return
+5	pa	pa	ADP	_	_	_	_	_	gloss=to
+6	De	de	PRON	_	_	_	_	_	gloss=he/she
+7	pe	pe	PART	_	_	_	_	_	gloss=possessive
+8	tiga	tiga	NUM	_	_	_	_	_	gloss=three
+9	murit	murit	NOUN	_	_	32	nsubj	_	Number=Plur|gloss=disciple
+10	,	,	PUNCT	_	_	_	_	_	_
+11	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+12	Dia	dia	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=he/she
+13	lia	lia	VERB	_	_	_	_	_	gloss=see
+14	dorang	dorang	PRON	_	_	_	_	_	gloss=they
+15	da	da	AUX	_	_	_	_	_	gloss=already
+16	tasono	tasono	VERB	_	_	_	_	_	gloss=fall asleep
+17	.	.	PUNCT	_	_	_	_	_	_
+18	Dia	dia	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=he/she
+19	se	se	VERB	_	_	_	_	_	gloss=make
+20	bangong	bangong	VERB	_	_	_	_	_	gloss=wake up
+21	deng	deng	CCONJ	_	_	_	_	_	gloss=and
+22	bilang	bilang	VERB	_	_	_	_	_	gloss=say
+23	pa	pa	ADP	_	_	_	_	_	gloss=to
+24	Simon	simon	PROPN	_	_	_	npadvmod	_	Number=Sing|gloss=Simon
+25	Petrus	petrus	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Peter
+26	,	,	PUNCT	_	_	_	_	_	_
+27	“	“	PUNCT	_	_	_	_	_	_
+28	Simon	simon	PROPN	_	_	_	npadvmod	_	Number=Sing|gloss=Simon
+29	,	,	PUNCT	_	_	_	_	_	_
+30	ngana	ngana	PRON	_	_	_	_	_	gloss=you
+31	da	da	AUX	_	_	_	_	_	gloss=already
+32	tatidor	tatidor	ADJ	_	_	_	acomp	_	Degree=Pos|gloss=asleep
+33	kang	kang	PART	_	_	_	_	_	gloss=Q
+34	?	?	PUNCT	_	_	_	_	_	_
+35	Nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+36	mampu	mampu	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=able
+37	so	so	AUX	_	_	_	_	_	gloss=already
+38	ngana	ngana	PRON	_	_	_	_	_	gloss=you
+39	bajaga-jaga	bajaga-jaga	VERB	_	_	_	_	_	gloss=stay awake
+40	biar	biar	SCONJ	_	_	_	_	_	gloss=so that
+41	cuma	cuma	ADV	_	_	_	_	_	gloss=only
+42	satu	satu	NUM	_	_	_	_	_	gloss=one
+43	jam	jam	NOUN	_	_	_	npadvmod	_	Number=Sing|gloss=hour
+44	?	?	PUNCT	_	_	_	_	_	_
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# xmm_text = Di situ Yesus tinggal slama ampa pulu hari , kong tu setang pe bos goda pa Dia . Kong slama ampa pulu hari itu , Dia nyanda makang apa-apa trus Yesus jadi lapar skali .
+1	Di	di	ADP	_	_	_	_	_	gloss=at
+2	situ	situ	ADV	_	_	_	_	_	gloss=there
+3	Yesus	yesus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+4	tinggal	tinggal	VERB	_	_	_	_	_	gloss=stay
+5	slama	slama	ADP	_	_	8	nummod	_	gloss=during
+6	ampa	ampa	NUM	_	_	_	_	_	gloss=four
+7	pulu	pulu	NUM	_	_	_	_	_	gloss=ten
+8	hari	hari	NOUN	_	_	_	pobj	_	Number=Plur|gloss=day
+9	,	,	PUNCT	_	_	_	_	_	_
+10	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+11	tu	tu	DET	_	_	_	_	_	gloss=the
+12	setang	setang	NOUN	_	_	_	_	_	gloss=devil
+13	pe	pe	PART	_	_	_	_	_	gloss=possessive
+14	bos	bos	NOUN	_	_	_	pobj	_	Number=Sing|gloss=boss
+15	goda	goda	VERB	_	_	_	_	_	gloss=tempt
+16	pa	pa	ADP	_	_	_	_	_	gloss=to
+17	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+18	.	.	PUNCT	_	_	_	_	_	_
+19	Kong	kong	CCONJ	_	_	_	_	_	gloss=and
+20	slama	slama	ADP	_	_	23	nummod	_	gloss=during
+21	ampa	ampa	NUM	_	_	_	_	_	gloss=four
+22	pulu	pulu	NUM	_	_	_	_	_	gloss=ten
+23	hari	hari	NOUN	_	_	_	pobj	_	Number=Plur|gloss=day
+24	itu	itu	DET	_	_	_	_	_	gloss=that
+25	,	,	PUNCT	_	_	_	_	_	_
+26	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+27	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+28	makang	makang	VERB	_	_	_	_	_	gloss=eat
+29	apa-apa	apa-apa	PRON	_	_	_	_	_	gloss=anything
+30	trus	trus	ADV	_	_	_	_	_	gloss=then
+31	Yesus	yesus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+32	jadi	jadi	VERB	_	_	33	advmod	_	gloss=become
+33	lapar	lapar	ADJ	_	_	_	acomp	_	Degree=Pos|gloss=hungry
+34	skali	skali	ADV	_	_	_	_	_	gloss=very
+35	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# xmm_text = Satu orang karja nimbole mo bakarja pa dua bos . Soalnya kalu dia ada dua bos , dia pasti mo binci tu bos yang satu kong sayang tu bos yang laeng , dia lei mo setia pa tu bos yang satu kong nyanda farduli deng tu bos laeng . Bagitu lei deng ngoni , nyanda mungkin ngoni mo layani pa Tuhan Allah kalu ngoni lei masi ja pikir-pikir tu kekayaan dunia . ”
+1	Satu	satu	NUM	_	_	_	_	_	gloss=one
+2	orang	orang	NOUN	_	_	_	_	_	gloss=person
+3	karja	karja	NOUN	_	_	_	_	_	gloss=work
+4	nimbole	nimbole	AUX	_	_	_	_	_	gloss=cannot
+5	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+6	bakarja	bakarja	VERB	_	_	_	_	_	gloss=work
+7	pa	pa	ADP	_	_	_	_	_	gloss=to
+8	dua	dua	NUM	_	_	_	_	_	gloss=two
+9	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+10	.	.	PUNCT	_	_	_	_	_	_
+11	Soalnya	soalnya	ADP	_	_	_	prep	_	gloss=because
+12	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+13	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+14	ada	ada	VERB	_	_	_	_	_	gloss=exist
+15	dua	dua	NUM	_	_	_	_	_	gloss=two
+16	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+17	,	,	PUNCT	_	_	_	_	_	_
+18	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+19	pasti	pasti	ADV	_	_	_	_	_	gloss=certainly
+20	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+21	binci	binci	VERB	_	_	_	_	_	gloss=hate
+22	tu	tu	DET	_	_	_	_	_	gloss=the
+23	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+24	yang	yang	PRON	_	_	_	_	_	gloss=REL
+25	satu	satu	NUM	_	_	_	_	_	gloss=one
+26	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+27	sayang	sayang	VERB	_	_	_	conj	_	VerbForm=Inf|gloss=love
+28	tu	tu	DET	_	_	_	_	_	gloss=the
+29	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+30	yang	yang	PRON	_	_	_	_	_	gloss=REL
+31	laeng	laeng	ADJ	_	_	_	dobj	_	Degree=Pos|gloss=other
+32	,	,	PUNCT	_	_	_	_	_	_
+33	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+34	lei	lei	ADV	_	_	_	_	_	gloss=also
+35	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+36	setia	setia	ADJ	_	_	_	_	_	gloss=faithful
+37	pa	pa	ADP	_	_	_	_	_	gloss=to
+38	tu	tu	DET	_	_	_	_	_	gloss=the
+39	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+40	yang	yang	PRON	_	_	_	_	_	gloss=REL
+41	satu	satu	NUM	_	_	_	_	_	gloss=one
+42	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+43	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+44	farduli	farduli	VERB	_	_	_	_	_	gloss=care
+45	deng	deng	ADP	_	_	_	_	_	gloss=with
+46	tu	tu	DET	_	_	_	_	_	gloss=the
+47	bos	bos	NOUN	_	_	_	_	_	gloss=boss
+48	laeng	laeng	ADJ	_	_	_	dobj	_	Degree=Pos|gloss=other
+49	.	.	PUNCT	_	_	_	_	_	_
+50	Bagitu	bagitu	ADV	_	_	_	_	_	gloss=like_that
+51	lei	lei	ADV	_	_	_	_	_	gloss=also
+52	deng	deng	ADP	_	_	_	_	_	gloss=with
+53	ngoni	ngoni	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=you
+54	,	,	PUNCT	_	_	_	_	_	_
+55	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+56	mungkin	mungkin	ADV	_	_	_	_	_	gloss=maybe
+57	ngoni	ngoni	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=you
+58	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+59	layani	layani	VERB	_	_	0	root	_	VerbForm=Inf|gloss=serve
+60	pa	pa	ADP	_	_	_	_	_	gloss=to
+61	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+62	Allah	allah	PROPN	_	_	59	dobj	_	Number=Sing|gloss=God
+63	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+64	ngoni	ngoni	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=you
+65	lei	lei	ADV	_	_	_	_	_	gloss=also
+66	masi	masi	ADV	_	_	_	_	_	gloss=still
+67	ja	ja	AUX	_	_	_	_	_	gloss=habitually
+68	pikir-pikir	pikir-pikir	VERB	_	_	_	_	_	gloss=think
+69	tu	tu	DET	_	_	_	_	_	gloss=the
+70	kekayaan	kekayaan	NOUN	_	_	_	_	_	gloss=wealth
+71	dunia	dunia	NOUN	_	_	_	_	_	gloss=world
+72	.	.	PUNCT	_	_	_	_	_	_
+73	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# xmm_text = Trus satu dari pa dorang tu de pe nama Kleopas babilang pa Dia , “ Cuma Bapak stou tu orang yang datang di Yerusalem yang nintau apa tu da jadi baru-baru ini . ”
+1	Trus	trus	ADV	_	_	_	_	_	gloss=then
+2	satu	satu	NUM	_	_	_	_	_	gloss=one
+3	dari	dari	ADP	_	_	_	_	_	gloss=from
+4	pa	pa	ADP	_	_	_	_	_	gloss=to
+5	dorang	dorang	PRON	_	_	_	pobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|gloss=they
+6	tu	tu	PART	_	_	_	_	_	gloss=TOP
+7	de	de	PRON	_	_	_	_	_	gloss=he/she
+8	pe	pe	PART	_	_	_	_	_	gloss=possessive
+9	nama	nama	NOUN	_	_	_	_	_	gloss=name
+10	Kleopas	kleopas	PROPN	_	_	_	_	_	gloss=Cleopas
+11	babilang	babilang	VERB	_	_	_	_	_	gloss=say
+12	pa	pa	ADP	_	_	_	_	_	gloss=to
+13	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+14	,	,	PUNCT	_	_	_	_	_	_
+15	“	“	PUNCT	_	_	_	_	_	_
+16	Cuma	cuma	ADV	_	_	_	_	_	gloss=only
+17	Bapak	bapak	NOUN	_	_	_	_	_	gloss=father
+18	stou	stou	PART	_	_	_	_	_	gloss=perhaps
+19	tu	tu	DET	_	_	_	_	_	gloss=the
+20	orang	orang	NOUN	_	_	_	_	_	gloss=person
+21	yang	yang	PRON	_	_	_	nsubj	_	gloss=REL
+22	datang	datang	VERB	_	_	_	_	_	gloss=come
+23	di	di	ADP	_	_	_	_	_	gloss=at
+24	Yerusalem	yerusalem	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Jerusalem
+25	yang	yang	PRON	_	_	_	nsubj	_	gloss=REL
+26	nintau	nintau	VERB	_	_	_	_	_	gloss=not know
+27	apa	apa	PRON	_	_	_	_	_	gloss=what
+28	tu	tu	DET	_	_	_	_	_	gloss=the
+29	da	da	AUX	_	_	_	_	_	gloss=already
+30	jadi	jadi	VERB	_	_	_	_	_	gloss=become
+31	baru-baru	baru-baru	ADV	_	_	_	_	_	gloss=recently
+32	ini	ini	DET	_	_	_	_	_	gloss=this
+33	.	.	PUNCT	_	_	_	_	_	_
+34	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# xmm_text = Dia manyao pa dorang , “ Mari jo kong ngoni mo lia tu Kita pe tampa tinggal . ” Kong dorang pigi deng Yesus for lia di mana Dia pe tampa tinggal . Waktu itu kira-kira jam ampa sore kong spanjang hari itu dorang tinggal sama-sama deng Yesus .
+1	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+2	manyao	manyao	VERB	_	_	_	_	_	gloss=answer
+3	pa	pa	ADP	_	_	_	_	_	gloss=to
+4	dorang	dorang	PRON	_	_	_	_	_	gloss=they
+5	,	,	PUNCT	_	_	_	_	_	_
+6	“	“	PUNCT	_	_	_	_	_	_
+7	Mari	mari	VERB	_	_	_	_	_	gloss=come
+8	jo	jo	PART	_	_	_	_	_	gloss=just
+9	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+10	ngoni	ngoni	PRON	_	_	_	_	_	gloss=you
+11	mo	mo	AUX	_	_	_	_	_	gloss=will
+12	lia	lia	VERB	_	_	_	_	_	gloss=see
+13	tu	tu	DET	_	_	_	_	_	gloss=the
+14	Kita	kita	PRON	_	_	_	_	_	gloss=I
+15	pe	pe	PART	_	_	_	_	_	gloss=possessive
+16	tampa	tampa	NOUN	_	_	_	pobj	_	Number=Sing|gloss=place
+17	tinggal	tinggal	VERB	_	_	_	_	_	gloss=stay
+18	.	.	PUNCT	_	_	_	_	_	_
+19	”	”	PUNCT	_	_	_	_	_	_
+20	Kong	kong	CCONJ	_	_	_	_	_	gloss=and
+21	dorang	dorang	PRON	_	_	_	_	_	gloss=they
+22	pigi	pigi	VERB	_	_	_	advcl	_	Tense=Past|VerbForm=Fin|gloss=go
+23	deng	deng	ADP	_	_	_	_	_	gloss=with
+24	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+25	for	for	SCONJ	_	_	_	_	_	gloss=PURP
+26	lia	lia	VERB	_	_	_	_	_	gloss=see
+27	di	di	ADP	_	_	_	_	_	gloss=at
+28	mana	mana	PRON	_	_	_	_	_	gloss=where
+29	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+30	pe	pe	PART	_	_	_	_	_	gloss=possessive
+31	tampa	tampa	NOUN	_	_	_	pobj	_	Number=Sing|gloss=place
+32	tinggal	tinggal	VERB	_	_	_	_	_	gloss=stay
+33	.	.	PUNCT	_	_	_	_	_	_
+34	Waktu	waktu	NOUN	_	_	_	_	_	gloss=time
+35	itu	itu	DET	_	_	_	_	_	gloss=that
+36	kira-kira	kira-kira	ADV	_	_	_	_	_	gloss=approximately
+37	jam	jam	NOUN	_	_	_	_	_	gloss=hour
+38	ampa	ampa	NUM	_	_	_	nummod	_	NumType=Card|gloss=four
+39	sore	sore	NOUN	_	_	_	pobj	_	Number=Sing|gloss=evening
+40	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+41	spanjang	spanjang	ADP	_	_	_	_	_	gloss=throughout
+42	hari	hari	NOUN	_	_	_	_	_	gloss=day
+43	itu	itu	DET	_	_	_	_	_	gloss=that
+44	dorang	dorang	PRON	_	_	_	_	_	gloss=they
+45	tinggal	tinggal	VERB	_	_	_	_	_	gloss=stay
+46	sama-sama	sama-sama	ADV	_	_	_	_	_	gloss=together
+47	deng	deng	ADP	_	_	_	_	_	gloss=with
+48	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+49	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# xmm_text = Soalnya Tuhan Allah sayang skali ni dunia sampe Dia srahkan tu Dia pe Anak satu-satunya , supaya tiap orang yang percaya pa Dia nyanda mo binasa mar mo dapa hidop kekal .
+1	Soalnya	soalnya	ADP	_	_	_	prep	_	gloss=because
+2	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+3	Allah	allah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+4	sayang	sayang	VERB	_	_	_	_	_	gloss=love
+5	skali	skali	ADV	_	_	_	_	_	gloss=very
+6	ni	ni	DET	_	_	_	_	_	gloss=this
+7	dunia	dunia	NOUN	_	_	_	_	_	gloss=world
+8	sampe	sampe	SCONJ	_	_	_	_	_	gloss=until
+9	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+10	srahkan	srahkan	VERB	_	_	_	_	_	gloss=hand over
+11	tu	tu	DET	_	_	_	_	_	gloss=the
+12	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+13	pe	pe	PART	_	_	_	_	_	gloss=possessive
+14	Anak	anak	PROPN	_	_	_	appos	_	gloss=Son|Number=Sing
+15	satu-satunya	satu-satunya	ADJ	_	_	_	_	_	gloss=only
+16	,	,	PUNCT	_	_	_	_	_	_
+17	supaya	supaya	SCONJ	_	_	_	_	_	gloss=so that
+18	tiap	tiap	DET	_	_	_	_	_	gloss=every
+19	orang	orang	NOUN	_	_	_	_	_	gloss=person
+20	yang	yang	PRON	_	_	_	nsubj	_	gloss=REL
+21	percaya	percaya	VERB	_	_	_	_	_	gloss=believe
+22	pa	pa	ADP	_	_	_	_	_	gloss=to
+23	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+24	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+25	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+26	binasa	binasa	VERB	_	_	_	_	_	gloss=perish
+27	mar	mar	CCONJ	_	_	_	_	_	gloss=but
+28	mo	mo	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=will
+29	dapa	dapa	AUX	_	_	_	_	_	gloss=can
+30	hidop	hidop	NOUN	_	_	_	dobj	_	Number=Sing|gloss=life
+31	kekal	kekal	ADJ	_	_	30	amod	_	Degree=Pos|gloss=eternal
+32	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# xmm_text = Mar Daud ini Tuhan Allah pe nabi tu ja kase tau Tuhan Allah pe pesan pa orang-orang . So itu Daud tau Tuhan Allah so bajanji pa dia deng basumpa kalu satu dari de pe keturunan mo jadi raja .
+1	Mar	mar	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=but
+2	Daud	daud	PROPN	_	_	_	poss	_	Number=Sing|gloss=David
+3	ini	ini	DET	_	_	_	_	_	gloss=this
+4	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+5	Allah	allah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+6	pe	pe	PART	_	_	_	_	_	gloss=possessive
+7	nabi	nabi	NOUN	_	_	_	attr	_	Number=Sing|gloss=prophet
+8	tu	tu	PART	_	_	_	_	_	gloss=TOP
+9	ja	ja	AUX	_	_	_	_	_	gloss=habitually
+10	kase	kase	VERB	_	_	_	_	_	gloss=give
+11	tau	tau	VERB	_	_	_	_	_	gloss=know
+12	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+13	Allah	allah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+14	pe	pe	PART	_	_	_	_	_	gloss=possessive
+15	pesan	pesan	NOUN	_	_	_	_	_	gloss=message
+16	pa	pa	ADP	_	_	_	_	_	gloss=to
+17	orang-orang	orang-orang	NOUN	_	_	_	_	_	gloss=people
+18	.	.	PUNCT	_	_	_	_	_	_
+19	So	so	ADV	_	_	_	_	_	gloss=therefore
+20	itu	itu	PRON	_	_	_	_	_	gloss=that
+21	Daud	daud	PROPN	_	_	_	poss	_	Number=Sing|gloss=David
+22	tau	tau	VERB	_	_	_	_	_	gloss=know
+23	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+24	Allah	allah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+25	so	so	AUX	_	_	_	_	_	gloss=already
+26	bajanji	bajanji	VERB	_	_	_	_	_	gloss=promise
+27	pa	pa	ADP	_	_	_	_	_	gloss=to
+28	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+29	deng	deng	CCONJ	_	_	_	_	_	gloss=and
+30	basumpa	basumpa	VERB	_	_	_	pobj	_	gloss=swear
+31	kalu	kalu	SCONJ	_	_	_	mark	_	gloss=if
+32	satu	satu	NUM	_	_	_	_	_	gloss=one
+33	dari	dari	ADP	_	_	_	_	_	gloss=from
+34	de	de	PRON	_	_	_	_	_	gloss=he/she
+35	pe	pe	PART	_	_	_	_	_	gloss=possessive
+36	keturunan	keturunan	PROPN	_	_	_	poss	_	Number=Sing|gloss=descendant
+37	mo	mo	AUX	_	_	_	_	_	gloss=will
+38	jadi	jadi	VERB	_	_	_	_	_	gloss=become
+39	raja	raja	NOUN	_	_	_	_	_	gloss=king
+40	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# xmm_text = Tu Lida itu baku dekat deng Yope . Jadi tu orang-orang yang ja iko pa Yesus dapa dengar kalu Petrus ada di Lida . So itu dorang suru dua orang pigi pa Petrus kong bamohon pa dia , “ Bapak Petrus , tolong kwa bapak capat datang ka Yope . ”
+1	Tu	tu	DET	_	_	_	_	_	gloss=the
+2	Lida	lida	PROPN	_	_	_	_	_	gloss=Lydda
+3	itu	itu	DET	_	_	_	_	_	gloss=that
+4	baku	baku	ADV	_	_	_	_	_	gloss=each other
+5	dekat	dekat	ADJ	_	_	_	_	_	gloss=near
+6	deng	deng	ADP	_	_	_	_	_	gloss=with
+7	Yope	yope	PROPN	_	_	_	_	_	gloss=Joppa
+8	.	.	PUNCT	_	_	_	_	_	_
+9	Jadi	jadi	ADV	_	_	_	_	_	gloss=therefore
+10	tu	tu	DET	_	_	_	_	_	gloss=the
+11	orang-orang	orang-orang	NOUN	_	_	_	_	_	gloss=people
+12	yang	yang	PRON	_	_	_	_	_	gloss=REL
+13	ja	ja	AUX	_	_	_	_	_	gloss=habitually
+14	iko	iko	VERB	_	_	_	_	_	gloss=follow
+15	pa	pa	ADP	_	_	_	_	_	gloss=to
+16	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+17	dapa	dapa	AUX	_	_	_	_	_	gloss=can
+18	dengar	dengar	VERB	_	_	_	ccomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|gloss=hear
+19	kalu	kalu	SCONJ	_	_	_	mark	_	gloss=if
+20	Petrus	petrus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Peter
+21	ada	ada	VERB	_	_	_	_	_	gloss=exist
+22	di	di	ADP	_	_	_	_	_	gloss=at
+23	Lida	lida	PROPN	_	_	_	_	_	gloss=Lydda
+24	.	.	PUNCT	_	_	_	_	_	_
+25	So	so	ADV	_	_	_	_	_	gloss=therefore
+26	itu	itu	PRON	_	_	_	_	_	gloss=that
+27	dorang	dorang	PRON	_	_	_	_	_	gloss=they
+28	suru	suru	VERB	_	_	_	_	_	gloss=order
+29	dua	dua	NUM	_	_	_	_	_	gloss=two
+30	orang	orang	NOUN	_	_	_	_	_	gloss=person
+31	pigi	pigi	VERB	_	_	_	_	_	gloss=go
+32	pa	pa	ADP	_	_	_	_	_	gloss=to
+33	Petrus	petrus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Peter
+34	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+35	bamohon	bamohon	VERB	_	_	_	_	_	gloss=beg
+36	pa	pa	ADP	_	_	_	_	_	gloss=to
+37	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+38	,	,	PUNCT	_	_	_	_	_	_
+39	“	“	PUNCT	_	_	_	_	_	_
+40	Bapak	bapak	NOUN	_	_	_	_	_	gloss=father
+41	Petrus	petrus	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Peter
+42	,	,	PUNCT	_	_	_	_	_	_
+43	tolong	tolong	VERB	_	_	_	_	_	gloss=help
+44	kwa	kwa	PART	_	_	_	_	_	gloss=REQ
+45	bapak	bapak	NOUN	_	_	_	_	_	gloss=father
+46	capat	capat	ADV	_	_	_	_	_	gloss=quickly
+47	datang	datang	VERB	_	_	_	_	_	gloss=come
+48	ka	ka	ADP	_	_	_	_	_	gloss=to
+49	Yope	yope	PROPN	_	_	_	_	_	gloss=Joppa
+50	.	.	PUNCT	_	_	_	_	_	_
+51	”	”	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# xmm_text = Waktu itu jo , ada tiga orang da badiri di muka pintu ruma tu kita da manumpang akang . Dorang tiga itu dapa suru datang pa kita dari Kaisarea .
+1	Waktu	waktu	NOUN	_	_	_	_	_	gloss=time
+2	itu	itu	DET	_	_	_	_	_	gloss=that
+3	jo	jo	PART	_	_	_	_	_	gloss=just
+4	,	,	PUNCT	_	_	_	_	_	_
+5	ada	ada	VERB	_	_	_	_	_	gloss=exist
+6	tiga	tiga	NUM	_	_	_	nummod	_	NumType=Card|gloss=three
+7	orang	orang	NOUN	_	_	_	_	_	gloss=person
+8	da	da	AUX	_	_	_	_	_	gloss=already
+9	badiri	badiri	VERB	_	_	_	_	_	gloss=stand
+10	di	di	ADP	_	_	_	_	_	gloss=at
+11	muka	muka	NOUN	_	_	_	_	_	gloss=front
+12	pintu	pintu	NOUN	_	_	_	_	_	gloss=door
+13	ruma	ruma	NOUN	_	_	_	pobj	_	Number=Sing|gloss=house
+14	tu	tu	DET	_	_	_	_	_	gloss=the
+15	kita	kita	PRON	_	_	_	_	_	gloss=I
+16	da	da	AUX	_	_	_	_	_	gloss=already
+17	manumpang	manumpang	VERB	_	_	_	_	_	gloss=stay
+18	akang	akang	PRON	_	_	_	_	_	gloss=it
+19	.	.	PUNCT	_	_	_	_	_	_
+20	Dorang	dorang	PRON	_	_	_	_	_	gloss=they
+21	tiga	tiga	NUM	_	_	_	nummod	_	NumType=Card|gloss=three
+22	itu	itu	DET	_	_	_	_	_	gloss=that
+23	dapa	dapa	AUX	_	_	_	_	_	gloss=can
+24	suru	suru	VERB	_	_	_	_	_	gloss=order
+25	datang	datang	VERB	_	_	_	_	_	gloss=come
+26	pa	pa	ADP	_	_	_	_	_	gloss=to
+27	kita	kita	PRON	_	_	_	_	_	gloss=I
+28	dari	dari	ADP	_	_	_	prep	_	gloss=from
+29	Kaisarea	kaisarea	PROPN	_	_	28	pobj	_	Number=Sing|gloss=Caesarea
+30	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# xmm_text = Mar dari antara orang banya itu ada yang bataria bagini , ada yang bataria bagitu , kong lantaran so kacau , tu kapala perwira nyanda dapa tau apa tu da jadi . So itu dia suru bawa pa Paulus ka markas .
+1	Mar	mar	CCONJ	_	_	_	_	_	gloss=but
+2	dari	dari	ADP	_	_	_	_	_	gloss=from
+3	antara	antara	ADP	_	_	_	_	_	gloss=between
+4	orang	orang	NOUN	_	_	_	_	_	gloss=person
+5	banya	banya	ADJ	_	_	_	_	_	gloss=many
+6	itu	itu	DET	_	_	_	_	_	gloss=that
+7	ada	ada	VERB	_	_	_	_	_	gloss=exist
+8	yang	yang	PRON	_	_	_	_	_	gloss=REL
+9	bataria	bataria	VERB	_	_	_	_	_	gloss=shout
+10	bagini	bagini	ADV	_	_	_	_	_	gloss=like this
+11	,	,	PUNCT	_	_	_	_	_	_
+12	ada	ada	VERB	_	_	_	_	_	gloss=exist
+13	yang	yang	PRON	_	_	_	_	_	gloss=REL
+14	bataria	bataria	VERB	_	_	_	_	_	gloss=shout
+15	bagitu	bagitu	ADV	_	_	_	_	_	gloss=like_that
+16	,	,	PUNCT	_	_	_	_	_	_
+17	kong	kong	CCONJ	_	_	_	_	_	gloss=and
+18	lantaran	lantaran	SCONJ	_	_	_	_	_	gloss=because
+19	so	so	AUX	_	_	_	_	_	gloss=already
+20	kacau	kacau	ADJ	_	_	_	_	_	gloss=chaotic
+21	,	,	PUNCT	_	_	_	_	_	_
+22	tu	tu	DET	_	_	_	_	_	gloss=the
+23	kapala	kapala	NOUN	_	_	_	_	_	gloss=head
+24	perwira	perwira	NOUN	_	_	_	_	_	gloss=officer
+25	nyanda	nyanda	PART	_	_	_	_	_	gloss=not
+26	dapa	dapa	AUX	_	_	_	_	_	gloss=can
+27	tau	tau	VERB	_	_	_	_	_	gloss=know
+28	apa	apa	PRON	_	_	_	_	_	gloss=what
+29	tu	tu	DET	_	_	_	_	_	gloss=the
+30	da	da	AUX	_	_	_	_	_	gloss=already
+31	jadi	jadi	VERB	_	_	_	_	_	gloss=become
+32	.	.	PUNCT	_	_	_	_	_	_
+33	So	so	ADV	_	_	_	_	_	gloss=therefore
+34	itu	itu	PRON	_	_	_	_	_	gloss=that
+35	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+36	suru	suru	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=order
+37	bawa	bawa	VERB	_	_	_	_	_	gloss=bring
+38	pa	pa	ADP	_	_	_	_	_	gloss=to
+39	Paulus	paulus	PROPN	_	_	_	nsubjpass	_	Number=Sing|gloss=Paul
+40	ka	ka	ADP	_	_	_	_	_	gloss=to
+41	markas	markas	NOUN	_	_	_	_	_	gloss=headquarters
+42	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# xmm_text = Kita kanal satu orang yang percaya pa Kristus . Ampa blas taong lalu , tu orang itu kage-kage taangka ka sorga di tingkat yang katiga . Waktu da jadi itu , kita nintau kalu dia da taangka deng de pe badan ato cuma de pe jiwa tu da taangka , cuma Tuhan Allah yang tau itu .
+1	Kita	kita	PRON	_	_	_	nsubj	_	Case=Nom|Number=Sing|Person=1|PronType=Prs|gloss=I
+2	kanal	kanal	VERB	_	_	_	_	_	gloss=know
+3	satu	satu	NUM	_	_	_	_	_	gloss=one
+4	orang	orang	NOUN	_	_	_	_	_	gloss=person
+5	yang	yang	PRON	_	_	_	_	_	gloss=REL
+6	percaya	percaya	VERB	_	_	_	_	_	gloss=believe
+7	pa	pa	ADP	_	_	_	_	_	gloss=to
+8	Kristus	kristus	PROPN	_	_	_	_	_	gloss=Christ
+9	.	.	PUNCT	_	_	_	_	_	_
+10	Ampa	ampa	NUM	_	_	_	_	_	gloss=four
+11	blas	blas	NUM	_	_	_	_	_	gloss=teen
+12	taong	taong	NOUN	_	_	_	npadvmod	_	Number=Plur|gloss=year
+13	lalu	lalu	ADV	_	_	_	_	_	gloss=ago
+14	,	,	PUNCT	_	_	_	_	_	_
+15	tu	tu	DET	_	_	_	_	_	gloss=the
+16	orang	orang	NOUN	_	_	_	_	_	gloss=person
+17	itu	itu	DET	_	_	_	_	_	gloss=that
+18	kage-kage	kage-kage	ADV	_	_	_	_	_	gloss=suddenly
+19	taangka	taangka	VERB	_	_	_	_	_	gloss=lifted
+20	ka	ka	ADP	_	_	_	_	_	gloss=to
+21	sorga	sorga	PROPN	_	_	_	pobj	_	Number=Sing|gloss=heaven
+22	di	di	ADP	_	_	_	_	_	gloss=at
+23	tingkat	tingkat	NOUN	_	_	_	_	_	gloss=level
+24	yang	yang	PART	_	_	_	_	_	gloss=REL
+25	katiga	katiga	ADJ	_	_	21	amod	_	Degree=Pos|gloss=third
+26	.	.	PUNCT	_	_	_	_	_	_
+27	Waktu	waktu	SCONJ	_	_	_	_	_	gloss=when
+28	da	da	AUX	_	_	_	_	_	gloss=already
+29	jadi	jadi	VERB	_	_	_	_	_	gloss=become
+30	itu	itu	PRON	_	_	_	_	_	gloss=that
+31	,	,	PUNCT	_	_	_	_	_	_
+32	kita	kita	PRON	_	_	_	_	_	gloss=I
+33	nintau	nintau	VERB	_	_	_	_	_	gloss=not know
+34	kalu	kalu	SCONJ	_	_	_	_	_	gloss=if
+35	dia	dia	PRON	_	_	_	_	_	gloss=he/she
+36	da	da	AUX	_	_	_	_	_	gloss=already
+37	taangka	taangka	VERB	_	_	_	_	_	gloss=lifted
+38	deng	deng	ADP	_	_	_	_	_	gloss=with
+39	de	de	PRON	_	_	_	_	_	gloss=he/she
+40	pe	pe	PART	_	_	_	_	_	gloss=possessive
+41	badan	badan	NOUN	_	_	_	_	_	gloss=body
+42	ato	ato	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=or
+43	cuma	cuma	ADV	_	_	_	_	_	gloss=only
+44	de	de	PRON	_	_	_	_	_	gloss=he/she
+45	pe	pe	PART	_	_	_	_	_	gloss=possessive
+46	jiwa	jiwa	NOUN	_	_	_	_	_	gloss=soul
+47	tu	tu	PART	_	_	_	_	_	gloss=TOP
+48	da	da	AUX	_	_	_	_	_	gloss=already
+49	taangka	taangka	VERB	_	_	_	_	_	gloss=lifted
+50	,	,	PUNCT	_	_	_	_	_	_
+51	cuma	cuma	ADV	_	_	_	_	_	gloss=only
+52	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+53	Allah	allah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+54	yang	yang	PRON	_	_	_	_	_	gloss=REL
+55	tau	tau	VERB	_	_	_	_	_	gloss=know
+56	itu	itu	PRON	_	_	_	_	_	gloss=that
+57	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# xmm_text = Tuhan Allah so kase tunjung kalu Dia sayang pa torang deng cara bagini : Dia utus De pe Anak satu-satunya ka dunia ini , supaya lewat tu Anak itu torang bole hidop deng Tuhan sampe slama-lamanya .
+1	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+2	Allah	allah	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+3	so	so	AUX	_	_	_	_	_	gloss=already
+4	kase	kase	VERB	_	_	_	_	_	gloss=give
+5	tunjung	tunjung	VERB	_	_	_	_	_	gloss=show
+6	kalu	kalu	SCONJ	_	_	_	mark	_	gloss=if
+7	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+8	sayang	sayang	VERB	_	_	_	_	_	gloss=love
+9	pa	pa	ADP	_	_	_	_	_	gloss=to
+10	torang	torang	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|gloss=we
+11	deng	deng	ADP	_	_	_	_	_	gloss=with
+12	cara	cara	NOUN	_	_	_	_	_	gloss=way
+13	bagini	bagini	ADV	_	_	_	_	_	gloss=like this
+14	:	:	PUNCT	_	_	_	_	_	_
+15	Dia	dia	PRON	_	_	_	_	_	gloss=he/she
+16	utus	utus	VERB	_	_	_	pcomp	_	Aspect=Prog|Tense=Pres|VerbForm=Part|gloss=send
+17	De	de	PRON	_	_	_	_	_	gloss=he/she
+18	pe	pe	PART	_	_	_	_	_	gloss=possessive
+19	Anak	anak	PROPN	_	_	_	conj	_	gloss=Son|Number=Sing
+20	satu-satunya	satu-satunya	ADJ	_	_	_	_	_	gloss=only
+21	ka	ka	ADP	_	_	16	prep	_	gloss=to
+22	dunia	dunia	NOUN	_	_	_	_	_	gloss=world
+23	ini	ini	DET	_	_	_	_	_	gloss=this
+24	,	,	PUNCT	_	_	_	_	_	_
+25	supaya	supaya	SCONJ	_	_	_	_	_	gloss=so that
+26	lewat	lewat	ADP	_	_	_	_	_	gloss=through
+27	tu	tu	DET	_	_	_	_	_	gloss=the
+28	Anak	anak	PROPN	_	_	_	conj	_	gloss=Son|Number=Sing
+29	itu	itu	DET	_	_	_	_	_	gloss=that
+30	torang	torang	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|gloss=we
+31	bole	bole	AUX	_	_	_	_	_	gloss=can
+32	hidop	hidop	VERB	_	_	_	dobj	_	gloss=live
+33	deng	deng	ADP	_	_	_	_	_	gloss=with
+34	Tuhan	tuhan	PROPN	_	_	_	_	_	gloss=Lord
+35	sampe	sampe	ADP	_	_	_	_	_	gloss=until
+36	slama-lamanya	slama-lamanya	ADV	_	_	_	_	_	gloss=forever
+37	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# xmm_text = Kong skarang kita minta pa ibu supaya torang samua baku-baku sayang . Tu kita da minta ini bukang prenta baru , mar prenta yang so ada pa torang dari pertama waktu torang baru percaya .
+1	Kong	kong	CCONJ	_	_	_	_	_	gloss=and
+2	skarang	skarang	ADV	_	_	_	_	_	gloss=now
+3	kita	kita	PRON	_	_	_	amod	_	Degree=Pos|gloss=I
+4	minta	minta	VERB	_	_	_	_	_	gloss=ask
+5	pa	pa	ADP	_	_	_	_	_	gloss=to
+6	ibu	ibu	NOUN	_	_	_	_	_	gloss=mother
+7	supaya	supaya	SCONJ	_	_	_	_	_	gloss=so that
+8	torang	torang	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|gloss=we
+9	samua	samua	DET	_	_	_	_	_	gloss=all
+10	baku-baku	baku-baku	ADV	_	_	_	_	_	gloss=mutually
+11	sayang	sayang	VERB	_	_	_	ccomp	_	VerbForm=Inf|gloss=love
+12	.	.	PUNCT	_	_	_	_	_	_
+13	Tu	tu	DET	_	_	_	_	_	gloss=the
+14	kita	kita	PRON	_	_	_	amod	_	Degree=Pos|gloss=I
+15	da	da	AUX	_	_	_	_	_	gloss=already
+16	minta	minta	VERB	_	_	_	_	_	gloss=ask
+17	ini	ini	PRON	_	_	_	_	_	gloss=this
+18	bukang	bukang	PART	_	_	_	_	_	gloss=not
+19	prenta	prenta	NOUN	_	_	_	_	_	gloss=commandment
+20	baru	baru	ADJ	_	_	_	amod	_	Degree=Pos|gloss=new
+21	,	,	PUNCT	_	_	_	_	_	_
+22	mar	mar	CCONJ	_	_	_	_	_	gloss=but
+23	prenta	prenta	NOUN	_	_	_	_	_	gloss=commandment
+24	yang	yang	PRON	_	_	_	_	_	gloss=REL
+25	so	so	AUX	_	_	_	_	_	gloss=already
+26	ada	ada	VERB	_	_	_	_	_	gloss=exist
+27	pa	pa	ADP	_	_	_	_	_	gloss=to
+28	torang	torang	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|gloss=we
+29	dari	dari	ADP	_	_	_	prep	_	gloss=from
+30	pertama	pertama	ADJ	_	_	_	_	_	gloss=first
+31	waktu	waktu	SCONJ	_	_	_	_	_	gloss=when
+32	torang	torang	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|gloss=we
+33	baru	baru	ADJ	_	_	_	amod	_	Degree=Pos|gloss=new
+34	percaya	percaya	VERB	_	_	_	_	_	gloss=believe
+35	.	.	PUNCT	_	_	_	_	_	_
+

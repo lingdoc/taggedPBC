@@ -1,0 +1,554 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: mni, Language: Manipuri, Number of verses: 21
+## References: Chelliah, S. L. (1990). Level-ordered morphology and phonology in Manipuri. Linguistics of the Tibeto-Burman Area, 13(2).https://doi.org/10.32655/LTBA.13.2.02 ; Devi, M. P., Singh, I. T., & Devi, H. M. (2022). Suffixation rules of manipuri verbs in english to manipuri machine translation. Translation Today, 16(2), 23–44. https://doi.org/10.46623/tt/2022.16.2.ar2
+
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# mni_text = “Mi kanā amatana mapu anigi thougal touba ngamde; maramdi mahākna amabu yengthiraga atoppa adubu nungsigani; nattraga mahākna amabu ninglaga atoppa adubu thou'oiroi. Nakhoina Isor amasung senbu thougal touba ngamloi.
+1	“Mi	“mi	NOUN	_	_	_	_	_	gloss=person
+2	kanā	kanā	PRON	_	_	_	_	_	gloss-who
+3	amatana	amatana	ADJ	_	_	_	_	_	gloss=even one
+4	mapu	mapu	NOUN	_	_	_	_	_	gloss=master
+5	anigi	anigi	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+6	thougal	thougal	VERB	_	_	0	root	_	gloss=serve|VerbForm=Inf
+7	touba	touba	VERB	_	_	_	_	_	gloss=to do
+8	ngamde;	ngamde;	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+9	maramdi	maramdi	SCONJ	_	_	_	_	_	gloss=because
+10	mahākna	mahākna	PRON	_	_	_	_	_	gloss=he or she
+11	amabu	amabu	NOUN	_	_	_	_	_	gloss=the one
+12	yengthiraga	yengthiraga	VERB	_	_	_	_	_	gloss=will hate
+13	atoppa	atoppa	ADJ	_	_	_	_	_	gloss-different
+14	adubu	adubu	CCONJ	_	_	_	_	_	gloss=but
+15	nungsigani;	nungsigani;	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+16	nattraga	nattraga	CCONJ	_	_	_	_	_	gloss=or
+17	mahākna	mahākna	PRON	_	_	_	_	_	gloss=he or she
+18	amabu	amabu	NOUN	_	_	_	_	_	gloss=the one
+19	ninglaga	ninglaga	VERB	_	_	_	_	_	gloss=will hold
+20	atoppa	atoppa	ADJ	_	_	_	_	_	gloss-different
+21	adubu	adubu	CCONJ	_	_	_	_	_	gloss=but
+22	thou'oiroi.	thou'oiroi.	VERB	_	_	_	_	_	gloss=will despise
+23	Nakhoina	nakhoina	PRON	_	_	_	_	_	gloss=you all
+24	Isor	isor	NOUN	_	_	_	_	_	gloss=God
+25	amasung	amasung	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+26	senbu	senbu	VERB	_	_	_	conj	_	gloss=despise|VerbForm=Inf
+27	thougal	thougal	VERB	_	_	0	root	_	gloss=serve|VerbForm=Inf
+28	touba	touba	VERB	_	_	_	_	_	gloss=to do
+29	ngamloi.	ngamloi.	VERB	_	_	_	_	_	gloss=can't
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# mni_text = “Nakhoina kari khanbage? Mi amagi yāo chāma leiba adugi maraktagi ama lammuknakhrabadi, mahākna mariphutarāmāpan adu thanamlaga lammuknakhraba adu thiba chingda chatloidrā?
+1	“Nakhoina	“nakhoina	PRON	_	_	_	_	_	gloss=you all
+2	kari	kari	PRON	_	_	_	_	_	gloss=What
+3	khanbage?	khanbage?	VERB	_	_	_	_	_	gloss=think
+4	Mi	mi	NOUN	_	_	_	_	_	gloss=person
+5	amagi	amagi	NOUN	_	_	_	_	_	gloss=of one
+6	yāo	yāo	NOUN	_	_	_	dobj	_	gloss=sheep|Number=Plur
+7	chāma	chāma	NUM	_	_	6	nummod	_	gloss=hundred|NumType=Card
+8	leiba	leiba	VERB	_	_	_	_	_	gloss=has
+9	adugi	adugi	PRON	_	_	_	_	_	gloss=of that
+10	maraktagi	maraktagi	PREP	_	_	_	_	_	gloss=among
+11	ama	ama	DET	_	_	7	quantmod	_	gloss=a|Definite=Ind|PronType=Art
+12	lammuknakhrabadi,	lammuknakhrabadi,	VERB	_	_	_	_	_	gloss=if [something] has gone astray
+13	mahākna	mahākna	PRON	_	_	_	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+14	mariphutarāmāpan	mariphutarāmāpan	NUM	_	_	_	_	_	gloss=ninety-nine
+15	adu	adu	DET	_	_	_	det	_	gloss=the|Definite=Def|PronType=Art
+16	thanamlaga	thanamlaga	VERB	_	_	_	_	_	gloss=leaving something behind
+17	lammuknakhraba	lammuknakhraba	VERB	_	_	_	_	_	gloss=has gone astray
+18	adu	adu	DET	_	_	_	det	_	gloss=the|Definite=Def|PronType=Art
+19	thiba	thiba	VERB	_	_	_	_	_	gloss=to search
+20	chingda	chingda	NOUN	_	_	_	_	_	gloss=mountain
+21	chatloidrā?	chatloidrā?	VERB	_	_	_	_	_	gloss= won't you go?
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# mni_text = Maduda Jisuna ma'ngonda hāikhi, “Nahāk kari pāmbage?” Mahākna ma'ngonda hāijakhi, “Eigi ichā nipā ani asi nahākki ningthou leibākta amana nahākki yetta, aduga amana oida phamjanaba yāthang pibiyu.”
+1	Maduda	maduda	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+2	Jisuna	jisuna	NOUN	_	_	_	_	_	gloss=Jesus
+3	ma'ngonda	ma'ngonda	PUNCT	_	_	1	punct	_	PunctSide=Fin|PunctType=Quot
+4	hāikhi,	hāikhi,	VERB	_	_	_	_	_	gloss=said to him
+5	“Nahāk	“nahāk	PRON	_	_	_	_	_	gloss=you
+6	kari	kari	PRON	_	_	_	attr	_	gloss=What
+7	pāmbage?”	pāmbage?”	PRON	_	_	_	attr	_	gloss=What
+8	Mahākna	mahākna	PRON	_	_	_	_	_	gloss= he or she
+9	ma'ngonda	ma'ngonda	PUNCT	_	_	1	punct	_	PunctSide=Fin|PunctType=Quot
+10	hāijakhi,	hāijakhi,	VERB	_	_	_	_	_	gloss=said to her
+11	“Eigi	“eigi	DET	_	_	_	_	_	gloss=My
+12	ichā	ichā	NOUN	_	_	_	nsubj	_	gloss=sons|Number=Plur
+13	nipā	nipā	ADJ	_	_	_	_	_	gloss=male
+14	ani	ani	NUM	_	_	12	nummod	_	gloss=two|NumType=Card
+15	asi	asi	DET	_	_	_	_	_	gloss=this
+16	nahākki	nahākki	PRON	_	_	_	poss	_	gloss=your|Person=2|Poss=Yes|PronType=Prs
+17	ningthou	ningthou	PROPN	_	_	_	pobj	_	gloss=Kingdom|Number=Sing
+18	leibākta	leibākta	NOUN	_	_	_	_	_	gloss=in the land
+19	amana	amana	ADJ	_	_	_	_	_	gloss=one by
+20	nahākki	nahākki	PRON	_	_	_	poss	_	gloss=your|Person=2|Poss=Yes|PronType=Prs
+21	yetta,	yetta,	NOUN	_	_	_	_	_	gloss=on the right
+22	aduga	aduga	PUNCT	_	_	1	punct	_	PunctType=Peri
+23	amana	amana	ADJ	_	_	_	_	_	gloss=one by
+24	oida	oida	NOUN	_	_	_	pobj	_	gloss=one the left
+25	phamjanaba	phamjanaba	VERB	_	_	_	_	_	gloss=to sit
+26	yāthang	yāthang	VERB	_	_	_	_	_	gloss=ordered
+27	pibiyu.”	pibiyu.”	NOUN	_	_	_	nsubj	_	gloss=request|Number=Sing
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# mni_text = “Numit ninigi tungda lānthokpibagi chākkhāngba thok'i hāiba nakhoina khang'i. Aduga Migi Machānipā adubu krosta hātnaba pithokkani.”
+1	“Numit	“numit	NOUN	_	_	_	_	_	gloss-day
+2	ninigi	ninigi	ADJ	_	_	_	_	_	gloss=two
+3	tungda	tungda	ADV	_	_	_	_	_	gloss=at the end
+4	lānthokpibagi	lānthokpibagi	PROPN	_	_	_	nsubj	_	gloss=Passover|Number=Sing
+5	chākkhāngba	chākkhāngba	NOUN	_	_	_	_	_	gloss=festival
+6	thok'i	thok'i	VERB	_	_	_	_	_	gloss=coming
+7	hāiba	hāiba	NOUN	_	_	_	_	_	gloss=act of saying, speaking something
+8	nakhoina	nakhoina	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+9	khang'i.	khang'i.	VERB	_	_	_	_	_	gloss=know
+10	Aduga	aduga	CCONJ	_	_	_	_	_	gloss=And
+11	Migi	migi	PROPN	_	_	_	pobj	_	gloss=Man|Number=Sing
+12	Machānipā	machānipā	PROPN	_	_	_	nsubjpass	_	gloss=Son|Number=Sing
+13	adubu	adubu	CCONJ	_	_	_	_	_	gloss=but
+14	krosta	krosta	VERB	_	_	_	advcl	_	gloss=crucified|Aspect=Perf|Tense=Past|VerbForm=Part
+15	hātnaba	hātnaba	VERB	_	_	_	_	_	gloss=kill
+16	pithokkani.”	pithokkani.”	VERB	_	_	_	_	_	gloss=will be delivered
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# mni_text = Makhoina hāikhi, “Nipā asina hāikhi, ‘Eina Isorgi asengba mapham thugāiraga numit humnigi manungda sāba ngammi.’ ”
+1	Makhoina	makhoina	PRON	_	_	_	_	_	gloss=they
+2	hāikhi,	hāikhi,	VERB	_	_	_	ccomp	_	gloss=said|Tense=Past|VerbForm=Fin
+3	“Nipā	“nipā	ADJ	_	_	_	_	_	gloss=male
+4	asina	asina	PRON	_	_	_	_	_	gloss=this
+5	hāikhi,	hāikhi,	VERB	_	_	_	ccomp	_	gloss=said|Tense=Past|VerbForm=Fin
+6	‘Eina	‘eina	PRON	_	_	_	_	_	gloss=I
+7	Isorgi	isorgi	NOUN	_	_	_	_	_	gloss=God’s
+8	asengba	asengba	ADJ	_	_	_	_	_	gloss=holy
+9	mapham	mapham	NOUN	_	_	_	_	_	gloss=place
+10	thugāiraga	thugāiraga	VERB	_	_	_	_	_	gloss=destroy
+11	numit	numit	NOUN	_	_	_	pobj	_	gloss=days|Number=Plur
+12	humnigi	humnigi	NUM	_	_	11	nummod	_	gloss=three|NumType=Card
+13	manungda	manungda	PREP	_	_	_	_	_	gloss=within
+14	sāba	sāba	VERB	_	_	_	_	_	gloss=builds
+15	ngammi.’	VERB	VERB	_	_	_	_	_	gloss=I am able
+16	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# mni_text = Adudagi sebok tarāmāthoi aduna Gālilda Jisuna makhoida tākkhiba ching aduda chatkhre.
+1	Adudagi	adudagi	ADV	_	_	_	advmod	_	gloss=Then|PronType=Dem
+2	sebok	sebok	NOUN	_	_	_	_	_	gloss=disciple
+3	tarāmāthoi	tarāmāthoi	NUM	_	_	_	_	_	gloss=eleven
+4	aduna	aduna	CCONJ	_	_	_	_	_	gloss=so; therefore
+5	Gālilda	gālilda	PROPN	_	_	_	pobj	_	gloss=Galilee|Number=Sing
+6	Jisuna	jisuna	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+7	makhoida	makhoida	PRON	_	_	_	dobj	_	gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+8	tākkhiba	tākkhiba	VERB	_	_	_	_	_	gloss=had sent
+9	ching	ching	NOUN	_	_	_	_	_	gloss=mountain
+10	aduda	aduda	ADV	_	_	_	_	_	gloss=there
+11	chatkhre.	chatkhre.	VERB	_	_	_	_	_	gloss=went
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# mni_text = Adugi tungda potthāba numitta mahākna mahei maronggi loubuk phāoduna chatlammi; makhoina chatlingeida mahākki seboksingna mahei maronggi charong hekpa hourammi.
+1	Adugi	adugi	PRON	_	_	_	_	_	gloss=of that
+2	tungda	tungda	ADV	_	_	_	_	_	gloss=at the end
+3	potthāba	potthāba	PROPN	_	_	4	compound	_	gloss=Sabbath|Number=Sing
+4	numitta	numitta	NOUN	_	_	_	npadvmod	_	gloss=day|Number=Sing
+5	mahākna	mahākna	PRON	_	_	_	_	_	gloss=he or she
+6	mahei	mahei	NOUN	_	_	_	_	_	gloss=fruit
+7	maronggi	maronggi	NOUN	_	_	_	_	_	gloss=grain
+8	loubuk	loubuk	NOUN	_	_	_	_	_	gloss=field
+9	phāoduna	phāoduna	VERB	_	_	_	_	_	gloss=pass through
+10	chatlammi;	chatlammi;	VERB	_	_	_	_	_	gloss=was going
+11	makhoina	makhoina	PRON	_	_	_	_	_	gloss=they
+12	chatlingeida	chatlingeida	VERB	_	_	_	_	_	gloss=they went
+13	mahākki	mahākki	PRON	_	_	14	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+14	seboksingna	seboksingna	NOUN	_	_	_	nsubj	_	gloss=disciples|Number=Plur
+15	mahei	mahei	NOUN	_	_	_	_	_	gloss=fruit
+16	maronggi	maronggi	NOUN	_	_	_	_	_	gloss=grain
+17	charong	charong	NOUN	_	_	_	_	_	gloss=ears
+18	hekpa	hekpa	VERB	_	_	_	_	_	gloss=pluck
+19	hourammi.	hourammi.	VERB	_	_	_	_	_	gloss=began
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# mni_text = Wāyen yāthanggi ojā aduna ma'ngonda hāikhi, “Phare, guru, nahākna chumna hāire, Isordi amatani, mahāk nattana atei kanāsu leite.
+1	Wāyen	wāyen	NOUN	_	_	_	_	_	gloss=administration; governance
+2	yāthanggi	yāthanggi	NOUN	_	_	_	_	_	gloss=order; command; decree
+3	ojā	ojā	NOUN	_	_	_	_	_	gloss=teacher
+4	aduna	aduna	CCONJ	_	_	_	_	_	gloss=so; therefore
+5	ma'ngonda	ma'ngonda	CCONJ	_	_	_	_	_	gloss=to him
+6	hāikhi,	hāikhi,	VERB	_	_	_	ccomp	_	gloss=said|Tense=Past|VerbForm=Fin
+7	“Phare,	“phare,	ADV	_	_	_	_	_	gloss=truly
+8	guru,	guru,	NOUN	_	_	6	npadvmod	_	gloss=Teacher|Number=Sing
+9	nahākna	nahākna	PRON	_	_	_	_	_	gloss=you have
+10	chumna	chumna	ADJ	_	_	_	_	_	gloss=well
+11	hāire,	hāire,	VERB	_	_	_	_	_	gloss=said|Tense=Past|VerbForm=Fin
+12	Isordi	isordi	NOUN	_	_	_	nsubj	_	gloss=teacher|Number=Sing
+13	amatani,	amatani,	ADJ	_	_	_	_	_	gloss=is one
+14	mahāk	mahāk	VERB	_	_	_	ccomp	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+15	nattana	nattana	SCONJ	_	_	_	_	_	gloss=except
+16	atei	atei	PRON	_	_	_	_	_	gloss=some other person or thing
+17	kanāsu	kanāsu	NOUN	_	_	_	nsubj	_	gloss=teacher|Number=Sing
+18	leite.	leite.	ADJ	_	_	_	_	_	gloss=none
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# mni_text = Adudagi mahākna lākpa matamda makhoi tumduna leiba phanglammi, aduga Pitarda hāikhi, “Simon, nahāk tumlibrā? Nahāk pung amatang miseng khāngba ngamdabrā?
+1	Adudagi	adudagi	ADV	_	_	_	advmod	_	gloss=Then|PronType=Dem
+2	mahākna	mahākna	PRON	_	_	_	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+3	lākpa	lākpa	VERB	_	_	_	_	_	gloss=to come
+4	matamda	matamda	ADV	_	_	_	_	_	gloss=when
+5	makhoi	makhoi	PRON	_	_	_	_	_	gloss=them
+6	tumduna	tumduna	VERB	_	_	_	_	_	gloss=sleeping
+7	leiba	leiba	VERB	_	_	_	_	_	gloss=to be
+8	phanglammi,	phanglammi,	VERB	_	_	_	_	_	gloss=was found
+9	aduga	aduga	PUNCT	_	_	_	punct	_	PunctType=Peri
+10	Pitarda	pitarda	NOUN	_	_	_	_	_	gloss=Peter
+11	hāikhi,	hāikhi,	VERB	_	_	0	root	_	gloss=said|Tense=Past|VerbForm=Fin
+12	“Simon,	“simon,	NOUN	_	_	_	_	_	gloss=Simon
+13	nahāk	nahāk	PRON	_	_	_	_	_	gloss=you
+14	tumlibrā?	tumlibrā?	VERB	_	_	_	_	_	gloss=are sleeping
+15	Nahāk	nahāk	PRON	_	_	_	_	_	gloss=you
+16	pung	pung	NOUN	_	_	18	npadvmod	_	gloss=hour|Number=Sing
+17	amatang	amatang	ADJ	_	_	_	_	_	gloss=one
+18	miseng	miseng	VERB	_	_	0	root	_	gloss=watch|VerbForm=Inf
+19	khāngba	khāngba	VERB	_	_	_	_	_	gloss=to tolerate
+20	ngamdabrā?	ngamdabrā?	VERB	_	_	_	_	_	gloss=are you not able
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# mni_text = diyābolna mahākpu numit niphuni themkhi. Numitsing aduda mahākna karisu chākhide; aduga numitsing adu loirabada mahākna chāk lāmlakkhi.
+1	diyābolna	diyābolna	NOUN	_	_	_	_	_	gloss=the devil
+2	mahākpu	mahākpu	PRON	_	_	_	_	_	gloss=him
+3	numit	numit	NOUN	_	_	_	pobj	_	gloss=days|Number=Plur
+4	niphuni	niphuni	NUM	_	_	_	_	_	gloss=forty
+5	themkhi.	themkhi.	VERB	_	_	_	_	_	gloss=tempted
+6	Numitsing	numitsing	NOUN	_	_	_	_	_	gloss=those days
+7	aduda	aduda	ADV	_	_	_	_	_	gloss=there
+8	mahākna	mahākna	PRON	_	_	_	nsubjpass	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+9	karisu	karisu	PRON	_	_	_	dobj	_	gloss=nothing|Number=Sing|PronType=Ind
+10	chākhide;	chākhide;	VERB	_	_	_	_	_	gloss=ate
+11	aduga	aduga	PUNCT	_	_	_	punct	_	PunctType=Peri
+12	numitsing	numitsing	NOUN	_	_	_	_	_	gloss=those days
+13	adu	adu	DET	_	_	_	det	_	gloss=the|Definite=Def|PronType=Art
+14	loirabada	loirabada	VERB	_	_	_	_	_	gloss=completed
+15	mahākna	mahākna	PRON	_	_	_	nsubjpass	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+16	chāk	chāk	NOUN	_	_	_	_	_	gloss=food
+17	lāmlakkhi.	lāmlakkhi.	ADJ	_	_	_	_	_	gloss=was hungry
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# mni_text = “Mināi amana mapu anigi thougal touba ngamde; maramdi mahākna amabu yengthiraga atoppa amabu nungsigani; nattraga mahākna amabu luna touraga atoppa amabu thou'oiroi; nakhoina Isor amasung senbu thougal touba ngamloi.”
+1	“Mināi	“mināi	NOUN	_	_	_	_	_	gloss=servant
+2	amana	amana	ADJ	_	_	_	_	_	gloss=one by
+3	mapu	mapu	NOUN	_	_	_	_	_	gloss=master; owner
+4	anigi	anigi	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+5	thougal	thougal	VERB	_	_	0	root	_	gloss=serve|VerbForm=Inf
+6	touba	touba	VERB	_	_	_	_	_	gloss=to do
+7	ngamde;	ngamde;	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+8	maramdi	maramdi	SCONJ	_	_	_	_	_	gloss=because
+9	mahākna	mahākna	PRON	_	_	_	_	_	gloss=he or she
+10	amabu	amabu	PRON	_	_	_	_	_	gloss=the one
+11	yengthiraga	yengthiraga	VERB	_	_	_	_	_	gloss=will hate
+12	atoppa	atoppa	ADJ	_	_	_	_	_	gloss=different
+13	amabu	amabu	PRON	_	_	_	_	_	gloss=the one
+14	nungsigani;	nungsigani;	VERB	_	_	_	acomp	_	gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+15	nattraga	nattraga	CCONJ	_	_	_	_	_	gloss=or
+16	mahākna	mahākna	PRON	_	_	_	_	_	gloss=he or she
+17	amabu	amabu	PRON	_	_	_	_	_	gloss=the one
+18	luna	luna	ADV	_	_	_	_	_	gloss=carefully
+19	touraga	touraga	VERB	_	_	_	_	_	gloss=after carefully
+20	atoppa	atoppa	ADJ	_	_	_	_	_	gloss=different
+21	amabu	amabu	PRON	_	_	_	_	_	gloss=the one
+22	thou'oiroi;	thou'oiroi;	VERB	_	_	_	_	_	gloss=will despise
+23	nakhoina	nakhoina	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+24	Isor	isor	NOUN	_	_	_	_	_	gloss=God
+25	amasung	amasung	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+26	senbu	senbu	VERB	_	_	_	conj	_	gloss=despise|VerbForm=Inf
+27	thougal	thougal	VERB	_	_	0	root	_	gloss=serve|VerbForm=Inf
+28	touba	touba	VERB	_	_	_	_	_	gloss=to do
+29	ngamloi.”	ngamloi.”	VERB	_	_	_	conj	_	gloss=despise|VerbForm=Inf
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# mni_text = Maduda Kliyopā kouba amana ma'ngonda khumkhi, “Numit kharani asigi manungda thokkhiba thoudok adu khangdaba Jerusālemda lamlānba nahāktarā?”
+1	Maduda	maduda	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+2	Kliyopā	kliyopā	NOUN	_	_	_	_	_	gloss=Cleopas
+3	kouba	kouba	ADJ	_	_	_	_	_	gloss=named
+4	amana	amana	ADJ	_	_	_	_	_	gloss=one by
+5	ma'ngonda	ma'ngonda	PUNCT	_	_	6	punct	_	PunctSide=Fin|PunctType=Quot
+6	khumkhi,	khumkhi,	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+7	“Numit	“numit	NOUN	_	_	_	_	_	gloss=days
+8	kharani	kharani	ADJ	_	_	_	_	_	gloss=few
+9	asigi	asigi	DET	_	_	_	_	_	gloss=these
+10	manungda	manungda	PREP	_	_	_	_	_	gloss=within
+11	thokkhiba	thokkhiba	VERB	_	_	_	relcl	_	gloss=happened|Aspect=Perf|Tense=Past|VerbForm=Part
+12	thoudok	thoudok	NOUN	_	_	_	_	_	gloss = an incident; event; occasion
+13	adu	adu	DET	_	_	_	det	_	gloss=the|Definite=Def|PronType=Art
+14	khangdaba	khangdaba	ADJ	_	_	_	_	_	gloss = unaware
+15	Jerusālemda	jerusālemda	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+16	lamlānba	lamlānba	NOUN	_	_	_	_	_	gloss = stranger
+17	nahāktarā?”	nahāktarā?”	PRON	_	_	_	_	_	gloss = are you?
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# mni_text = Mahākna makhoida hāi, “Lāktuna yeng'u.” Makhoina chattuna mahākna leiriba mapham adu urammi, aduga numit adu mahākka leiminnarammi; maramdi madu pung tarārom tāba matamni.
+1	Mahākna	mahākna	NOUN	_	_	_	_	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+2	makhoida	makhoida	PRON	_	_	_	_	_	gloss=them
+3	hāi,	hāi,	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+4	“Lāktuna	“lāktuna	VERB	_	_	_	_	_	gloss=come
+5	yeng'u.”	yeng'u.”	VERB	_	_	_	conj	_	gloss=remained|Tense=Past|VerbForm=Fin
+6	Makhoina	makhoina	PRON	_	_	_	_	_	gloss=they
+7	chattuna	chattuna	VERB	_	_	_	_	_	gloss=went
+8	mahākna	mahākna	PRON	_	_	_	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+9	leiriba	leiriba	VERB	_	_	_	_	_	gloss=staying
+10	mapham	mapham	NOUN	_	_	_	pobj	_	gloss=place|Number=Sing
+11	adu	adu	DET	_	_	_	det	_	gloss=the|Definite=Def|PronType=Art
+12	urammi,	urammi,	VERB	_	_	_	_	_	gloss=saw
+13	aduga	aduga	PUNCT	_	_	5	punct	_	PunctType=Peri
+14	numit	numit	NOUN	_	_	_	_	_	gloss=days
+15	adu	adu	DET	_	_	_	det	_	gloss=the|Definite=Def|PronType=Art
+16	mahākka	mahākka	PRON	_	_	_	_	_	gloss=him
+17	leiminnarammi;	leiminnarammi;	VERB	_	_	_	_	_	gloss=stayed
+18	maramdi	maramdi	SCONJ	_	_	_	_	_	gloss=because
+19	madu	madu	PRON	_	_	_	_	_	gloss = that
+20	pung	pung	NOUN	_	_	_	_	_	gloss=hour
+21	tarārom	tarārom	ADJ	_	_	_	_	_	gloss = tenth
+22	tāba	tāba	ADV	_	_	_	_	_	gloss=about
+23	matamni.	matamni.	NOUN	_	_	_	_	_	gloss = it is the time
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# mni_text = “Maramdi Isorna tāibangpānbu asumna nungsibire, hāibadi mahākki amata ngāiba machānipā adubu pibire, aduna mahākpu thājaba mi khudingna māngdaduna lomba nāidaba hingba phangnabani.
+1	“Maramdi	“maramdi	SCONJ	_	_	_	_	_	gloss=because
+2	Isorna	isorna	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+3	tāibangpānbu	tāibangpānbu	NOUN	_	_	_	_	_	gloss=world
+4	asumna	asumna	ADV	_	_	_	_	_	gloss=like this
+5	nungsibire,	nungsibire,	VERB	_	_	_	_	_	gloss=loved
+6	hāibadi	hāibadi	SCONJ	_	_	_	_	_	gloss=that
+7	mahākki	mahākki	PRON	_	_	_	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+8	amata	amata	ADJ	_	_	_	_	_	gloss=one and only
+9	ngāiba	ngāiba	ADV	_	_	_	advmod	_	gloss=much
+10	machānipā	machānipā	NOUN	_	_	_	_	_	gloss=son
+11	adubu	adubu	CCONJ	_	_	_	cc	_	gloss=but|ConjType=Cmp
+12	pibire,	pibire,	VERB	_	_	_	_	_	gloss=gave
+13	aduna	aduna	SCONJ	_	_	_	_	_	gloss=so; therefore
+14	mahākpu	mahākpu	PRON	_	_	_	pobj	_	gloss=him|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+15	thājaba	thājaba	VERB	_	_	_	_	_	gloss=believes
+16	mi	mi	NOUN	_	_	_	_	_	gloss=person
+17	khudingna	khudingna	ADJ	_	_	_	_	_	gloss=each
+18	māngdaduna	māngdaduna	VERB	_	_	_	_	_	gloss=shall not perish
+19	lomba	lomba	ADJ	_	_	21	amod	_	gloss=eternal|Degree=Pos
+20	nāidaba	nāidaba	ADJ	_	_	21	amod	_	gloss=eternal|Degree=Pos
+21	hingba	hingba	NOUN	_	_	_	dobj	_	gloss=life|Number=Sing
+22	phangnabani.	phangnabani.	VERB	_	_	_	_	_	_
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# mni_text = Maram aduna wā tākthokpa mi oiduna Isorna ma'ngonda wāsakpikhi hāiba mahākna khang'i, hakchānggi marida mahākki khwānggi maheisingdagi amabu mahākki phambānda phamhannaba, mahākna Khristabu hinggat'han'gani;
+1	Maram	maram	NOUN	_	_	_	_	_	gloss=reason
+2	aduna	aduna	SCONJ	_	_	_	_	_	gloss=so; therefore
+3	wā	wā	NOUN	_	_	_	_	_	gloss = speech; word
+4	tākthokpa	tākthokpa	NOUN	_	_	_	attr	_	gloss=prophet|Number=Sing
+5	mi	mi	ADP	_	_	_	prep	_	gloss=of
+6	oiduna	oiduna	VERB	_	_	_	_	_	gloss=being
+7	Isorna	isorna	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+8	ma'ngonda	ma'ngonda	CCONJ	_	_	_	_	_	gloss=to
+9	wāsakpikhi	wāsakpikhi	VERB	_	_	_	_	_	gloss = oath to someone
+10	hāiba	hāiba	SCONJ	_	_	_	mark	_	gloss=that
+11	mahākna	mahākna	PRON	_	_	_	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+12	khang'i,	khang'i,	VERB	_	_	_	_	_	gloss=know
+13	hakchānggi	hakchānggi	NOUN	_	_	_	_	_	gloss=of the body
+14	marida	marida	PREP	_	_	_	_	_	gloss=in relation to
+15	mahākki	mahākki	PRON	_	_	20	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+16	khwānggi	khwānggi	unk	_	_	_	_	_	_
+17	maheisingdagi	maheisingdagi	NOUN	_	_	_	_	_	gloss = fruit of his body
+18	amabu	amabu	NOUN	_	_	_	_	_	gloss=the one
+19	mahākki	mahākki	PRON	_	_	20	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+20	phambānda	phambānda	NOUN	_	_	_	pobj	_	gloss=throne|Number=Sing
+21	phamhannaba,	phamhannaba,	VERB	_	_	_	_	_	gloss=to sit
+22	mahākna	mahākna	PRON	_	_	_	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+23	Khristabu	khristabu	NOUN	_	_	_	_	_	gloss=Christ
+24	hinggat'han'gani;	hinggat'han'gani;	VERB	_	_	_	_	_	gloss=will raise up
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# mni_text = Liddā asi Joppāga naknabanina seboksingna Pitar mapham aduda lei hāiba tābada, mahākna makhoida lengbiraknaba thinthabiraganu hāijarunaba makhoina mahākki manākta nipā anikhak thākhi.
+1	Liddā	liddā	NOUN	_	_	_	_	_	gloss=Lydda
+2	asi	asi	DET	_	_	_	_	_	gloss=this
+3	Joppāga	joppāga	NOUN	_	_	_	_	_	gloss=Joppa
+4	naknabanina	naknabanina	VERB	_	_	_	_	_	gloss = was near
+5	seboksingna	seboksingna	NOUN	_	_	_	_	_	gloss=disciples
+6	Pitar	pitar	NOUN	_	_	_	_	_	gloss=Peter
+7	mapham	mapham	NOUN	_	_	_	_	_	gloss=place
+8	aduda	aduda	ADP	_	_	_	prep	_	gloss=at
+9	lei	lei	VERB	_	_	_	_	_	gloss=hear
+10	hāiba	hāiba	SCONJ	_	_	_	mark	_	gloss=that
+11	tābada,	tābada,	ADV	_	_	_	advmod	_	gloss=nearby
+12	mahākna	mahākna	PRON	_	_	_	_	_	gloss=he or she
+13	makhoida	makhoida	PRON	_	_	_	_	_	gloss=them
+14	lengbiraknaba	lengbiraknaba	VERB	_	_	_	_	_	gloss=to come
+15	thinthabiraganu	thinthabiraganu	VERB	_	_	_	_	_	gloss=not to delay
+16	hāijarunaba	hāijarunaba	VERB	_	_	_	_	_	gloss=to implore
+17	makhoina	makhoina	PRON	_	_	22	nsubj	_	gloss=they|Case=Nom|Number=Plur|Person=3|PronType=Prs
+18	mahākki	mahākki	PRON	_	_	_	_	_	gloss=his
+19	manākta	manākta	PREP	_	_	_	_	_	gloss=close to
+20	nipā	nipā	ADJ	_	_	_	_	_	gloss=male
+21	anikhak	anikhak	NUM	_	_	_	nummod	_	gloss=two|NumType=Card
+22	thākhi.	thākhi.	VERB	_	_	0	root	_	gloss=sent|Tense=Past|VerbForm=Fin
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# mni_text = Aduga yeng'u, khudak adumaktada nipā ahum eina leiriba yum aduda lāktuna leiramle. Makhoi Keisāriyādagi eingonda thārakpani.
+1	Aduga	aduga	CCONJ	_	_	_	_	_	gloss=And
+2	yeng'u,	yeng'u,	VERB	_	_	_	_	_	gloss = to see, look, watch
+3	khudak	khudak	NOUN	_	_	_	_	_	gloss=immediately
+4	adumaktada	adumaktada	SCONJ	_	_	_	_	_	gloss=even though
+5	nipā	nipā	ADJ	_	_	_	_	_	gloss=male
+6	ahum	ahum	NUM	_	_	_	nummod	_	gloss=three|NumType=Card
+7	eina	eina	PRON	_	_	_	_	_	gloss=I
+8	leiriba	leiriba	VERB	_	_	_	_	_	gloss=staying
+9	yum	yum	NOUN	_	_	10	pobj	_	gloss=house|Number=Sing
+10	aduda	aduda	ADP	_	_	_	prep	_	gloss=at
+11	lāktuna	lāktuna	VERB	_	_	_	_	_	gloss=come
+12	leiramle.	leiramle.	VERB	_	_	_	_	_	gloss=were there
+13	Makhoi	makhoi	PRON	_	_	_	_	_	gloss=them
+14	Keisāriyādagi	keisāriyādagi	NOUN	_	_	_	_	_	gloss = Caesarea
+15	eingonda	eingonda	ADV	_	_	_	_	_	gloss=to me
+16	thārakpani.	thārakpani.	VERB	_	_	_	_	_	gloss=sent
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# mni_text = Maduda miyām adugi maraktagi kharana wā ama amasung atoppa kharana wā ama lāoraklammi; irāng lāngba adugi maramna mahākna achumba khangba ngamdrabada, mahākpu lānmi leiphamda pusinnaba mahākna yāthang pirammi.
+1	Maduda	maduda	VERB	_	_	_	_	_	gloss=replied|Tense=Past|VerbForm=Fin
+2	miyām	miyām	NOUN	_	_	_	_	_	gloss = public; people
+3	adugi	adugi	PRON	_	_	_	_	_	gloss=of that
+4	maraktagi	maraktagi	PREP	_	_	_	_	_	gloss=among
+5	kharana	kharana	DET	_	_	_	predet	_	gloss=some
+6	wā	wā	NOUN	_	_	_	_	_	gloss = speech; word
+7	ama	ama	DET	_	_	_	quantmod	_	gloss=a|Definite=Ind|PronType=Art
+8	amasung	amasung	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+9	atoppa	atoppa	ADJ	_	_	_	_	_	gloss=different
+10	kharana	kharana	DET	_	_	_	predet	_	gloss=some
+11	wā	wā	NOUN	_	_	_	_	_	gloss = speech; word
+12	ama	ama	DET	_	_	_	quantmod	_	gloss=a|Definite=Ind|PronType=Art
+13	lāoraklammi;	lāoraklammi;	VERB	_	_	_	_	_	gloss=was shouting
+14	irāng	irāng	NOUN	_	_	_	_	_	gloss = noise; commotion
+15	lāngba	lāngba	unk	_	_	_	_	_	gloss=close
+16	adugi	adugi	PRON	_	_	_	_	_	gloss=of that
+17	maramna	maramna	ADV	_	_	_	_	_	gloss = hence; therefore
+18	mahākna	mahākna	PRON	_	_	27	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+19	achumba	achumba	NOUN	_	_	_	dobj	_	gloss=truth|Number=Sing
+20	khangba	khangba	VERB	_	_	_	_	_	gloss=to know
+21	ngamdrabada,	ngamdrabada,	VERB	_	_	_	_	_	gloss=could not
+22	mahākpu	mahākpu	PRON	_	_	_	_	_	gloss=him
+23	lānmi	lānmi	NOUN	_	_	_	_	_	gloss=soldier
+24	leiphamda	leiphamda	NOUN	_	_	_	_	_	gloss=barracks
+25	pusinnaba	pusinnaba	PREP	_	_	_	_	_	gloss=into
+26	mahākna	mahākna	PRON	_	_	27	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+27	yāthang	yāthang	VERB	_	_	0	root	_	gloss=ordered|Tense=Past|VerbForm=Fin
+28	pirammi.	pirammi.	unk	_	_	_	_	_	gloss=grou
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# mni_text = Khristada leiba mi ama eina khang'i, chahi tarāmarigi mamāngda Isorna mahākpu ahumsuba sargada pāk pukhatlammi. Mahāk hakchāngda leibrā ei khangde; nattraga hakchāng yāodabrā ei khangde, Isorna khang'i.
+1	Khristada	khristada	SCONJ	_	_	_	mark	_	gloss=Whether
+2	leiba	leiba	ADP	_	_	_	prep	_	gloss=in
+3	mi	mi	ADP	_	_	_	prep	_	gloss=of
+4	ama	ama	DET	_	_	_	quantmod	_	gloss=a|Definite=Ind|PronType=Art
+5	eina	eina	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+6	khang'i,	khang'i,	VERB	_	_	_	_	_	gloss=I know
+7	chahi	chahi	NOUN	_	_	9	npadvmod	_	gloss=years|Number=Plur
+8	tarāmarigi	tarāmarigi	NUM	_	_	_	_	_	gloss=fourteen
+9	mamāngda	mamāngda	ADV	_	_	14	advmod	_	gloss=ago
+10	Isorna	isorna	PROPN	_	_	27	nsubj	_	gloss=God|Number=Sing
+11	mahākpu	mahākpu	PRON	_	_	_	_	_	gloss=him
+12	ahumsuba	ahumsuba	ADJ	_	_	13	amod	_	gloss=third|Degree=Pos
+13	sargada	sargada	PROPN	_	_	_	pobj	_	gloss=heaven|Number=Sing
+14	pāk	pāk	VERB	_	_	0	root	_	gloss=caught|Aspect=Perf|Tense=Past|VerbForm=Part
+15	pukhatlammi.	pukhatlammi.	unk	_	_	_	_	_	_
+16	Mahāk	mahāk	PRON	_	_	_	_	_	gloss=he
+17	hakchāngda	hakchāngda	NOUN	_	_	_	_	_	gloss=in the body
+18	leibrā	leibrā	SCONJ	_	_	_	_	_	gloss=whether
+19	ei	ei	PRON	_	_	_	_	_	gloss=I
+20	khangde;	khangde;	VERB	_	_	_	_	_	gloss=don't know
+21	nattraga	nattraga	CCONJ	_	_	2	cc	_	gloss=or|ConjType=Cmp
+22	hakchāng	hakchāng	NOUN	_	_	3	pobj	_	gloss=body|Number=Sing
+23	yāodabrā	yāodabrā	NOUN	_	_	_	_	_	gloss=out of the body
+24	ei	ei	PRON	_	_	_	_	_	gloss=I’m
+25	khangde,	khangde,	VERB	_	_	0	root	_	gloss=don't know
+26	Isorna	isorna	PROPN	_	_	27	nsubj	_	gloss=God|Number=Sing
+27	khang'i.	khang'i.	VERB	_	_	0	root	_	gloss=knows|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# mni_text = Isorna eikhoibu nungsibi hāibasi asumna utpire, madudi Isorna mahākki amata ngāiba Machānipābu tāibangpānda thābire, masi eikhoina mahākki mapānna hingnanabani.
+1	Isorna	isorna	PROPN	_	_	6	nsubj	_	gloss=God|Number=Sing
+2	eikhoibu	eikhoibu	PRON	_	_	3	dobj	_	gloss=us|Case=Acc|Number=Plur|Person=1|PronType=Prs
+3	nungsibi	nungsibi	VERB	_	_	6	ccomp	_	gloss=loved|Tense=Past|VerbForm=Fin
+4	hāibasi	hāibasi	VERB	_	_	_	_	_	gloss = to say this
+5	asumna	asumna	ADV	_	_	_	_	_	gloss=like this
+6	utpire,	utpire,	VERB	_	_	0	root	_	gloss=showed|Tense=Past|VerbForm=Fin
+7	madudi	madudi	PRON	_	_	_	_	_	gloss=that
+8	Isorna	isorna	PROPN	_	_	6	nsubj	_	gloss=God|Number=Sing
+9	mahākki	mahākki	PRON	_	_	_	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+10	amata	amata	ADJ	_	_	_	_	_	gloss=one and only
+11	ngāiba	ngāiba	ADV	_	_	3	advmod	_	gloss=much
+12	Machānipābu	machānipābu	NOUN	_	_	_	_	_	gloss=Son
+13	tāibangpānda	tāibangpānda	NOUN	_	_	_	pobj	_	gloss=world|Number=Sing
+14	thābire,	thābire,	VERB	_	_	_	_	_	gloss=sent
+15	masi	masi	NOUN	_	_	_	_	_	gloss=Scriptures
+16	eikhoina	eikhoina	PRON	_	_	_	_	_	gloss=We
+17	mahākki	mahākki	PRON	_	_	_	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+18	mapānna	mapānna	ADP	_	_	_	prep	_	gloss=through
+19	hingnanabani.	hingnanabani.	VERB	_	_	_	_	_	gloss=it is to live
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# mni_text = Ibemma, houjik eina na'ngonda nonjari, eina na'ngonda anouba yāthang ama iba natte, adubu eikhoina amaga amaga nungsinanaba, eikhoina ahoubadagi tāraba yāthang aduni.
+1	Ibemma,	ibemma,	NOUN	_	_	_	_	_	gloss=dear lady
+2	houjik	houjik	ADV	_	_	_	_	_	gloss=now
+3	eina	eina	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+4	na'ngonda	na'ngonda	PRON	_	_	_	_	_	gloss=you
+5	nonjari,	nonjari,	VERB	_	_	_	_	_	gloss=beg
+6	eina	eina	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+7	na'ngonda	na'ngonda	PRON	_	_	_	_	_	gloss=you
+8	anouba	anouba	ADJ	_	_	_	amod	_	gloss=new|Degree=Pos
+9	yāthang	yāthang	VERB	_	_	_	_	_	gloss=ordered|Tense=Past|VerbForm=Fin
+10	ama	ama	DET	_	_	_	det	_	gloss=a|Definite=Ind|PronType=Art
+11	iba	iba	unk	_	_	_	_	_	gloss=writings
+12	natte,	natte,	PART	_	_	_	neg	_	gloss=not|Polarity=Neg
+13	adubu	adubu	CCONJ	_	_	_	cc	_	gloss=but|ConjType=Cmp
+14	eikhoina	eikhoina	PRON	_	_	_	_	_	gloss=We
+15	amaga	amaga	NOUN	_	_	_	_	_	gloss=one
+16	amaga	amaga	NOUN	_	_	_	_	_	gloss=another
+17	nungsinanaba,	nungsinanaba,	VERB	_	_	_	_	_	gloss=love
+18	eikhoina	eikhoina	PRON	_	_	_	_	_	gloss=We
+19	ahoubadagi	ahoubadagi	NOUN	_	_	_	pobj	_	gloss=beginning|Number=Sing
+20	tāraba	tāraba	NOUN	_	_	_	pobj	_	gloss=beginning|Number=Sing
+21	yāthang	yāthang	VERB	_	_	_	_	_	gloss=ordered|Tense=Past|VerbForm=Fin
+22	aduni.	aduni.	PRON	_	_	_	_	_	gloss=that
+

@@ -1,0 +1,762 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: kru, Language: Kurukh, Number of verses: 21
+## References: Grignard, A. (1924). An Oraon-English dictionary in the Roman characters. Anthropos Linguistische Bibliothek. ; Hahn, F. (1900). Kurukh grammar. Bengal Secretariat Press. ; Hahn, F. (1903). Kurukh (Oraon)-English dictionary. Bengal Secretariat Press. ; Kobayashi, M. (2013). The stative passive construction in Kurux. Tokyo University Linguistic Papers (TULIP), 33, 119–131. ; Kobayashi, M. (2020). Viewing Proto-Dravidian from the Northeast. Journal of the American Oriental Society, 140(2), 467–481. https://doi.org/10.7817/jameroriesoci.140.2.0467 ; Kobayashi, M. (n.d.). Mermaid constructions in Kurux. NINJAL Repository. https://repository.ninjal.ac.jp/record/2690/files/crpr_13-01_18.pdf ; Kobayashi, M., & Tirkey, B. (2017). The Kurux language: Grammar, texts and lexicon. Brill. ; Pfeiffer, M. (1972). Elements of Kurux historical phonology. Brill. ; Wiktionary. (n.d.). Appendix: Kurux Swadesh list. Retrieved November 3, 2026, from https://en.wiktionary.org/wiki/Appendix:Kurux_Swadesh_list ; Wikipedia. (n.d.-a). Kurukh language. Retrieved November 3, 2026, from https://en.wikipedia.org/wiki/Kurukh_language ; Wikipedia. (n.d.-b). North Dravidian languages. Retrieved November 3, 2026, from https://en.wikipedia.org/wiki/North_Dravidian_languages
+
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# kru_text = ne huum emdda urbar hii susar nanaa poladas . aas gaa ortaasin hiimdda'os araa nannaasin conhaa nanos , mahale ortas gane mesrakaa ra'os araa nannaasin khaamdda'os . ii lekkham niim dharmesii araa khekhel taa khurjii hii susar nanaa poladar .
+# kru_orth = नॆ हूँ ऎंड़ उर्बर ही सुसर नना पोलदस । आस गा ओर्तासिन हींड़'ओस अरा नन्नासिन चोन्‍हा ननोस , महले ओर्तस गने मेस्रका र'ओस अरा नन्‍नासिन ख़ाँड़'ओस । ई लेक्‍खम नीम धर्मेसी अरा ख़ॆख़ेल ता खुर्जी ही सुसर नना पोलदर ।
+1	ne	ne	PRON	_	_	_	_	_	orth=नॆ|gloss=who / no one
+2	huum	huum	DET	_	_	_	_	_	orth=हूँ|gloss=any / even one
+3	emdda	emdda	NUM	_	_	22	nummod	_	orth=ऎंड़|gloss=two|NumType=Card
+4	urbar	urbar	NOUN	_	_	_	_	_	orth=उर्बर|gloss=masters / lords
+5	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+6	susar	susar	NOUN	_	_	_	_	_	orth=सुसर|gloss=service / work
+7	nanaa	nanaa	VERB	_	_	_	_	_	orth=नना|gloss=to do / make
+8	poladas	poladas	VERB	_	_	_	acomp	_	orth=पोलदस|gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+9	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+10	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+11	gaa	gaa	PART	_	_	_	_	_	orth=गा|gloss=indeed / focus
+12	ortaasin	ortaasin	NOUN	_	_	_	dobj	_	orth=ओर्तासिन|gloss=masters|Number=Plur
+13	hiimdda'os	hiimdda'os	VERB	_	_	_	conj	_	orth=हींड़'ओस|gloss=despise|VerbForm=Inf
+14	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+15	nannaasin	nannaasin	VERB	_	_	_	conj	_	orth=नन्नासिन|gloss=despise|VerbForm=Inf
+16	conhaa	conhaa	VERB	_	_	_	conj	_	orth=चोन्‍हा|gloss=love|VerbForm=Inf
+17	nanos	nanos	VERB	_	_	_	_	_	orth=ननोस|gloss=will do / does
+18	,	,	PUNCT	_	_	_	_	_	orth=,
+19	mahale	mahale	CCONJ	_	_	_	_	_	orth=महले|gloss=or / else
+20	ortas	ortas	NOUN	_	_	_	_	_	orth=ओर्तस|gloss=one person
+21	gane	gane	ADP	_	_	_	_	_	orth=गने|gloss=with / alongside
+22	mesrakaa	mesrakaa	NOUN	_	_	_	dobj	_	orth=मेस्रका|gloss=masters|Number=Plur
+23	ra'os	ra'os	AUX	_	_	_	_	_	orth=र'ओस|gloss=will be / remain
+24	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+25	nannaasin	nannaasin	VERB	_	_	_	conj	_	orth=नन्‍नासिन|gloss=despise|VerbForm=Inf
+26	khaamdda'os	khaamdda'os	VERB	_	_	_	acomp	_	orth=ख़ाँड़'ओस|gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+27	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+28	ii	ii	DET	_	_	_	_	_	orth=ई|gloss=this
+29	lekkham	lekkham	VERB	_	_	_	conj	_	orth=लेक्‍खम|gloss=despise|VerbForm=Inf
+30	niim	niim	PRON	_	_	_	nsubj	_	orth=नीम|gloss=you|Case=Nom|Person=2|PronType=Prs
+31	dharmesii	dharmesii	NOUN	_	_	_	_	_	orth=धर्मेसी|gloss=God's
+32	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+33	khekhel	khekhel	NOUN	_	_	_	_	_	orth=ख़ॆख़ेल|gloss=earth / land / world
+34	taa	taa	ADP	_	_	_	_	_	orth=ता|gloss=of / belonging to
+35	khurjii	khurjii	NOUN	_	_	_	_	_	orth=खुर्जी|gloss=wealth / treasures
+36	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+37	susar	susar	NOUN	_	_	_	_	_	orth=सुसर|gloss=service / work
+38	nanaa	nanaa	VERB	_	_	_	_	_	orth=नना|gloss=to do / make
+39	poladar	poladar	VERB	_	_	_	_	_	orth=पोलदर|gloss=cannot / are unable
+40	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# kru_text = ekaam aalaasii sau gottamga bhemddo ra'ii , araa abaddaa tii onttaa ibasra'ii ka'ii hole , aas ender nanos ? aas ninaanbe gottan parataa nuu ambos tii ka'os araa aa ebasrakan maanim nuu beddos .
+# kru_orth = एकअम आलासी सौ गोटंग भेंडो र'ई , अरा अबड़ा ती ओन्‍टा इबस्र'ई क'ई होले , आस एन्‍देर ननोस ? आस निनान्‍बे गोटन परता नू अम्‍बोस ती क'ओस अरा आ एबस्रकन मानिम नू बेद्दोस ।
+1	ekaam	ekaam	unk	_	_	_	_	_	orth=एकअम|gloss=Such
+2	aalaasii	aalaasii	NOUN	_	_	_	_	_	orth=आलासी|gloss=man's / of a man
+3	sau	sau	NUM	_	_	5	nummod	_	orth=सौ|gloss=hundred|NumType=Card
+4	gottamga	gottamga	unk	_	_	_	_	_	orth=गोटंग|gloss=ten
+5	bhemddo	bhemddo	NOUN	_	_	_	dobj	_	orth=भेंडो|gloss=sheep|Number=Plur
+6	ra'ii	ra'ii	AUX	_	_	_	_	_	orth=र'ई|gloss=is / exists
+7	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+8	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+9	abaddaa	abaddaa	DET	_	_	_	_	_	orth=अबड़ा|gloss=other / rest of
+10	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+11	onttaa	onttaa	DET	_	_	3	quantmod	_	orth=ओन्‍टा|gloss=a|Definite=Ind|PronType=Art
+12	ibasra'ii	ibasra'ii	unk	_	_	_	_	_	orth=इबस्र'ई
+13	ka'ii	ka'ii	unk	_	_	_	_	_	orth=क'ई|gloss=itself
+14	hole	hole	SCONJ	_	_	_	mark	_	orth=होले|gloss=If
+15	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+16	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+17	ender	ender	PRON	_	_	_	_	_	orth=एन्‍देर|gloss=what
+18	nanos	nanos	VERB	_	_	_	_	_	orth=ननोस|gloss=will do / does
+19	?	?	PUNCT	_	_	_	punct	_	orth=?|PunctType=Peri
+20	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+21	ninaanbe	ninaanbe	unk	_	_	_	_	_	orth=निनान्‍बे
+22	gottan	gottan	unk	_	_	_	_	_	orth=गोटन
+23	parataa	parataa	NOUN	_	_	_	_	_	orth=परता|gloss=mountain / hill
+24	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+25	ambos	ambos	unk	_	_	_	_	_	orth=अम्‍बोस|gloss=dem
+26	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+27	ka'os	ka'os	unk	_	_	_	_	_	orth=क'ओस|gloss=ent
+28	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+29	aa	aa	DET	_	_	_	_	_	orth=आ|gloss=that / the
+30	ebasrakan	ebasrakan	unk	_	_	_	_	_	orth=एबस्रकन|gloss=Won’t
+31	maanim	maanim	ADV	_	_	_	_	_	orth=मानिम|gloss=truly / indeed
+32	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+33	beddos	beddos	unk	_	_	_	_	_	orth=बेद्दोस|gloss=ninety-nine
+34	.	.	PUNCT	_	_	_	_	_	orth=।
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# kru_text = aas adin baacas , “ niin ender biddadii ? ” aad aasin baacaa , “ niin emghai tii gacchar'aa kaa niin raajii nano baarii emghai ibaddaa irib khaddar ortos nimghai tiinaa ortos nimghai ddebbaa okkor . ”
+# kru_orth = आस अदिन बाचस , “ नीन एन्‍देर बिद्ददी ? ” आद आसिन बाचा , “ नीन एंग्‍है ती गच्‍छर'आ का नीन राजी ननो बारी एंग्‍है इबड़ा इरिब ख़द्दर ओर्तोस निंग्‍है तीना ओर्तोस निंग्‍है डेब्‍बा ओक्‍कोर । ”
+1	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+2	adin	adin	PRON	_	_	_	_	_	orth=अदिन|gloss=her / it
+3	baacas	baacas	VERB	_	_	_	_	_	orth=बाचस|gloss=said
+4	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+5	“	“	PUNCT	_	_	_	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+6	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+7	ender	ender	PRON	_	_	_	attr	_	orth=एन्‍देर|gloss=What
+8	biddadii	biddadii	unk	_	_	_	_	_	orth=बिद्ददी
+9	?	?	PUNCT	_	_	_	punct	_	orth=?|PunctType=Peri
+10	”	”	PUNCT	_	_	_	punct	_	orth=”|PunctSide=Fin|PunctType=Quot
+11	aad	aad	PRON	_	_	_	_	_	orth=आद|gloss=she
+12	aasin	aasin	PRON	_	_	_	_	_	orth=आसिन|gloss=him
+13	baacaa	baacaa	PRON	_	_	_	nsubj	_	orth=बाचा|gloss=She|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs
+14	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+15	“	“	PUNCT	_	_	_	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+16	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+17	emghai	emghai	PRON	_	_	28	poss	_	orth=एंग्‍है|gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+18	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+19	gacchar'aa	gacchar'aa	unk	_	_	_	_	_	orth=गच्‍छर'आ
+20	kaa	kaa	SCONJ	_	_	_	_	_	orth=का|gloss=that
+21	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+22	raajii	raajii	PROPN	_	_	_	pobj	_	orth=राजी|gloss=Kingdom|Number=Sing
+23	nano	nano	NOUN	_	_	_	nsubj	_	orth=ननो|gloss=request|Number=Sing
+24	baarii	baarii	unk	_	_	_	_	_	orth=बारी|gloss=struck
+25	emghai	emghai	PRON	_	_	28	poss	_	orth=एंग्‍है|gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+26	ibaddaa	ibaddaa	DET	_	_	_	_	_	orth=इबड़ा|gloss=these
+27	irib	irib	unk	_	_	_	_	_	orth=इरिब|gloss=soldier
+28	khaddar	khaddar	NOUN	_	_	_	nsubj	_	orth=ख़द्दर|gloss=sons|Number=Plur
+29	ortos	ortos	NOUN	_	_	_	_	_	orth=ओर्तोस|gloss=one person / someone
+30	nimghai	nimghai	PRON	_	_	34	poss	_	orth=निंग्‍है|gloss=your|Person=2|Poss=Yes|PronType=Prs
+31	tiinaa	tiinaa	NOUN	_	_	_	pobj	_	orth=तीना|gloss=right|Number=Sing
+32	ortos	ortos	NOUN	_	_	_	_	_	orth=ओर्तोस|gloss=one person / someone
+33	nimghai	nimghai	PRON	_	_	34	poss	_	orth=निंग्‍है|gloss=your|Person=2|Poss=Yes|PronType=Prs
+34	ddebbaa	ddebbaa	NOUN	_	_	_	pobj	_	orth=डेब्‍बा|gloss=left|Number=Sing
+35	okkor	okkor	NOUN	_	_	_	pobj	_	orth=ओक्‍कोर|gloss=places|Number=Plur
+36	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+37	”	”	PUNCT	_	_	_	punct	_	orth=”|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# kru_text = “ niim akhadar emdda ullaa khokhaa kattttanaa hii parab ra'ii . aa ullaa nuu manavaa khaddan en krus nuu arag'aa ge dharataar'on . ”
+# kru_orth = “ नीम अख़दर ऎंड़ उल्‍ला ख़ॊख़ा कट्टना ही परब र'ई । आ उल्‍ला नू मनवा ख़द्दन ऎन क्रुस नू अरग'आ गे धरतार'ओन । ”
+1	“	“	PUNCT	_	_	_	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+2	niim	niim	PRON	_	_	3	nsubj	_	orth=नीम|gloss=you|Case=Nom|Person=2|PronType=Prs
+3	akhadar	akhadar	VERB	_	_	_	advcl	_	orth=अख़दर|gloss=know|Tense=Pres|VerbForm=Fin
+4	emdda	emdda	NUM	_	_	5	nummod	_	orth=ऎंड़|gloss=two|NumType=Card
+5	ullaa	ullaa	NOUN	_	_	14	pobj	_	orth=उल्‍ला|gloss=days|Number=Plur
+6	khokhaa	khokhaa	ADP	_	_	_	_	_	orth=ख़ॊख़ा|gloss=after
+7	kattttanaa	kattttanaa	PROPN	_	_	_	nsubj	_	orth=कट्टना|gloss=Passover|Number=Sing
+8	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+9	parab	parab	NOUN	_	_	_	_	_	orth=परब|gloss=feast / passover
+10	ra'ii	ra'ii	AUX	_	_	_	_	_	orth=र'ई|gloss=is / exists
+11	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+12	aa	aa	DET	_	_	_	_	_	orth=आ|gloss=that / the
+13	ullaa	ullaa	NOUN	_	_	14	pobj	_	orth=उल्‍ला|gloss=days|Number=Plur
+14	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+15	manavaa	manavaa	PROPN	_	_	_	pobj	_	orth=मनवा|gloss=Man|Number=Sing
+16	khaddan	khaddan	PROPN	_	_	_	nsubjpass	_	orth=ख़द्दन|gloss=Son|Number=Sing
+17	en	en	PRON	_	_	_	_	_	orth=ऎन|gloss=I
+18	krus	krus	NOUN	_	_	_	_	_	orth=क्रुस|gloss=cross
+19	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+20	arag'aa	arag'aa	VERB	_	_	_	_	_	orth=अरग'आ|gloss=to lift up / crucify
+21	ge	ge	PART	_	_	_	aux	_	orth=गे|gloss=to
+22	dharataar'on	dharataar'on	unk	_	_	_	_	_	orth=धरतार'ओन
+23	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+24	”	”	PUNCT	_	_	_	punct	_	orth=”|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# kru_text = aar baacar , “ em iisin enne ba'anaa memjakaa ra'adam , ‘ en dharmesii ii mandir aabon dhamsa'aa omgdan , araa tiin ullaa nuu en kam'aa omgdan . ’ ”
+# kru_orth = आर बाचर , “ ऎम ईसिन एन्ने ब'अना मेंजका र'अदम , ‘ ऎन धर्मेसी ई मन्दिर आबोन धंस'आ ओंग्दन , अरा तीन उल्‍ला नू ऎन कम'आ ओंग्‍दन । ’ ”
+1	aar	aar	PRON	_	_	_	_	_	orth=आर|gloss=they
+2	baacar	baacar	VERB	_	_	_	_	_	orth=बाचर|gloss=said / spoke
+3	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+4	“	“	PUNCT	_	_	_	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+5	em	em	PRON	_	_	_	_	_	orth=ऎम|gloss=we
+6	iisin	iisin	PRON	_	_	_	_	_	orth=ईसिन|gloss=this man
+7	enne	enne	ADV	_	_	_	_	_	orth=एन्ने|gloss=thus / so / like this
+8	ba'anaa	ba'anaa	unk	_	_	_	_	_	orth=ब'अना|gloss=ess
+9	memjakaa	memjakaa	VERB	_	_	_	_	_	orth=मेंजका|gloss=having heard
+10	ra'adam	ra'adam	unk	_	_	_	_	_	orth=र'अदम|gloss=’re
+11	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+12	‘	‘	PUNCT	_	_	_	punct	_	orth=‘|PunctSide=Ini|PunctType=Quot
+13	en	en	PRON	_	_	_	nsubj	_	orth=ऎन|gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+14	dharmesii	dharmesii	NOUN	_	_	_	_	_	orth=धर्मेसी|gloss=God's
+15	ii	ii	DET	_	_	_	_	_	orth=ई|gloss=this
+16	mandir	mandir	PROPN	_	_	_	dobj	_	orth=मन्दिर|gloss=Temple|Number=Sing
+17	aabon	aabon	VERB	_	_	_	_	_	orth=आबोन|gloss=to destroy
+18	dhamsa'aa	dhamsa'aa	unk	_	_	_	_	_	orth=धंस'आ|gloss=emple
+19	omgdan	omgdan	AUX	_	_	_	_	_	orth=ओंग्दन|gloss=can / am able
+20	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+21	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+22	tiin	tiin	NUM	_	_	23	nummod	_	orth=तीन|gloss=three|NumType=Card
+23	ullaa	ullaa	NOUN	_	_	24	pobj	_	orth=उल्‍ला|gloss=days|Number=Plur
+24	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+25	en	en	PRON	_	_	_	nsubj	_	orth=ऎन|gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+26	kam'aa	kam'aa	unk	_	_	_	_	_	orth=कम'आ|gloss=ild
+27	omgdan	omgdan	AUX	_	_	_	_	_	orth=ओंग्‍दन|gloss=can / am able
+28	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+29	’	’	PUNCT	_	_	_	punct	_	orth=’|PunctSide=Fin|PunctType=Quot
+30	”	”	PUNCT	_	_	0	root	_	orth=”|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# kru_text = tahaam gyaaraa celar galileyaa nuu yesus aarin timkaacas aa parataa nuu kerar .
+# kru_orth = तहाँ ग्यारा चेलर गलिलेया नू येसुस आरिन तिंकाचस आ परता नू केरर ।
+1	tahaam	tahaam	unk	_	_	_	_	_	orth=तहाँ|gloss=Tyre
+2	gyaaraa	gyaaraa	unk	_	_	_	_	_	orth=ग्यारा
+3	celar	celar	NOUN	_	_	_	nsubj	_	orth=चेलर|gloss=disciples|Number=Plur
+4	galileyaa	galileyaa	PROPN	_	_	_	pobj	_	orth=गलिलेया|gloss=Galilee|Number=Sing
+5	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+6	yesus	yesus	PROPN	_	_	_	nsubj	_	orth=येसुस|gloss=Jesus|Number=Sing
+7	aarin	aarin	PRON	_	_	_	dobj	_	orth=आरिन|gloss=them|Case=Acc|Number=Plur|Person=3|PronType=Prs
+8	timkaacas	timkaacas	unk	_	_	_	_	_	orth=तिंकाचस|gloss=ved
+9	aa	aa	DET	_	_	_	_	_	orth=आ|gloss=that / the
+10	parataa	parataa	NOUN	_	_	_	_	_	orth=परता|gloss=mountain / hill
+11	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+12	kerar	kerar	VERB	_	_	_	_	_	orth=केरर|gloss=went
+13	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# kru_text = yesus on yahuudii khanna ekhanaa ullaa nuu tamghai celar gane khalla gutttthii nuu mannum kaaliyas , araa tamghai celar iikanum iikanum baalan tomkhaa helarar araa mokkhar .
+# kru_orth = येसुस ओन यहूदी ख़न्न ऎख़ना उल्‍ला नू तंग्‍है चेलर गने ख़ल्ल गुट्ठी नू मन्नुम कालियस , अरा तंग्‍है चेलर ईकनुम ईकनुम बालन तोंखा हेलरर अरा मोक्‍खर ।
+1	yesus	yesus	PROPN	_	_	20	nsubj	_	orth=येसुस|gloss=Jesus|Number=Sing
+2	on	on	NUM	_	_	_	_	_	orth=ओन|gloss=one
+3	yahuudii	yahuudii	ADJ	_	_	_	_	_	orth=यहूदी|gloss=Jewish / Sabbath
+4	khanna	khanna	unk	_	_	_	_	_	orth=ख़न्न|gloss=eyes
+5	ekhanaa	ekhanaa	PROPN	_	_	_	compound	_	orth=ऎख़ना|gloss=Sabbath|Number=Sing
+6	ullaa	ullaa	NOUN	_	_	_	_	_	orth=उल्‍ला|gloss=day
+7	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+8	tamghai	tamghai	PRON	_	_	_	_	_	orth=तंग्‍है|gloss=his own / their own
+9	celar	celar	NOUN	_	_	_	nsubj	_	orth=चेलर|gloss=disciples|Number=Plur
+10	gane	gane	ADP	_	_	_	_	_	orth=गने|gloss=with / alongside
+11	khalla	khalla	NOUN	_	_	_	_	_	orth=ख़ल्ल|gloss=field / farm
+12	gutttthii	gutttthii	NOUN	_	_	_	_	_	orth=गुट्ठी|gloss=fields / paths
+13	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+14	mannum	mannum	unk	_	_	_	_	_	orth=मन्नुम|gloss=hip
+15	kaaliyas	kaaliyas	unk	_	_	_	_	_	orth=कालियस|gloss=ield
+16	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+17	araa	araa	CCONJ	_	_	_	_	_	orth=अरा|gloss=and
+18	tamghai	tamghai	PRON	_	_	_	_	_	orth=तंग्‍है|gloss=his own / their own
+19	celar	celar	NOUN	_	_	_	nsubj	_	orth=चेलर|gloss=disciples|Number=Plur
+20	iikanum	iikanum	VERB	_	_	_	advcl	_	orth=ईकनुम|gloss=walking|Aspect=Prog|Tense=Pres|VerbForm=Part
+21	iikanum	iikanum	VERB	_	_	_	advcl	_	orth=ईकनुम|gloss=walking|Aspect=Prog|Tense=Pres|VerbForm=Part
+22	baalan	baalan	unk	_	_	_	_	_	orth=बालन
+23	tomkhaa	tomkhaa	unk	_	_	_	_	_	orth=तोंखा
+24	helarar	helarar	VERB	_	_	_	xcomp	_	orth=हेलरर|gloss=breaking|Aspect=Prog|Tense=Pres|VerbForm=Part
+25	araa	araa	CCONJ	_	_	_	_	_	orth=अरा|gloss=and
+26	mokkhar	mokkhar	unk	_	_	_	_	_	orth=मोक्‍खर|gloss=manna
+27	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# kru_text = aa neg sikhaab'us baacas , “ anaa guru ! niin nagade bane maanim baacakaya , dharmes onttaa dim ra'adas , aasin ambarakii nannaa dharmes malakas .
+# kru_orth = आ नॆग सिखाब'उस बाचस , “ अना गुरु ! नीन नगदे बने मानिम बाचकय , धर्मेस ओन्‍टा दिम र'अदस , आसिन अम्‍बरकी नन्ना धर्मेस मलकस ।
+1	aa	aa	DET	_	_	_	_	_	orth=आ|gloss=that / the
+2	neg	neg	NOUN	_	_	_	pobj	_	orth=नॆग|gloss=law|Number=Sing
+3	sikhaab'us	sikhaab'us	NOUN	_	_	_	nsubj	_	orth=सिखाब'उस|gloss=teacher|Number=Sing
+4	baacas	baacas	VERB	_	_	_	ccomp	_	orth=बाचस|gloss=said|Tense=Past|VerbForm=Fin
+5	,	,	PUNCT	_	_	4	punct	_	orth=,|PunctType=Comm
+6	“	“	PUNCT	_	_	_	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+7	anaa	anaa	INTJ	_	_	_	_	_	orth=अना|gloss=O / dear
+8	guru	guru	NOUN	_	_	4	npadvmod	_	orth=गुरु|gloss=Teacher|Number=Sing
+9	!	!	PUNCT	_	_	_	_	_	orth=!|gloss=using
+10	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+11	nagade	nagade	ADV	_	_	_	_	_	orth=नगदे|gloss=well
+12	bane	bane	unk	_	_	_	_	_	orth=बने|gloss=bad
+13	maanim	maanim	NOUN	_	_	_	dobj	_	orth=मानिम|gloss=truth|Number=Sing
+14	baacakaya	baacakaya	VERB	_	_	_	_	_	orth=बाचकय|gloss=you said
+15	,	,	PUNCT	_	_	4	punct	_	orth=,|PunctType=Comm
+16	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+17	onttaa	onttaa	unk	_	_	_	_	_	orth=ओन्‍टा|gloss=a
+18	dim	dim	PART	_	_	_	_	_	orth=दिम|gloss=only / self / indeed
+19	ra'adas	ra'adas	AUX	_	_	_	_	_	orth=र'अदस|gloss=is / exists
+20	,	,	PUNCT	_	_	4	punct	_	orth=,|PunctType=Comm
+21	aasin	aasin	PRON	_	_	_	_	_	orth=आसिन|gloss=him
+22	ambarakii	ambarakii	INTJ	_	_	4	intj	_	orth=अम्‍बरकी|gloss=Well
+23	nannaa	nannaa	ADJ	_	_	_	_	_	orth=नन्ना|gloss=other / another
+24	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+25	malakas	malakas	unk	_	_	_	_	_	orth=मलकस|gloss=neither
+26	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# kru_text = phin aas baracas araa celaarin khandranaa khakkhiyas tii aas aarin ejjas araa patarasin baacas , “ anaa simon , niin khandra'aaladaya , niin on ghaddii huum johacakaa ra'aa polakaya kaa ?
+# kru_orth = फिन आस बरचस अरा चेलारिन ख़न्‍द्रना ख़क्‍खियस ती आस आरिन एज्‍जस अरा पतरसिन बाचस , “ अना सिमॊन , नीन ख़न्‍द्र'आलदय , नीन ओन घड़ी हूँ जॊहचका र'आ पोलकय का ?
+1	phin	phin	unk	_	_	_	_	_	orth=फिन|gloss=ry
+2	aas	aas	PRON	_	_	14	nsubj	_	orth=आस|gloss=He|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+3	baracas	baracas	VERB	_	_	_	_	_	orth=बरचस|gloss=came
+4	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+5	celaarin	celaarin	NOUN	_	_	6	nsubj	_	orth=चेलारिन|gloss=disciples|Number=Plur
+6	khandranaa	khandranaa	ADJ	_	_	20	acomp	_	orth=ख़न्‍द्रना|gloss=asleep|Degree=Pos
+7	khakkhiyas	khakkhiyas	unk	_	_	_	_	_	orth=ख़क्‍खियस|gloss=ited
+8	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+9	aas	aas	PRON	_	_	14	nsubj	_	orth=आस|gloss=He|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+10	aarin	aarin	PRON	_	_	_	_	_	orth=आरिन|gloss=them
+11	ejjas	ejjas	unk	_	_	_	_	_	orth=एज्‍जस|gloss=Couldn’t
+12	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+13	patarasin	patarasin	PROPN	_	_	_	_	_	orth=पतरसिन|gloss=Peter
+14	baacas	baacas	VERB	_	_	0	root	_	orth=बाचस|gloss=said|Tense=Past|VerbForm=Fin
+15	,	,	PUNCT	_	_	20	punct	_	orth=,|PunctType=Comm
+16	“	“	PUNCT	_	_	14	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+17	anaa	anaa	INTJ	_	_	_	_	_	orth=अना|gloss=O / dear
+18	simon	simon	PROPN	_	_	20	npadvmod	_	orth=सिमॊन|gloss=Simon|Number=Sing
+19	,	,	PUNCT	_	_	20	punct	_	orth=,|PunctType=Comm
+20	niin	niin	AUX	_	_	14	ccomp	_	orth=नीन|gloss=are|Mood=Ind|Tense=Pres|VerbForm=Fin
+21	khandra'aaladaya	khandra'aaladaya	unk	_	_	_	_	_	orth=ख़न्‍द्र'आलदय
+22	,	,	PUNCT	_	_	23	punct	_	orth=,|PunctType=Comm
+23	niin	niin	AUX	_	_	14	ccomp	_	orth=नीन|gloss=are|Mood=Ind|Tense=Pres|VerbForm=Fin
+24	on	on	NUM	_	_	_	_	_	orth=ओन|gloss=one
+25	ghaddii	ghaddii	NOUN	_	_	_	_	_	orth=घड़ी|gloss=hour
+26	huum	huum	DET	_	_	_	_	_	orth=हूँ|gloss=any / even one
+27	johacakaa	johacakaa	unk	_	_	_	_	_	orth=जॊहचका|gloss=plot
+28	ra'aa	ra'aa	VERB	_	_	_	_	_	orth=र'आ|gloss=to remain / stay
+29	polakaya	polakaya	unk	_	_	_	_	_	orth=पोलकय
+30	kaa	kaa	SCONJ	_	_	_	_	_	orth=का|gloss=that
+31	?	?	PUNCT	_	_	_	punct	_	orth=?|PunctType=Peri
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# kru_text = aiyyaa caaliis ullaa guuttii naad aasin biddha'aaliyaa . abaddaa ullaa nuu aas niidii kuul rahacas . araa abaddaa ullaa puuracaa khane aas ge kiiddaa laggiyaa .
+# kru_orth = अइय्या चालीस उल्‍ला गूटी नाद आसिन बिढ़'आलिया । अबड़ा उल्‍ला नू आस नीदी कूल रहचस । अरा अबड़ा उल्‍ला पूरचा ख़ने आस गे कीड़ा लग्‍गिया ।
+1	aiyyaa	aiyyaa	ADV	_	_	_	_	_	orth=अइय्या|gloss=there
+2	caaliis	caaliis	NUM	_	_	3	nummod	_	orth=चालीस|gloss=forty|NumType=Card
+3	ullaa	ullaa	NOUN	_	_	_	pobj	_	orth=उल्‍ला|gloss=days|Number=Plur
+4	guuttii	guuttii	ADP	_	_	_	_	_	orth=गूटी|gloss=until / up to
+5	naad	naad	NOUN	_	_	_	_	_	orth=नाद|gloss=devil / evil spirit
+6	aasin	aasin	PRON	_	_	_	_	_	orth=आसिन|gloss=him
+7	biddha'aaliyaa	biddha'aaliyaa	unk	_	_	_	_	_	orth=बिढ़'आलिया
+8	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+9	abaddaa	abaddaa	DET	_	_	_	_	_	orth=अबड़ा|gloss=other / rest of
+10	ullaa	ullaa	NOUN	_	_	_	pobj	_	orth=उल्‍ला|gloss=days|Number=Plur
+11	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+12	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+13	niidii	niidii	unk	_	_	_	_	_	orth=नीदी|gloss=y-
+14	kuul	kuul	unk	_	_	_	_	_	orth=कूल|gloss=tempt
+15	rahacas	rahacas	AUX	_	_	_	_	_	orth=रहचस|gloss=was / stayed
+16	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+17	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+18	abaddaa	abaddaa	DET	_	_	_	_	_	orth=अबड़ा|gloss=other / rest of
+19	ullaa	ullaa	NOUN	_	_	_	pobj	_	orth=उल्‍ला|gloss=days|Number=Plur
+20	puuracaa	puuracaa	unk	_	_	_	_	_	orth=पूरचा|gloss=conce
+21	khane	khane	SCONJ	_	_	_	_	_	orth=ख़ने|gloss=when / then
+22	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+23	ge	ge	ADP	_	_	_	_	_	orth=गे|gloss=for / to
+24	kiiddaa	kiiddaa	ADJ	_	_	_	acomp	_	orth=कीड़ा|gloss=hungry|Degree=Pos
+25	laggiyaa	laggiyaa	VERB	_	_	_	_	_	orth=लग्‍गिया|gloss=felt / became
+26	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# kru_text = ekaa jomkhas huum emdda urbar hii susar nanaa poladas . aas gaa ortaasin hiimdda'os araa nannaasin conhaa nanos , mahale ortas gane mesrakaa ra'os araa nannaasin khaamdda'os . ii lekkham niim dharmesii araa khekhel taa khurjii hii susar nanaa poladar . ”
+# kru_orth = एका जॊंख़स हूँ ऎंड़ उर्बर ही सुसर नना पोलदस । आस गा ओर्तासिन हींड़'ओस अरा नन्नासिन चोन्‍हा ननोस , महले ओर्तस गने मेस्रका र'ओस अरा नन्‍नासिन ख़ाँड़'ओस । ई लेक्‍खम नीम धर्मेसी अरा ख़ॆख़ेल ता खुर्जी ही सुसर नना पोलदर । ”
+1	ekaa	ekaa	unk	_	_	_	_	_	orth=एका|gloss=walked
+2	jomkhas	jomkhas	unk	_	_	_	_	_	orth=जॊंख़स|gloss=master
+3	huum	huum	DET	_	_	_	_	_	orth=हूँ|gloss=any / even one
+4	emdda	emdda	NUM	_	_	23	nummod	_	orth=ऎंड़|gloss=two|NumType=Card
+5	urbar	urbar	NOUN	_	_	_	_	_	orth=उर्बर|gloss=masters / lords
+6	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+7	susar	susar	NOUN	_	_	_	_	_	orth=सुसर|gloss=service / work
+8	nanaa	nanaa	VERB	_	_	_	_	_	orth=नना|gloss=to do / make
+9	poladas	poladas	VERB	_	_	_	acomp	_	orth=पोलदस|gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+10	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+11	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+12	gaa	gaa	PART	_	_	_	_	_	orth=गा|gloss=indeed / focus
+13	ortaasin	ortaasin	NOUN	_	_	_	dobj	_	orth=ओर्तासिन|gloss=masters|Number=Plur
+14	hiimdda'os	hiimdda'os	VERB	_	_	_	conj	_	orth=हींड़'ओस|gloss=despise|VerbForm=Inf
+15	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+16	nannaasin	nannaasin	VERB	_	_	_	conj	_	orth=नन्नासिन|gloss=despise|VerbForm=Inf
+17	conhaa	conhaa	VERB	_	_	_	conj	_	orth=चोन्‍हा|gloss=love|VerbForm=Inf
+18	nanos	nanos	VERB	_	_	_	_	_	orth=ननोस|gloss=will do / does
+19	,	,	PUNCT	_	_	_	_	_	orth=,
+20	mahale	mahale	CCONJ	_	_	_	_	_	orth=महले|gloss=or / else
+21	ortas	ortas	NOUN	_	_	_	_	_	orth=ओर्तस|gloss=one person
+22	gane	gane	ADP	_	_	_	_	_	orth=गने|gloss=with / alongside
+23	mesrakaa	mesrakaa	NOUN	_	_	_	dobj	_	orth=मेस्रका|gloss=masters|Number=Plur
+24	ra'os	ra'os	AUX	_	_	_	_	_	orth=र'ओस|gloss=will be / remain
+25	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+26	nannaasin	nannaasin	VERB	_	_	_	conj	_	orth=नन्‍नासिन|gloss=despise|VerbForm=Inf
+27	khaamdda'os	khaamdda'os	VERB	_	_	_	acomp	_	orth=ख़ाँड़'ओस|gloss=devoted|Aspect=Perf|Tense=Past|VerbForm=Part
+28	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+29	ii	ii	DET	_	_	_	_	_	orth=ई|gloss=this
+30	lekkham	lekkham	VERB	_	_	_	conj	_	orth=लेक्‍खम|gloss=despise|VerbForm=Inf
+31	niim	niim	PRON	_	_	_	nsubj	_	orth=नीम|gloss=you|Case=Nom|Person=2|PronType=Prs
+32	dharmesii	dharmesii	NOUN	_	_	_	_	_	orth=धर्मेसी|gloss=God's
+33	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+34	khekhel	khekhel	NOUN	_	_	_	_	_	orth=ख़ॆख़ेल|gloss=earth / land / world
+35	taa	taa	ADP	_	_	_	_	_	orth=ता|gloss=of / belonging to
+36	khurjii	khurjii	NOUN	_	_	_	_	_	orth=खुर्जी|gloss=wealth / treasures
+37	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+38	susar	susar	NOUN	_	_	_	_	_	orth=सुसर|gloss=service / work
+39	nanaa	nanaa	VERB	_	_	_	_	_	orth=नना|gloss=to do / make
+40	poladar	poladar	VERB	_	_	_	_	_	orth=पोलदर|gloss=cannot / are unable
+41	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+42	”	”	PUNCT	_	_	_	punct	_	orth=”|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# kru_text = khane aar tii kileyopaas naame ortos aasin aanaakirtaacas , “ ender niin yerusalem nuu niin lekaa enne aalaya hikadaya kaa innelaa nuu aiyyaa ender ender mamjakii ra'ii adan baladaya ? ”
+# kru_orth = ख़ने आर ती किलेयोपास नामे ओर्तोस आसिन आनाकिर्ताचस , “ एन्‍देर नीन येरुसलॆम नू नीन लेका एन्ने आलय हिकदय का इन्नेला नू अइय्या एन्‍देर एन्‍देर मंजकी र'ई अदन बलदय ? ”
+1	khane	khane	SCONJ	_	_	_	_	_	orth=ख़ने|gloss=when / then
+2	aar	aar	PRON	_	_	_	_	_	orth=आर|gloss=they
+3	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+4	kileyopaas	kileyopaas	unk	_	_	_	_	_	orth=किलेयोपास
+5	naame	naame	ADJ	_	_	_	_	_	orth=नामे|gloss=named
+6	ortos	ortos	NOUN	_	_	_	_	_	orth=ओर्तोस|gloss=one person / someone
+7	aasin	aasin	PRON	_	_	_	_	_	orth=आसिन|gloss=him
+8	aanaakirtaacas	aanaakirtaacas	VERB	_	_	_	_	_	orth=आनाकिर्ताचस|gloss=answered
+9	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+10	“	“	PUNCT	_	_	_	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+11	ender	ender	PRON	_	_	_	_	_	orth=एन्‍देर|gloss=what
+12	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+13	yerusalem	yerusalem	PROPN	_	_	14	pobj	_	orth=येरुसलॆम|gloss=Jerusalem|Number=Sing
+14	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+15	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+16	lekaa	lekaa	ADJ	_	_	_	amod	_	orth=लेका|gloss=only|Degree=Pos
+17	enne	enne	ADV	_	_	_	_	_	orth=एन्ने|gloss=thus / so / like this
+18	aalaya	aalaya	unk	_	_	_	_	_	orth=आलय|gloss=members
+19	hikadaya	hikadaya	unk	_	_	_	_	_	orth=हिकदय|gloss=Tell
+20	kaa	kaa	PRON	_	_	_	nsubj	_	orth=का|gloss=that|PronType=Rel
+21	innelaa	innelaa	unk	_	_	_	_	_	orth=इन्नेला
+22	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+23	aiyyaa	aiyyaa	ADV	_	_	_	_	_	orth=अइय्या|gloss=there
+24	ender	ender	PRON	_	_	_	_	_	orth=एन्‍देर|gloss=what
+25	ender	ender	PRON	_	_	_	_	_	orth=एन्‍देर|gloss=what
+26	mamjakii	mamjakii	unk	_	_	_	_	_	orth=मंजकी|gloss=begun
+27	ra'ii	ra'ii	AUX	_	_	_	aux	_	orth=र'ई|gloss=must|VerbForm=Fin
+28	adan	adan	unk	_	_	_	_	_	orth=अदन|gloss=grain
+29	baladaya	baladaya	VERB	_	_	_	_	_	orth=बलदय|gloss=do you not know?
+30	?	?	PUNCT	_	_	_	_	_	orth=?
+31	”	”	PUNCT	_	_	_	punct	_	orth=”|PunctSide=Fin|PunctType=Quot
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# kru_text = yesus aarin baacas , “ baraa , khane niim eror . ” ii beddaa malaaguuttii putabaarii caar baje rahacaa . aas esan ra'adas adin aar kerar tii iiriyar , araa aulaa aar aasii gane rahacar .
+# kru_orth = येसुस आरिन बाचस , “ बरा , ख़ने नीम ऎरोर । ” ई बेड़ा मलागूटी पुतबारी चार बजे रहचा । आस एसन र'अदस अदिन आर केरर ती ईरियर , अरा अउला आर आसी गने रहचर ।
+1	yesus	yesus	PROPN	_	_	_	_	_	orth=येसुस|gloss=Jesus
+2	aarin	aarin	PRON	_	_	_	_	_	orth=आरिन|gloss=them
+3	baacas	baacas	VERB	_	_	0	root	_	orth=बाचस|gloss=said|Tense=Past|VerbForm=Fin
+4	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+5	“	“	PUNCT	_	_	6	punct	_	orth=“|PunctSide=Ini|PunctType=Quot
+6	baraa	baraa	VERB	_	_	3	ccomp	_	orth=बरा|gloss=Come|VerbForm=Inf
+7	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+8	khane	khane	SCONJ	_	_	_	_	_	orth=ख़ने|gloss=when / then
+9	niim	niim	PRON	_	_	_	_	_	orth=नीम|gloss=you (plural)
+10	eror	eror	VERB	_	_	6	conj	_	orth=ऎरोर|gloss=see|VerbForm=Inf
+11	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+12	”	”	PUNCT	_	_	3	punct	_	orth=”|PunctSide=Fin|PunctType=Quot
+13	ii	ii	DET	_	_	_	_	_	orth=ई|gloss=this
+14	beddaa	beddaa	NOUN	_	_	_	_	_	orth=बेड़ा|gloss=time / hour
+15	malaaguuttii	malaaguuttii	unk	_	_	_	_	_	orth=मलागूटी|gloss=ost
+16	putabaarii	putabaarii	unk	_	_	_	_	_	orth=पुतबारी|gloss=weather
+17	caar	caar	NUM	_	_	_	_	_	orth=चार|gloss=four
+18	baje	baje	NOUN	_	_	_	attr	_	orth=बजे|gloss=o’clock|Number=Sing
+19	rahacaa	rahacaa	AUX	_	_	_	_	_	orth=रहचा|gloss=was
+20	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+21	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+22	esan	esan	SCONJ	_	_	_	advmod	_	orth=एसन|gloss=where
+23	ra'adas	ra'adas	AUX	_	_	_	_	_	orth=र'अदस|gloss=is / exists
+24	adin	adin	PRON	_	_	_	_	_	orth=अदिन|gloss=her / it
+25	aar	aar	PRON	_	_	_	nsubj	_	orth=आर|gloss=they|Case=Nom|Number=Plur|Person=3|PronType=Prs
+26	kerar	kerar	VERB	_	_	_	_	_	orth=केरर|gloss=went
+27	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+28	iiriyar	iiriyar	VERB	_	_	_	_	_	orth=ईरियर|gloss=saw
+29	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+30	araa	araa	CCONJ	_	_	_	cc	_	orth=अरा|gloss=and|ConjType=Cmp
+31	aulaa	aulaa	unk	_	_	_	_	_	orth=अउला|gloss=’ll
+32	aar	aar	PRON	_	_	_	nsubj	_	orth=आर|gloss=they|Case=Nom|Number=Plur|Person=3|PronType=Prs
+33	aasii	aasii	PRON	_	_	_	_	_	orth=आसी|gloss=his / of him
+34	gane	gane	ADP	_	_	_	_	_	orth=गने|gloss=with / alongside
+35	rahacar	rahacar	unk	_	_	_	_	_	orth=रहचर|gloss=ced
+36	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# kru_text = dharmes gaa khekhalan enne koddahe conhaa namjas kaa aas tamghai orta lekaa khaddaasin ciccas . aumge ekaar aas nuu patta'anar aar mal natthaar'or , likin janamajug hii ujjanan khakkhor .
+# kru_orth = धर्मेस गा ख़ॆख़लन एन्ने कोड़हे चोन्‍हा नंजस का आस तंग्‍है ओर्त लेका ख़द्दासिन चिच्‍चस । औंगे एकार आस नू पत्त'अनर आर मल नठार'ओर , लिकिन जनमजुग ही उज्‍जनन ख़क्‍खोर ।
+1	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+2	gaa	gaa	PART	_	_	_	_	_	orth=गा|gloss=indeed / focus
+3	khekhalan	khekhalan	NOUN	_	_	_	_	_	orth=ख़ॆख़लन|gloss=world
+4	enne	enne	ADV	_	_	_	_	_	orth=एन्ने|gloss=thus / so / like this
+5	koddahe	koddahe	unk	_	_	_	_	_	orth=कोड़हे|gloss=ction
+6	conhaa	conhaa	NOUN	_	_	_	_	_	orth=चोन्‍हा|gloss=love / affection
+7	namjas	namjas	VERB	_	_	_	_	_	orth=नंजस|gloss=loved / showed affection
+8	kaa	kaa	SCONJ	_	_	_	mark	_	orth=का|gloss=that
+9	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+10	tamghai	tamghai	PRON	_	_	_	_	_	orth=तंग्‍है|gloss=his own / their own
+11	orta	orta	NUM	_	_	_	_	_	orth=ओर्त|gloss=one / a single
+12	lekaa	lekaa	ADV	_	_	_	conj	_	orth=लेका|gloss=only
+13	khaddaasin	khaddaasin	NOUN	_	_	_	_	_	orth=ख़द्दासिन|gloss=Son / child
+14	ciccas	ciccas	VERB	_	_	_	ccomp	_	orth=चिच्‍चस|gloss=gave|Tense=Past|VerbForm=Fin
+15	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+16	aumge	aumge	CCONJ	_	_	_	_	_	orth=औंगे|gloss=so / therefore
+17	ekaar	ekaar	unk	_	_	_	_	_	orth=एकार|gloss=ish
+18	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+19	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+20	patta'anar	patta'anar	VERB	_	_	_	_	_	orth=पत्त'अनर|gloss=believe / trust
+21	aar	aar	PRON	_	_	_	_	_	orth=आर|gloss=they
+22	mal	mal	PART	_	_	_	_	_	orth=मल|gloss=not
+23	natthaar'or	natthaar'or	unk	_	_	_	_	_	orth=नठार'ओर
+24	,	,	PUNCT	_	_	14	punct	_	orth=,|PunctType=Comm
+25	likin	likin	CCONJ	_	_	_	cc	_	orth=लिकिन|gloss=but|ConjType=Cmp
+26	janamajug	janamajug	ADJ	_	_	_	amod	_	orth=जनमजुग|gloss=eternal|Degree=Pos
+27	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+28	ujjanan	ujjanan	ADJ	_	_	_	amod	_	orth=उज्‍जनन|gloss=eternal|Degree=Pos
+29	khakkhor	khakkhor	VERB	_	_	_	_	_	orth=ख़क्‍खोर|gloss=will receive / get
+30	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# kru_text = daauudas onttaa dharmesii katthaa timgus rahacas . aas akha'aaliyas kaa dharmes kirayaa mokkhas tii aasin enne baacakaa rahacas , ‘ en nimghai jaiipumiirin orta aalaasin nimghai bel-gadiyaa nuu okta'on . ’
+# kru_orth = दाऊदस ओन्‍टा धर्मेसी कत्‍था तिंगुस रहचस । आस अख़'आलियस का धर्मेस किरया मोक्‍खस ती आसिन एन्ने बाचका रहचस , ‘ ऎन निंग्‍है ज‍ईपुंईरिन ओर्त आलासिन निंग्‍है बॆल-गदिया नू ओक्‍त'ओन । ’
+1	daauudas	daauudas	PROPN	_	_	_	poss	_	orth=दाऊदस|gloss=David|Number=Sing
+2	onttaa	onttaa	DET	_	_	_	det	_	orth=ओन्‍टा|gloss=a|Definite=Ind|PronType=Art
+3	dharmesii	dharmesii	NOUN	_	_	_	_	_	orth=धर्मेसी|gloss=God's
+4	katthaa	katthaa	unk	_	_	_	_	_	orth=कत्‍था|gloss=News
+5	timgus	timgus	unk	_	_	_	_	_	orth=तिंगुस|gloss=Surely
+6	rahacas	rahacas	AUX	_	_	_	_	_	orth=रहचस|gloss=was / stayed
+7	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+8	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+9	akha'aaliyas	akha'aaliyas	unk	_	_	_	_	_	orth=अख़'आलियस|gloss=often
+10	kaa	kaa	SCONJ	_	_	_	mark	_	orth=का|gloss=that
+11	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+12	kirayaa	kirayaa	NOUN	_	_	_	pobj	_	orth=किरया|gloss=oath|Number=Sing
+13	mokkhas	mokkhas	NOUN	_	_	_	pobj	_	orth=मोक्‍खस|gloss=oath|Number=Sing
+14	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+15	aasin	aasin	PRON	_	_	_	_	_	orth=आसिन|gloss=him
+16	enne	enne	ADV	_	_	_	_	_	orth=एन्ने|gloss=thus / so / like this
+17	baacakaa	baacakaa	VERB	_	_	_	_	_	orth=बाचका|gloss=having said / spoken
+18	rahacas	rahacas	AUX	_	_	_	_	_	orth=रहचस|gloss=was / stayed
+19	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+20	‘	‘	PUNCT	_	_	_	_	_	orth=‘
+21	en	en	PRON	_	_	_	_	_	orth=ऎन|gloss=I
+22	nimghai	nimghai	PRON	_	_	_	_	_	orth=निंग्‍है|gloss=your
+23	jaiipumiirin	jaiipumiirin	unk	_	_	_	_	_	orth=ज‍ईपुंईरिन
+24	orta	orta	NUM	_	_	_	_	_	orth=ओर्त|gloss=one / a single
+25	aalaasin	aalaasin	NOUN	_	_	_	_	_	orth=आलासिन|gloss=man / person
+26	nimghai	nimghai	PRON	_	_	_	_	_	orth=निंग्‍है|gloss=your
+27	bel-gadiyaa	bel-gadiyaa	NOUN	_	_	_	pobj	_	orth=बॆल-गदिया|gloss=throne|Number=Sing
+28	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+29	okta'on	okta'on	unk	_	_	_	_	_	orth=ओक्‍त'ओन
+30	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+31	’	’	PUNCT	_	_	_	_	_	orth=’
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# kru_text = luddaa gaa yoppe tii hedde rahacaa , khane patta'uu aalar memjar kaa pataras asan ra'adas . aumge aar emdda aalaarin taiyyar tii aasin miikhiyar kaa niin emhai gusan lem baraa .
+# kru_orth = लुद्दा गा योप्‍पॆ ती हेद्दे रहचा , ख़ने पत्त'ऊ आलर मेंजर का पतरस असन र'अदस । औंगे आर ऎंड़ आलारिन त‍इय्यर ती आसिन मीख़ियर का नीन एम्‍है गुसन लॆम बरा ।
+1	luddaa	luddaa	PROPN	_	_	_	_	_	orth=लुद्दा|gloss=Lydda
+2	gaa	gaa	PART	_	_	_	_	_	orth=गा|gloss=indeed / focus
+3	yoppe	yoppe	PROPN	_	_	_	_	_	orth=योप्‍पॆ|gloss=Joppa
+4	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+5	hedde	hedde	ADP	_	_	_	_	_	orth=हेद्दे|gloss=near
+6	rahacaa	rahacaa	AUX	_	_	_	_	_	orth=रहचा|gloss=was
+7	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+8	khane	khane	SCONJ	_	_	_	_	_	orth=ख़ने|gloss=when / then
+9	patta'uu	patta'uu	unk	_	_	_	_	_	orth=पत्त'ऊ|gloss=meets
+10	aalar	aalar	NOUN	_	_	_	_	_	orth=आलर|gloss=people / men
+11	memjar	memjar	VERB	_	_	_	_	_	orth=मेंजर|gloss=heard
+12	kaa	kaa	SCONJ	_	_	_	mark	_	orth=का|gloss=that
+13	pataras	pataras	PROPN	_	_	_	nsubj	_	orth=पतरस|gloss=Peter|Number=Sing
+14	asan	asan	ADV	_	_	_	_	_	orth=असन|gloss=there
+15	ra'adas	ra'adas	AUX	_	_	_	_	_	orth=र'अदस|gloss=is / exists
+16	.	.	PUNCT	_	_	_	_	_	orth=।
+17	aumge	aumge	CCONJ	_	_	_	_	_	orth=औंगे|gloss=so / therefore
+18	aar	aar	PRON	_	_	_	nsubj	_	orth=आर|gloss=they|Case=Nom|Number=Plur|Person=3|PronType=Prs
+19	emdda	emdda	NUM	_	_	_	nummod	_	orth=ऎंड़|gloss=two|NumType=Card
+20	aalaarin	aalaarin	NOUN	_	_	_	_	_	orth=आलारिन|gloss=men / people
+21	taiyyar	taiyyar	unk	_	_	_	_	_	orth=त‍इय्यर|gloss=anded
+22	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+23	aasin	aasin	PRON	_	_	_	dobj	_	orth=आसिन|gloss=him|Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+24	miikhiyar	miikhiyar	unk	_	_	_	_	_	orth=मीख़ियर|gloss=d
+25	kaa	kaa	SCONJ	_	_	_	mark	_	orth=का|gloss=that
+26	niin	niin	PRON	_	_	_	_	_	orth=नीन|gloss=you
+27	emhai	emhai	PRON	_	_	_	_	_	orth=एम्‍है|gloss=our
+28	gusan	gusan	VERB	_	_	_	xcomp	_	orth=गुसन|gloss=come|VerbForm=Inf
+29	lem	lem	ADV	_	_	_	_	_	orth=लॆम|gloss=quickly / without delay
+30	baraa	baraa	VERB	_	_	_	_	_	orth=बरा|gloss=come!
+31	.	.	PUNCT	_	_	_	_	_	orth=।
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# kru_text = aa baarim kaisareyaa tii emghai gusan taiykaa tiin jhan aalar aa eddapaa mundahaare amddasiyar esan en okrakaa rahacakan .
+# kru_orth = आ बारिम कैसरेया ती एंग्‍है गुसन त‍इय्का तीन झन आलर आ एड़पा मुन्‍दहारे अंड़सियर एसन ऎन ओक्रका रहचकन ।
+1	aa	aa	DET	_	_	_	_	_	orth=आ|gloss=that / the
+2	baarim	baarim	unk	_	_	_	_	_	orth=बारिम|gloss=shake
+3	kaisareyaa	kaisareyaa	PROPN	_	_	4	pobj	_	orth=कैसरेया|gloss=Caesarea|Number=Sing
+4	tii	tii	ADP	_	_	7	prep	_	orth=ती|gloss=from
+5	emghai	emghai	PRON	_	_	_	_	_	orth=एंग्‍है|gloss=my
+6	gusan	gusan	ADP	_	_	_	_	_	orth=गुसन|gloss=near / with
+7	taiykaa	taiykaa	VERB	_	_	_	relcl	_	orth=त‍इय्का|gloss=sent|Aspect=Perf|Tense=Past|VerbForm=Part
+8	tiin	tiin	NUM	_	_	_	nummod	_	orth=तीन|gloss=three|NumType=Card
+9	jhan	jhan	NOUN	_	_	_	_	_	orth=झन|gloss=people / persons
+10	aalar	aalar	NOUN	_	_	_	_	_	orth=आलर|gloss=people / men
+11	aa	aa	DET	_	_	_	_	_	orth=आ|gloss=that / the
+12	eddapaa	eddapaa	NOUN	_	_	_	_	_	orth=एड़पा|gloss=house / home
+13	mundahaare	mundahaare	unk	_	_	_	_	_	orth=मुन्‍दहारे|gloss=front
+14	amddasiyar	amddasiyar	unk	_	_	_	_	_	orth=अंड़सियर|gloss=uch
+15	esan	esan	SCONJ	_	_	_	advmod	_	orth=एसन|gloss=where
+16	en	en	PRON	_	_	_	_	_	orth=ऎन|gloss=I
+17	okrakaa	okrakaa	unk	_	_	_	_	_	orth=ओक्रका
+18	rahacakan	rahacakan	unk	_	_	_	_	_	orth=रहचकन|gloss=teen
+19	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# kru_text = likin gomhaddaa nuu aalar baaro-baraniyaa ba'aa ba'aa cicciyaar'aa helarar . coc-ukkanaa mannaa cadddde aas ddaul lage maanii aabon akha'aa pollas . aumge paulusin phaud gaddhiyaa nuu ho'aa ge aaniyas .
+# kru_orth = लिकिन गोंहड़ा नू आलर बारो-बरनिया ब'आ ब'आ चिच्चि‍यार'आ हेलरर । चॊच-उक्‍कना मन्ना चड्डे आस ड‍उल लगे मानी आबोन अख़'आ पोल्‍लस । औंगे पौलुसिन फउद गढ़िया नू हो'आ गे आनियस ।
+1	likin	likin	CCONJ	_	_	_	_	_	orth=लिकिन|gloss=but
+2	gomhaddaa	gomhaddaa	NOUN	_	_	_	_	_	orth=गोंहड़ा|gloss=crowd / noise
+3	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+4	aalar	aalar	NOUN	_	_	_	_	_	orth=आलर|gloss=people / men
+5	baaro-baraniyaa	baaro-baraniyaa	unk	_	_	_	_	_	orth=बारो-बरनिया
+6	ba'aa	ba'aa	VERB	_	_	_	_	_	orth=ब'आ|gloss=to say / speak
+7	ba'aa	ba'aa	VERB	_	_	_	_	_	orth=ब'आ|gloss=to say / speak
+8	cicciyaar'aa	cicciyaar'aa	unk	_	_	_	_	_	orth=चिच्चि‍यार'आ|gloss=louder
+9	helarar	helarar	VERB	_	_	_	_	_	orth=हेलरर|gloss=began
+10	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+11	coc-ukkanaa	coc-ukkanaa	unk	_	_	_	_	_	orth=चॊच-उक्‍कना
+12	mannaa	mannaa	unk	_	_	_	_	_	orth=मन्ना|gloss=manna
+13	cadddde	cadddde	unk	_	_	_	_	_	orth=चड्डे|gloss=Therefore
+14	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+15	ddaul	ddaul	unk	_	_	_	_	_	orth=ड‍उल|gloss=loses
+16	lage	lage	unk	_	_	_	_	_	orth=लगे|gloss=ief
+17	maanii	maanii	unk	_	_	_	_	_	orth=मानी|gloss=motives
+18	aabon	aabon	VERB	_	_	_	_	_	orth=आबोन|gloss=to destroy
+19	akha'aa	akha'aa	unk	_	_	_	_	_	orth=अख़'आ|gloss=scoff
+20	pollas	pollas	unk	_	_	_	_	_	orth=पोल्‍लस|gloss=blind
+21	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+22	aumge	aumge	CCONJ	_	_	_	_	_	orth=औंगे|gloss=so / therefore
+23	paulusin	paulusin	PROPN	_	_	_	_	_	orth=पौलुसिन|gloss=Paul
+24	phaud	phaud	NOUN	_	_	_	_	_	orth=फउद|gloss=commander / army
+25	gaddhiyaa	gaddhiyaa	NOUN	_	_	_	_	_	orth=गढ़िया|gloss=barracks / fort
+26	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+27	ho'aa	ho'aa	VERB	_	_	_	_	_	orth=हो'आ|gloss=to take / bring
+28	ge	ge	ADP	_	_	_	prep	_	orth=गे|gloss=to
+29	aaniyas	aaniyas	VERB	_	_	_	_	_	orth=आनियस|gloss=ordered / commanded
+30	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# kru_text = masii nuu en orta aalaasin akhadan , caudaa caan hii munda aas tisar merkhaa guuttii codataaras . aas med nuu rahacas malataa med hii baharii rahacas en baladan . adin dharmes dim akhadas .
+# kru_orth = मसी नू ऎन ओर्त आलासिन अख़दन , चौदा चान ही मुन्द आस तिसर मेर्ख़ा गूटी चॊदतारस । आस मॆद नू रहचस मलता मॆद ही बहरी रहचस ऎन बलदन । अदिन धर्मेस दिम अख़दस ।
+1	masii	masii	PROPN	_	_	_	_	_	orth=मसी|gloss=Christ
+2	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+3	en	en	PRON	_	_	_	nsubj	_	orth=ऎन|gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+4	orta	orta	NUM	_	_	_	_	_	orth=ओर्त|gloss=one / a single
+5	aalaasin	aalaasin	NOUN	_	_	_	_	_	orth=आलासिन|gloss=man / person
+6	akhadan	akhadan	unk	_	_	_	_	_	orth=अख़दन|gloss=acknow
+7	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+8	caudaa	caudaa	NUM	_	_	_	nummod	_	orth=चौदा|gloss=fourteen|NumType=Card
+9	caan	caan	NUM	_	_	_	nummod	_	orth=चान|gloss=fourteen|NumType=Card
+10	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+11	munda	munda	unk	_	_	_	_	_	orth=मुन्द|gloss=ahead
+12	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+13	tisar	tisar	ADJ	_	_	14	amod	_	orth=तिसर|gloss=third|Degree=Pos
+14	merkhaa	merkhaa	PROPN	_	_	_	pobj	_	orth=मेर्ख़ा|gloss=heaven|Number=Sing
+15	guuttii	guuttii	ADP	_	_	_	_	_	orth=गूटी|gloss=until / up to
+16	codataaras	codataaras	unk	_	_	_	_	_	orth=चॊदतारस
+17	.	.	PUNCT	_	_	33	punct	_	orth=।|PunctType=Peri
+18	aas	aas	PRON	_	_	_	_	_	orth=आस|gloss=he
+19	med	med	NOUN	_	_	_	pobj	_	orth=मॆद|gloss=body|Number=Sing
+20	nuu	nuu	ADP	_	_	_	prep	_	orth=नू|gloss=in
+21	rahacas	rahacas	AUX	_	_	_	_	_	orth=रहचस|gloss=was / stayed
+22	malataa	malataa	SCONJ	_	_	_	mark	_	orth=मलता|gloss=Whether
+23	med	med	NOUN	_	_	_	pobj	_	orth=मॆद|gloss=body|Number=Sing
+24	hii	hii	PART	_	_	_	_	_	orth=ही|gloss=of / connector
+25	baharii	baharii	ADP	_	_	_	_	_	orth=बहरी|gloss=outside
+26	rahacas	rahacas	AUX	_	_	_	_	_	orth=रहचस|gloss=was / stayed
+27	en	en	PRON	_	_	_	nsubj	_	orth=ऎन|gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+28	baladan	baladan	VERB	_	_	_	_	_	orth=बलदन|gloss=I do not know
+29	.	.	PUNCT	_	_	33	punct	_	orth=।|PunctType=Peri
+30	adin	adin	PRON	_	_	_	_	_	orth=अदिन|gloss=her / it
+31	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+32	dim	dim	PART	_	_	_	_	_	orth=दिम|gloss=only / self / indeed
+33	akhadas	akhadas	VERB	_	_	0	root	_	orth=अख़दस|gloss=knows|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+34	.	.	PUNCT	_	_	33	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# kru_text = dharmes tamghai ontte lekaa khaddaasin khekhel nuu idage taiyyas kaa naam aasii tii jamanajug ujjanan khakkhaa omgdat . itru dharmes namhai maiyyaam mamjakaa conhan dahadar namjas .
+# kru_orth = धर्मेस तंग्है ओन्टे लेका ख़द्दासिन ख़ॆख़ेल नू इदगे तइय्यस का नाम आसी ती जमनजुग उज्जनन ख़क्खा ओंग्दत । इत्रु धर्मेस नम्है मइय्याँ मंजका चोन्हन दहदर नंजस ।
+1	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+2	tamghai	tamghai	PRON	_	_	_	_	_	orth=तंग्है|gloss=his own / their own
+3	ontte	ontte	unk	_	_	_	_	_	orth=ओन्टे|gloss=dies
+4	lekaa	lekaa	ADV	_	_	_	advmod	_	orth=लेका|gloss=only
+5	khaddaasin	khaddaasin	NOUN	_	_	_	_	_	orth=ख़द्दासिन|gloss=Son / child
+6	khekhel	khekhel	NOUN	_	_	_	_	_	orth=ख़ॆख़ेल|gloss=earth / land / world
+7	nuu	nuu	ADP	_	_	_	_	_	orth=नू|gloss=in / into / at
+8	idage	idage	unk	_	_	_	_	_	orth=इदगे|gloss=atch
+9	taiyyas	taiyyas	VERB	_	_	_	_	_	orth=तइय्यस|gloss=sent
+10	kaa	kaa	SCONJ	_	_	_	mark	_	orth=का|gloss=that
+11	naam	naam	PRON	_	_	_	nsubj	_	orth=नाम|gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+12	aasii	aasii	PRON	_	_	_	_	_	orth=आसी|gloss=his / of him
+13	tii	tii	ADP	_	_	_	_	_	orth=ती|gloss=from / out of
+14	jamanajug	jamanajug	unk	_	_	_	_	_	orth=जमनजुग
+15	ujjanan	ujjanan	ADJ	_	_	_	amod	_	orth=उज्जनन|gloss=eternal|Degree=Pos
+16	khakkhaa	khakkhaa	VERB	_	_	_	_	_	orth=ख़क्खा|gloss=to get / obtain
+17	omgdat	omgdat	unk	_	_	_	_	_	orth=ओंग्दत|gloss=fied
+18	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+19	itru	itru	ADV	_	_	_	_	_	orth=इत्रु|gloss=by this / thus
+20	dharmes	dharmes	NOUN	_	_	_	_	_	orth=धर्मेस|gloss=God / Creator
+21	namhai	namhai	PRON	_	_	_	_	_	orth=नम्है|gloss=our
+22	maiyyaam	maiyyaam	unk	_	_	_	_	_	orth=मइय्याँ|gloss=over
+23	mamjakaa	mamjakaa	unk	_	_	_	_	_	orth=मंजका|gloss=approached
+24	conhan	conhan	NOUN	_	_	_	_	_	orth=चोन्हन|gloss=love
+25	dahadar	dahadar	VERB	_	_	_	_	_	orth=दहदर|gloss=revealed / showed
+26	namjas	namjas	VERB	_	_	_	_	_	orth=नंजस|gloss=loved / showed affection
+27	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# kru_text = anaya aalii , en akku nimgaa ge punaa pesakan mal likhadan . naam odda tim khakkhrakaa pesakan dim likhadan tii nimgan goharaaradan kaa naam orta orta gane conhaa nannaa ra'ii .
+# kru_orth = अनय आली , ऎन अक्कु निंगा गे पुना पॆसकन मल लिखदन । नाम ऒड़ तिम ख़क्ख्रका पॆसकन दिम लिखदन ती निंगन गोहरारदन का नाम ओर्त ओर्त गने चोन्हा नन्ना र'ई ।
+1	anaya	anaya	ADJ	_	_	_	_	_	orth=अनय|gloss=dear / respected
+2	aalii	aalii	NOUN	_	_	_	_	_	orth=आली|gloss=woman / lady
+3	,	,	PUNCT	_	_	_	punct	_	orth=,|PunctType=Comm
+4	en	en	PRON	_	_	11	nsubj	_	orth=ऎन|gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+5	akku	akku	ADV	_	_	_	_	_	orth=अक्कु|gloss=now
+6	nimgaa	nimgaa	NOUN	_	_	_	attr	_	orth=निंगा|gloss=commandment|Number=Sing
+7	ge	ge	PART	_	_	_	aux	_	orth=गे|gloss=to
+8	punaa	punaa	ADJ	_	_	9	amod	_	orth=पुना|gloss=new|Degree=Pos
+9	pesakan	pesakan	NOUN	_	_	_	attr	_	orth=पॆसकन|gloss=commandment|Number=Sing
+10	mal	mal	PART	_	_	_	_	_	orth=मल|gloss=not
+11	likhadan	likhadan	VERB	_	_	0	root	_	orth=लिखदन|gloss=writing|Aspect=Prog|Tense=Pres|VerbForm=Part
+12	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+13	naam	naam	PRON	_	_	_	nsubj	_	orth=नाम|gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+14	odda	odda	unk	_	_	_	_	_	orth=ऒड़|gloss=worshiped
+15	tim	tim	unk	_	_	_	_	_	orth=तिम|gloss=li
+16	khakkhrakaa	khakkhrakaa	unk	_	_	_	_	_	orth=ख़क्ख्रका|gloss=ne
+17	pesakan	pesakan	NOUN	_	_	_	attr	_	orth=पॆसकन|gloss=commandment|Number=Sing
+18	dim	dim	PART	_	_	_	_	_	orth=दिम|gloss=only / self / indeed
+19	likhadan	likhadan	VERB	_	_	0	root	_	orth=लिखदन|gloss=writing|Aspect=Prog|Tense=Pres|VerbForm=Part
+20	tii	tii	ADP	_	_	_	prep	_	orth=ती|gloss=from
+21	nimgan	nimgan	PRON	_	_	_	_	_	orth=निंगन|gloss=you (plural accusative)
+22	goharaaradan	goharaaradan	VERB	_	_	_	_	_	orth=गोहरारदन|gloss=I beg / implore
+23	kaa	kaa	SCONJ	_	_	28	mark	_	orth=का|gloss=that
+24	naam	naam	PRON	_	_	_	nsubj	_	orth=नाम|gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+25	orta	orta	NUM	_	_	_	_	_	orth=ओर्त|gloss=one / a single
+26	orta	orta	NUM	_	_	_	_	_	orth=ओर्त|gloss=one / a single
+27	gane	gane	ADP	_	_	_	_	_	orth=गने|gloss=with / alongside
+28	conhaa	conhaa	VERB	_	_	19	ccomp	_	orth=चोन्हा|gloss=love|VerbForm=Inf
+29	nannaa	nannaa	ADJ	_	_	_	_	_	orth=नन्ना|gloss=other / another
+30	ra'ii	ra'ii	AUX	_	_	_	_	_	orth=र'ई|gloss=is / exists
+31	.	.	PUNCT	_	_	_	punct	_	orth=।|PunctType=Peri
+

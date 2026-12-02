@@ -1,0 +1,1085 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: tpi, Language: Tok Pisin, Number of verses: 21
+## References: P. Smith, G., & Siegel, J. (2013). Tok Pisin. In S. M. Michaelis, P. Maurer, M. Haspelmath, & M. Huber (Eds.), The survey of pidgin and creole languages: Vol. 1. English-based and Dutch-based languages. Oxford University Press. Apics-Online.Info. https://apics-online.info/surveys/22 ; Siegel, J. (n.d.). Tok Pisin. Hawaii.Edu. Retrieved November 3, 2026, from https://www.hawaii.edu/satocenter/langnet/definitions/tokpisin.html ; Verhaar, J. W. M. (1995). Toward a Reference Grammar of Tok Pisin: an experiment in corpus linguistics. University of Hawai’i Press. https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Creoles/Tok%20Pisin,%20Toward%20a%20Reference%20Grammar%20of%20(Verhaar).pdf
+## Contributors: # Chin Hui En # 
+
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# tpi_text = Jisas i tok moa olsem , “ I no gat wanpela man inap i stap aninit long tupela bosman wantaim . Bai em i laikim wanpela na bel nogut long narapela . Bai em i harim tok bilong wanpela na givim baksait long narapela . Yupela i no inap i stap aninit long God na long mani wantaim . ”
+1	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+2	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+3	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+4	moa	moa	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=More,_again,_further;_any_more
+5	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+6	,	,	PUNCT	_	_	_	_	_	gloss=Comma
+7	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+8	I	i	PART	_	_	_	conj	_	VerbForm=Inf|OrigUPOS=VERB|gloss=Predicate_marker;_no_direct_English_translation
+9	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+10	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+11	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+12	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+13	inap	inap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+14	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+15	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+16	aninit	aninit	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Under,_below;_submit/be_subject_to_in_aninit_long…
+17	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+18	tupela	tupela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Two;_they/them,_referring_to_two_people_or_things
+19	bosman	bosman	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Master,_employer,_person_in_charge
+20	wantaim	wantaim	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=With;_together;_both,_in_some_constructions
+21	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+22	Bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+23	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+24	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+25	laikim	laikim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Love;_like;_desire
+26	wanpela	wanpela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+27	na	na	CCONJ	_	_	54	cc	_	ConjType=Cmp|gloss=And;_then
+28	bel	bel	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Belly;_heart,_feelings_or_disposition;_pregnancy_in_gat_bel
+29	nogut	nogut	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Bad,_evil;_badly;_lest/for_fear_that
+30	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+31	narapela	narapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+32	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+33	Bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+34	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+35	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+36	harim	harim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Hear,_listen_to,_heed
+37	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+38	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+39	wanpela	wanpela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+40	na	na	CCONJ	_	_	54	cc	_	ConjType=Cmp|gloss=And;_then
+41	givim	givim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Give
+42	baksait	baksait	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Back;_figuratively_rejection_in_givim_baksait_“reject/turn_away_from”
+43	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+44	narapela	narapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+45	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+46	Yupela	yupela	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=You,_plural
+47	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+48	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+49	inap	inap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+50	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+51	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+52	aninit	aninit	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Under,_below;_submit/be_subject_to_in_aninit_long…
+53	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+54	God	god	PROPN	_	_	_	dobj	_	Number=Sing|gloss=God
+55	na	na	CCONJ	_	_	54	cc	_	ConjType=Cmp|gloss=And;_then
+56	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+57	mani	mani	NOUN	_	_	54	conj	_	Number=Sing|gloss=Money;_coin
+58	wantaim	wantaim	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=With;_together;_both,_in_some_constructions
+59	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+60	”	”	PUNCT	_	_	_	_	_	gloss=Closing_quotation_mark
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# tpi_text = Jisas i tok moa olsem , “ Yupela i ting wanem ? Sapos wanpela man i gat 100 sipsip , na sapos wanpela sipsip i lus , ating bai em i no wok long painim , a ? Nogat . Bai em i lusim ol 99 sipsip i stap long maunten , na bai em i go painim dispela wanpela sipsip i lus .
+1	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+2	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+3	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+4	moa	moa	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=More,_again,_further;_any_more
+5	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+7	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+8	Yupela	yupela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_plural
+9	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+10	ting	ting	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Think,_suppose,_consider
+11	wanem	wanem	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=What,_which;_occurs_in_long_wanem_“because/why”_and_olsem_wanem_“how”
+12	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Question_mark
+13	Sapos	sapos	SCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=If
+14	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+15	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+16	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+17	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+18	100	100	NUM	_	_	19	nummod	_	NumType=Card|gloss=One_hundred
+19	sipsip	sipsip	NOUN	_	_	_	dobj	_	Number=Plur|gloss=Sheep
+20	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+21	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+22	sapos	sapos	SCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=If
+23	wanpela	wanpela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+24	sipsip	sipsip	NOUN	_	_	_	dobj	_	Number=Plur|gloss=Sheep
+25	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+26	lus	lus	VERB	_	_	_	relcl	_	Aspect=Perf|Tense=Past|VerbForm=Part|gloss=Be_lost,_perish,_disappear;_be_wasted/come_to_nothing
+27	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+28	ating	ating	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Perhaps;_introduces_tentative_or_rhetorical_questions
+29	bai	bai	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=Will;_future_or_prospective_marker
+30	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+31	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+32	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+33	wok	wok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Work,_task,_service;_work/strive;_progressive_marker_in_wok_long_+_verb
+34	long	long	ADP	_	_	_	prep	_	gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+35	painim	painim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Look_for,_seek,_find
+36	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+37	a	a	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Question_particle:_roughly_“eh?”,_“is_that_so?”
+38	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Question_mark
+39	Nogat	nogat	PART	_	_	_	_	_	OrigUPOS=unk|gloss=No;_not_so;_“not”_in_o_nogat_“or_not”;_absence/non-existence
+40	.	.	PUNCT	_	_	_	_	_	gloss=Full_stop
+41	Bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+42	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+43	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+44	lusim	lusim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Leave,_release,_abandon;_forgive_in_lusim_sin/rong
+45	ol	ol	DET	_	_	_	pobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|OrigUPOS=PRON|gloss=They/them;_plural_marker_before_nouns
+46	99	99	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=Ninety-nine
+47	sipsip	sipsip	NOUN	_	_	_	dobj	_	Number=Plur|gloss=Sheep
+48	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+49	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+50	long	long	ADP	_	_	_	prep	_	gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+51	maunten	maunten	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Mountain
+52	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+53	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+54	bai	bai	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=Will;_future_or_prospective_marker
+55	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+56	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+57	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+58	painim	painim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Look_for,_seek,_find
+59	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+60	wanpela	wanpela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+61	sipsip	sipsip	NOUN	_	_	_	dobj	_	Number=Plur|gloss=Sheep
+62	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+63	lus	lus	VERB	_	_	_	relcl	_	Aspect=Perf|Tense=Past|VerbForm=Part|gloss=Be_lost,_perish,_disappear;_be_wasted/come_to_nothing
+64	.	.	PUNCT	_	_	_	_	_	gloss=Full_stop
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# tpi_text = Na Jisas i askim em olsem , “ Yu laikim wanem samting ? ” Na dispela meri i tokim Jisas olsem , “ Mi laik bai yu tok olsem dispela tupela pikinini bilong mi i ken sindaun klostu long yu long kingdom bilong yu , narapela long han sut na narapela long han kais . ”
+1	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+2	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+3	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+4	askim	askim	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=Ask;_question_or_request
+5	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+6	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+8	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+9	Yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+10	laikim	laikim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Love;_like;_desire
+11	wanem	wanem	PRON	_	_	_	attr	_	gloss=What,_which;_occurs_in_long_wanem_“because/why”_and_olsem_wanem_“how”
+12	samting	samting	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Thing,_matter;_something
+13	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Question_mark
+14	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+15	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+16	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+17	meri	meri	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Woman;_wife
+18	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+19	tokim	tokim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Tell;_say_to
+20	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+21	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+22	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+23	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+24	Mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+25	laik	laik	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Want,_intend;_desire;_be_about_to
+26	bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+27	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+28	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+29	olsem	olsem	SCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+30	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+31	tupela	tupela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Two;_they/them,_referring_to_two_people_or_things
+32	pikinini	pikinini	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+33	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+34	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+35	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+36	ken	ken	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can,_may;_permission_or_possibility
+37	sindaun	sindaun	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Sit,_settle,_live;_peaceful_life/well-being_in_nominal_uses
+38	klostu	klostu	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Near,_nearby;_almost
+39	long	long	ADP	_	_	_	prep	_	gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+40	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+41	long	long	ADP	_	_	_	prep	_	gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+42	kingdom	kingdom	NOUN	_	_	_	pobj	_	Number=Sing|OrigUPOS=PROPN|gloss=Kingdom;_especially_God’s_kingdom
+43	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+44	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+45	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+46	narapela	narapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+47	long	long	ADP	_	_	_	prep	_	gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+48	han	han	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Hand,_arm;_side_in_han_sut/han_kais
+49	sut	sut	ADJ	_	_	47	pobj	_	Number=Sing|OrigUPOS=NOUN|gloss=Right_in_han_sut;_flash/shoot_out,_describing_lightning_in_Luke_17:24
+50	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+51	narapela	narapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+52	long	long	ADP	_	_	_	prep	_	gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+53	han	han	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Hand,_arm;_side_in_han_sut/han_kais
+54	kais	kais	ADJ	_	_	_	pobj	_	Number=Plur|OrigUPOS=NOUN|gloss=Left_in_han_kais
+55	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+56	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# tpi_text = “ Yupela i save , tupela de tasol i stap , na Bikpela De Bilong Tingim De God I Larim Ol Israel I Stap Gut , em bai i kamap . Na bai ol i putim Pikinini Bilong Man long han bilong ol birua na bai ol i hangamapim em long diwai kros . ”
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+2	Yupela	yupela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_plural
+3	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+4	save	save	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Know,_understand;_knowledge;_habitual_marker_before_a_verb
+5	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+6	tupela	tupela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Two;_they/them,_referring_to_two_people_or_things
+7	de	de	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Day
+8	tasol	tasol	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Only,_just;_but
+9	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+10	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+12	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+13	Bikpela	bikpela	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Big,_great,_large;_Lord_when_used_as_a_title
+14	De	de	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Day
+15	Bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+16	Tingim	tingim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Remember,_think_about,_consider
+17	De	de	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Day
+18	God	god	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=God
+19	I	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+20	Larim	larim	VERB	_	_	_	nsubj	_	Number=Sing|OrigUPOS=PROPN|gloss=Let,_allow,_leave
+21	Ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+22	Israel	israel	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Israel
+23	I	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+24	Stap	stap	VERB	_	_	_	nsubj	_	Number=Sing|OrigUPOS=PROPN|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+25	Gut	gut	ADV	_	_	_	nsubj	_	Number=Sing|OrigUPOS=PROPN|gloss=Well,_carefully,_properly;_in_a_good_condition
+26	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+27	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+28	bai	bai	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=Will;_future_or_prospective_marker
+29	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+30	kamap	kamap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Become,_happen,_appear,_arise
+31	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+32	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+33	bai	bai	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=Will;_future_or_prospective_marker
+34	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+35	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+36	putim	putim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Put,_place
+37	Pikinini	pikinini	NOUN	_	_	_	nsubjpass	_	Number=Sing|OrigUPOS=PROPN|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+38	Bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+39	Man	man	NOUN	_	_	_	pobj	_	Number=Sing|OrigUPOS=PROPN|gloss=Man,_person;_husband_in_man_bilong…
+40	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+41	han	han	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Hand,_arm;_side_in_han_sut/han_kais
+42	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+43	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+44	birua	birua	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Enemy;_oppose/be_hostile_towards
+45	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+46	bai	bai	AUX	_	_	_	aux	_	VerbForm=Fin|gloss=Will;_future_or_prospective_marker
+47	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+48	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+49	hangamapim	hangamapim	VERB	_	_	_	advcl	_	Aspect=Perf|Tense=Past|VerbForm=Part|gloss=Hang_up;_hang/crucify_someone_in_this_context
+50	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+51	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+52	diwai	diwai	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Tree,_wood;_part_of_diwai_kros_“cross”
+53	kros	kros	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Cross;_anger,_quarrelling;_be_angry/quarrel;_angrily_in_tok_kros
+54	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+55	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# tpi_text = na i tok olsem , “ Dispela man i bin tok , ‘ Mi inap brukim tempel bilong God na sanapim bek long tripela de tasol . ’ ”
+1	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+2	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+3	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+4	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+5	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+6	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+7	Dispela	dispela	DET	_	_	_	det	_	Number=Sing|PronType=Dem|gloss=This/that;_this/that_one
+8	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+9	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+10	bin	bin	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Past-tense_marker
+11	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+12	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+13	‘	‘	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_single_quotation_mark
+14	Mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+15	inap	inap	AUX	_	_	_	acomp	_	Degree=Pos|OrigUPOS=ADJ|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+16	brukim	brukim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Break,_split;_break/violate_a_law
+17	tempel	tempel	NOUN	_	_	_	dobj	_	Number=Sing|OrigUPOS=PROPN|gloss=Temple
+18	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+19	God	god	PROPN	_	_	_	pobj	_	Number=Sing|gloss=God
+20	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+21	sanapim	sanapim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Erect,_establish;_rebuild_with_bek
+22	bek	bek	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Back,_again;_contributes_to_“save/redeem”_in_kisim_bek
+23	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+24	tripela	tripela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Three
+25	de	de	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Day
+26	tasol	tasol	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Only,_just;_but
+27	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+28	’	’	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_single_quotation_mark
+29	”	”	PUNCT	_	_	0	root	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# tpi_text = Ol 11-pela disaipel i wokabaut i go long Galili , na ol i kamap long dispela maunten Jisas i bin tok bai ol i mas i go long en .
+1	Ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+2	11-pela	11-pela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=Eleven
+3	disaipel	disaipel	NOUN	_	_	_	nsubj	_	Number=Plur|gloss=Disciple
+4	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+5	wokabaut	wokabaut	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Walk;_travel;_conduct_oneself_figuratively
+6	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+7	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+8	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+9	Galili	galili	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Galilee
+10	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+11	na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+12	ol	ol	PRON	_	_	_	dobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|gloss=They/them;_plural_marker_before_nouns
+13	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+14	kamap	kamap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Become,_happen,_appear,_arise
+15	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+16	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+17	maunten	maunten	NOUN	_	_	_	pobj	_	Number=Sing|gloss=Mountain
+18	Jisas	jisas	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+19	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+20	bin	bin	AUX	_	_	_	aux	_	Tense=Past|VerbForm=Fin|gloss=Past-tense_marker
+21	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+22	bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+23	ol	ol	PRON	_	_	_	dobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|gloss=They/them;_plural_marker_before_nouns
+24	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+25	mas	mas	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Must,_have_to
+26	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+27	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+28	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+29	en	en	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Him,_her,_it,_especially_after_bilong_or_long
+30	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# tpi_text = Long wanpela de Sabat Jisas i wokabaut namel long ol gaden wit . Na ol disaipel bilong en ol i wokabaut wantaim em , na ol i kisim sampela kaikai bilong wit .
+1	Long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+2	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+3	de	de	NOUN	_	_	_	npadvmod	_	Number=Sing|gloss=Day
+4	Sabat	sabat	PROPN	_	_	3	compound	_	Number=Sing|gloss=Sabbath,_the_named_religious_day
+5	Jisas	jisas	PROPN	_	_	7	nsubj	_	Number=Sing|gloss=Jesus
+6	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+7	wokabaut	wokabaut	VERB	_	_	_	advcl	_	Aspect=Prog|Tense=Pres|VerbForm=Part|gloss=Walk;_travel;_conduct_oneself_figuratively
+8	namel	namel	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=In_the_middle;_among/between,_usually_with_long
+9	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+10	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+11	gaden	gaden	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Garden,_cultivated_field
+12	wit	wit	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Wheat
+13	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+14	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+15	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+16	disaipel	disaipel	NOUN	_	_	_	nsubj	_	Number=Plur|gloss=Disciple
+17	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+18	en	en	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Him,_her,_it,_especially_after_bilong_or_long
+19	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+20	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+21	wokabaut	wokabaut	VERB	_	_	_	advcl	_	Aspect=Prog|Tense=Pres|VerbForm=Part|gloss=Walk;_travel;_conduct_oneself_figuratively
+22	wantaim	wantaim	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=With;_together;_both,_in_some_constructions
+23	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+24	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+25	na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+26	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+27	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+28	kisim	kisim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Take,_receive,_get;_kisim_bek_means_save/redeem
+29	sampela	sampela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=Some,_several;_some_people/things
+30	kaikai	kaikai	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Eat;_food,_meal;_produce/crop
+31	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+32	wit	wit	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Wheat
+33	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# tpi_text = Orait dispela saveman bilong lo i tokim Jisas olsem , “ Tisa , tok bilong yu i gutpela . I tru , Bikpela wanpela tasol em i God , na i no gat narapela God i stap .
+1	Orait	orait	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Then,_so,_all_right;_well/restored_in_kamap_orait
+2	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+3	saveman	saveman	NOUN	_	_	5	amod	_	Degree=Pos|OrigUPOS=ADJ|gloss=Scholar,_learned_person;_expert_in_the_Law_in_saveman_bilong_lo
+4	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+5	lo	lo	NOUN	_	_	_	pobj	_	Number=Sing|gloss=Law;_commandment
+6	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+7	tokim	tokim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Tell;_say_to
+8	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+9	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+10	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+11	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+12	Tisa	tisa	NOUN	_	_	_	npadvmod	_	Number=Sing|gloss=Teacher
+13	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+14	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+15	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+16	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+17	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+18	gutpela	gutpela	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Good
+19	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+20	I	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+21	tru	tru	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Very,_really,_indeed;_true
+22	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+23	Bikpela	bikpela	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Big,_great,_large;_Lord_when_used_as_a_title
+24	wanpela	wanpela	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+25	tasol	tasol	ADV	_	_	_	advmod	_	gloss=Only,_just;_but
+26	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+27	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+28	God	god	PROPN	_	_	_	attr	_	Number=Sing|gloss=God
+29	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+30	na	na	CCONJ	_	_	28	cc	_	ConjType=Cmp|gloss=And;_then
+31	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+32	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+33	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+34	narapela	narapela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+35	God	god	PROPN	_	_	_	attr	_	Number=Sing|gloss=God
+36	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+37	stap	stap	VERB	_	_	_	expl	_	OrigUPOS=PRON|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+38	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# tpi_text = Na Jisas i go long ol tripela disaipel , na em i lukim ol i slip i stap . Na em i askim Pita olsem , “ Saimon , yu slip , a ? Yu no inap was inap long wan aua , a ?
+1	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+2	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+3	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+4	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+5	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+6	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+7	tripela	tripela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=Three
+8	disaipel	disaipel	NOUN	_	_	16	nsubj	_	Number=Plur|gloss=Disciple
+9	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+10	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+11	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+12	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+13	lukim	lukim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=See,_look_at
+14	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+15	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+16	slip	slip	VERB	_	_	_	acomp	_	Degree=Pos|OrigUPOS=ADJ|gloss=Sleep,_lie_down;_slip_wantaim_can_mean_have_sexual_relations_with
+17	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+18	stap	stap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+19	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+20	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+21	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+22	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+23	askim	askim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Ask;_question_or_request
+24	Pita	pita	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Peter
+25	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+26	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+27	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+28	Saimon	saimon	PROPN	_	_	_	npadvmod	_	Number=Sing|gloss=Simon
+29	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+30	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+31	slip	slip	VERB	_	_	_	acomp	_	Degree=Pos|OrigUPOS=ADJ|gloss=Sleep,_lie_down;_slip_wantaim_can_mean_have_sexual_relations_with
+32	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+33	a	a	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Question_particle:_roughly_“eh?”,_“is_that_so?”
+34	?	?	PUNCT	_	_	38	punct	_	PunctType=Peri|gloss=Question_mark
+35	Yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+36	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+37	inap	inap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+38	was	was	VERB	_	_	0	root	_	VerbForm=Inf|gloss=Keep_watch,_stay_awake,_guard
+39	inap	inap	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+40	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+41	wan	wan	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_namba_wan_“first/chief”;_wan_wan_“each/individual”
+42	aua	aua	NOUN	_	_	38	npadvmod	_	Number=Sing|gloss=Hour
+43	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+44	a	a	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Question_particle:_roughly_“eh?”,_“is_that_so?”
+45	?	?	PUNCT	_	_	38	punct	_	PunctType=Peri|gloss=Question_mark
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# tpi_text = Jisas i stap long ples i no gat man inap long 40 de , na Satan i traim em . Long dispela taim Jisas i no kaikai na em i hangre .
+1	Jisas	jisas	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+2	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+3	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+4	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+5	ples	ples	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Place,_village,_home_area
+6	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+7	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+8	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+9	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+10	inap	inap	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+11	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+12	40	40	NUM	_	_	_	nummod	_	NumType=Card|gloss=Forty
+13	de	de	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Day
+14	,	,	PUNCT	_	_	_	_	_	gloss=Comma
+15	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+16	Satan	satan	PROPN	_	_	_	pobj	_	Number=Sing|OrigUPOS=NOUN|gloss=Satan
+17	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+18	traim	traim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Try,_test,_tempt;_trial/temptation_in_nominal_uses
+19	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+20	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+21	Long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+22	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+23	taim	taim	NOUN	_	_	_	npadvmod	_	Number=Sing|gloss=Time,_occasion;_when
+24	Jisas	jisas	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Jesus
+25	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+26	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+27	kaikai	kaikai	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Eat;_food,_meal;_produce/crop
+28	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+29	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+30	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+31	hangre	hangre	ADJ	_	_	_	acomp	_	Degree=Pos|gloss=Hungry
+32	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# tpi_text = “ I no gat wanpela wokboi inap i stap aninit long tupela bosman wantaim . Bai em i laikim wanpela na bel nogut long narapela . Bai em i harim tok bilong wanpela na givim baksait long narapela . Yupela i no inap i stap aninit long God na long mani wantaim . ”
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+2	I	i	PART	_	_	_	conj	_	VerbForm=Inf|OrigUPOS=VERB|gloss=Predicate_marker;_no_direct_English_translation
+3	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+4	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+5	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+6	wokboi	wokboi	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Servant;_male_servant_or_attendant
+7	inap	inap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+8	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+9	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+10	aninit	aninit	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Under,_below;_submit/be_subject_to_in_aninit_long…
+11	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+12	tupela	tupela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Two;_they/them,_referring_to_two_people_or_things
+13	bosman	bosman	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Master,_employer,_person_in_charge
+14	wantaim	wantaim	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=With;_together;_both,_in_some_constructions
+15	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+16	Bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+17	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+18	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+19	laikim	laikim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Love;_like;_desire
+20	wanpela	wanpela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+21	na	na	CCONJ	_	_	48	cc	_	ConjType=Cmp|gloss=And;_then
+22	bel	bel	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Belly;_heart,_feelings_or_disposition;_pregnancy_in_gat_bel
+23	nogut	nogut	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Bad,_evil;_badly;_lest/for_fear_that
+24	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+25	narapela	narapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+26	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+27	Bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+28	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+29	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+30	harim	harim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Hear,_listen_to,_heed
+31	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+32	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+33	wanpela	wanpela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+34	na	na	CCONJ	_	_	48	cc	_	ConjType=Cmp|gloss=And;_then
+35	givim	givim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Give
+36	baksait	baksait	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Back;_figuratively_rejection_in_givim_baksait_“reject/turn_away_from”
+37	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+38	narapela	narapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+39	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+40	Yupela	yupela	PRON	_	_	_	nsubj	_	Case=Nom|Person=2|PronType=Prs|gloss=You,_plural
+41	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+42	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+43	inap	inap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+44	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+45	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+46	aninit	aninit	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Under,_below;_submit/be_subject_to_in_aninit_long…
+47	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+48	God	god	PROPN	_	_	_	dobj	_	Number=Sing|gloss=God
+49	na	na	CCONJ	_	_	48	cc	_	ConjType=Cmp|gloss=And;_then
+50	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+51	mani	mani	NOUN	_	_	48	conj	_	Number=Sing|gloss=Money;_coin
+52	wantaim	wantaim	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=With;_together;_both,_in_some_constructions
+53	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+54	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# tpi_text = Na wanpela bilong tupela , em wanpela man nem bilong en Kliopas , em i bekim tok olsem , “ Planti man bilong ol narapela narapela ples nau ol i stap long Jerusalem . Na ating yu wanpela tasol yu no save long ol samting i bin kamap long Jerusalem long dispela taim ? ”
+1	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+2	wanpela	wanpela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+3	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+4	tupela	tupela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Two;_they/them,_referring_to_two_people_or_things
+5	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+6	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+7	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+8	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+9	nem	nem	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Name
+10	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+11	en	en	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Him,_her,_it,_especially_after_bilong_or_long
+12	Kliopas	kliopas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Cleopas
+13	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+14	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+15	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+16	bekim	bekim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Answer,_respond;_repay,_return
+17	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+18	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+19	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+20	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+21	Planti	planti	DET	_	_	_	_	_	OrigUPOS=unk|gloss=Many,_much;_a_lot,_greatly
+22	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+23	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+24	ol	ol	DET	_	_	_	pobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|OrigUPOS=PRON|gloss=They/them;_plural_marker_before_nouns
+25	narapela	narapela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+26	narapela	narapela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=Another,_other;_another_one
+27	ples	ples	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Place,_village,_home_area
+28	nau	nau	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Now;_then,_at_this_point
+29	ol	ol	PRON	_	_	_	pobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|gloss=They/them;_plural_marker_before_nouns
+30	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+31	stap	stap	VERB	_	_	_	advmod	_	PronType=Dem|OrigUPOS=ADV|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+32	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+33	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Jerusalem
+34	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+35	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+36	ating	ating	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Perhaps;_introduces_tentative_or_rhetorical_questions
+37	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+38	wanpela	wanpela	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+39	tasol	tasol	ADV	_	_	_	amod	_	Degree=Pos|OrigUPOS=ADJ|gloss=Only,_just;_but
+40	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+41	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+42	save	save	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Know,_understand;_knowledge;_habitual_marker_before_a_verb
+43	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+44	ol	ol	DET	_	_	_	pobj	_	Case=Acc|Number=Plur|Person=3|PronType=Prs|OrigUPOS=PRON|gloss=They/them;_plural_marker_before_nouns
+45	samting	samting	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Thing,_matter;_something
+46	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+47	bin	bin	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Past-tense_marker
+48	kamap	kamap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Become,_happen,_appear,_arise
+49	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+50	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Jerusalem
+51	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+52	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+53	taim	taim	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Time,_occasion;_when
+54	?	?	PUNCT	_	_	_	_	_	gloss=Question_mark
+55	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# tpi_text = Orait Jisas i tokim tupela olsem , “ Yutupela kam lukim . ” Orait tupela i go na i lukim haus em i stap long en . Na long dispela de tupela i stap wantaim em . Long wanem , em i olsem 4 klok long apinun .
+1	Orait	orait	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Then,_so,_all_right;_well/restored_in_kamap_orait
+2	Jisas	jisas	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Jesus
+3	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+4	tokim	tokim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Tell;_say_to
+5	tupela	tupela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Two;_they/them,_referring_to_two_people_or_things
+6	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+8	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+9	Yutupela	yutupela	PRON	_	_	_	relcl	_	Aspect=Prog|Tense=Pres|VerbForm=Part|OrigUPOS=VERB|gloss=You_two
+10	kam	kam	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Come
+11	lukim	lukim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=See,_look_at
+12	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+13	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+14	Orait	orait	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Then,_so,_all_right;_well/restored_in_kamap_orait
+15	tupela	tupela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Two;_they/them,_referring_to_two_people_or_things
+16	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+17	go	go	VERB	_	_	_	advcl	_	Tense=Past|VerbForm=Fin|gloss=Go;_move_away
+18	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+19	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+20	lukim	lukim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=See,_look_at
+21	haus	haus	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=House,_building
+22	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+23	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+24	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+25	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+26	en	en	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Him,_her,_it,_especially_after_bilong_or_long
+27	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+28	Na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+29	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+30	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+31	de	de	NOUN	_	_	_	pobj	_	Number=Sing|gloss=Day
+32	tupela	tupela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Two;_they/them,_referring_to_two_people_or_things
+33	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+34	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+35	wantaim	wantaim	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=With;_together;_both,_in_some_constructions
+36	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+37	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+38	Long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+39	wanem	wanem	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=What,_which;_occurs_in_long_wanem_“because/why”_and_olsem_wanem_“how”
+40	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+41	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+42	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+43	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+44	4	4	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=Four
+45	klok	klok	NOUN	_	_	_	attr	_	Number=Sing|gloss=O’clock,_as_in_4_klok
+46	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+47	apinun	apinun	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Afternoon/evening;_no_greeting_use_in_this_corpus
+48	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# tpi_text = “ God i gat wanpela Pikinini tasol i stap . Tasol God i laikim tumas olgeta manmeri bilong graun , olsem na em i givim dispela wanpela Pikinini long ol . Em i mekim olsem bilong olgeta manmeri i bilip long em ol i no ken lus . Nogat . Bai ol i kisim laip i stap gut oltaim oltaim .
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+2	God	god	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+3	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+4	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+5	wanpela	wanpela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+6	Pikinini	pikinini	NOUN	_	_	_	appos	_	Number=Sing|OrigUPOS=PROPN|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+7	tasol	tasol	ADV	_	_	_	conj	_	gloss=Only,_just;_but
+8	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+9	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+10	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+11	Tasol	tasol	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=Only,_just;_but
+12	God	god	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+13	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+14	laikim	laikim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Love;_like;_desire
+15	tumas	tumas	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Very_much;_greatly;_excessively
+16	olgeta	olgeta	DET	_	_	_	_	_	OrigUPOS=unk|gloss=All,_every;_all_of_them;_completely
+17	manmeri	manmeri	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=People;_men_and_women
+18	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+19	graun	graun	NOUN	_	_	_	dobj	_	Number=Sing|gloss=Ground,_soil,_land;_earth/world
+20	,	,	PUNCT	_	_	25	punct	_	PunctType=Comm|gloss=Comma
+21	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+22	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+23	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+24	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+25	givim	givim	VERB	_	_	_	ccomp	_	Tense=Past|VerbForm=Fin|gloss=Give
+26	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+27	wanpela	wanpela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+28	Pikinini	pikinini	NOUN	_	_	_	appos	_	Number=Sing|OrigUPOS=PROPN|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+29	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+30	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+31	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+32	Em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+33	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+34	mekim	mekim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Do,_make,_cause
+35	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+36	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+37	olgeta	olgeta	DET	_	_	_	_	_	OrigUPOS=unk|gloss=All,_every;_all_of_them;_completely
+38	manmeri	manmeri	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=People;_men_and_women
+39	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+40	bilip	bilip	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Believe,_trust;_faith/belief
+41	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+42	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+43	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+44	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+45	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+46	ken	ken	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can,_may;_permission_or_possibility
+47	lus	lus	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be_lost,_perish,_disappear;_be_wasted/come_to_nothing
+48	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+49	Nogat	nogat	PART	_	_	_	_	_	OrigUPOS=unk|gloss=No;_not_so;_“not”_in_o_nogat_“or_not”;_absence/non-existence
+50	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+51	Bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+52	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+53	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+54	kisim	kisim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Take,_receive,_get;_kisim_bek_means_save/redeem
+55	laip	laip	NOUN	_	_	_	dobj	_	Number=Sing|gloss=Life
+56	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+57	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+58	gut	gut	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Well,_carefully,_properly;_in_a_good_condition
+59	oltaim	oltaim	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Always,_continually
+60	oltaim	oltaim	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Always,_continually
+61	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# tpi_text = Tasol Devit em i profet , na em i save , God i bin tok tru antap olsem , ‘ Bihain bai mi mekim wanpela bilong ol lain pikinini bilong yu i kamap king olsem yu . ’
+1	Tasol	tasol	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=Only,_just;_but
+2	Devit	devit	PROPN	_	_	_	poss	_	Number=Sing|gloss=David
+3	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+4	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+5	profet	profet	NOUN	_	_	_	attr	_	Number=Sing|gloss=Prophet
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+7	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+8	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+9	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+10	save	save	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Know,_understand;_knowledge;_habitual_marker_before_a_verb
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+12	God	god	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+13	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+14	bin	bin	AUX	_	_	_	aux	_	Tense=Past|VerbForm=Fin|gloss=Past-tense_marker
+15	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+16	tru	tru	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Very,_really,_indeed;_true
+17	antap	antap	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Above,_up,_on_top;_high
+18	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+19	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+20	‘	‘	PUNCT	_	_	_	_	_	gloss=Opening_single_quotation_mark
+21	Bihain	bihain	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Later,_afterwards,_behind;_following/next_in_time_expressions
+22	bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+23	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+24	mekim	mekim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Do,_make,_cause
+25	wanpela	wanpela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+26	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+27	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+28	lain	lain	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Group,_crowd,_people,_descendants
+29	pikinini	pikinini	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+30	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+31	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+32	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+33	kamap	kamap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Become,_happen,_appear,_arise
+34	king	king	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=King
+35	olsem	olsem	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+36	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+37	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+38	’	’	PUNCT	_	_	_	_	_	gloss=Closing_single_quotation_mark
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# tpi_text = Taun Lida i stap klostu long Jopa , na ol disaipel i bin harim tok olsem Pita i stap long Lida . Olsem na ol i salim tupela man i go bringim tok long en olsem , “ Plis , yu kam hariap long mipela . Yu no ken wet . ”
+1	Taun	taun	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Town,_city
+2	Lida	lida	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Leader
+3	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+4	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+5	klostu	klostu	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Near,_nearby;_almost
+6	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+7	Jopa	jopa	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Joppa
+8	,	,	PUNCT	_	_	27	punct	_	PunctType=Comm|gloss=Comma
+9	na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+10	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+11	disaipel	disaipel	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Disciple
+12	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+13	bin	bin	AUX	_	_	_	aux	_	Tense=Past|VerbForm=Fin|gloss=Past-tense_marker
+14	harim	harim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Hear,_listen_to,_heed
+15	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+16	olsem	olsem	SCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+17	Pita	pita	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=Peter
+18	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+19	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+20	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+21	Lida	lida	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Leader
+22	.	.	PUNCT	_	_	_	_	_	gloss=Full_stop
+23	Olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+24	na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+25	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+26	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+27	salim	salim	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=Send
+28	tupela	tupela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Two;_they/them,_referring_to_two_people_or_things
+29	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+30	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+31	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+32	bringim	bringim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Bring
+33	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+34	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+35	en	en	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Him,_her,_it,_especially_after_bilong_or_long
+36	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+37	,	,	PUNCT	_	_	27	punct	_	PunctType=Comm|gloss=Comma
+38	“	“	PUNCT	_	_	27	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+39	Plis	plis	INTJ	_	_	42	intj	_	gloss=Please,_introducing_a_request
+40	,	,	PUNCT	_	_	27	punct	_	PunctType=Comm|gloss=Comma
+41	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+42	kam	kam	VERB	_	_	27	xcomp	_	VerbForm=Inf|gloss=Come
+43	hariap	hariap	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Quickly;_hurry/be_quick
+44	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+45	mipela	mipela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_excluding_the_addressee
+46	.	.	PUNCT	_	_	_	_	_	gloss=Full_stop
+47	Yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+48	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+49	ken	ken	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can,_may;_permission_or_possibility
+50	wet	wet	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Wait
+51	.	.	PUNCT	_	_	_	_	_	gloss=Full_stop
+52	”	”	PUNCT	_	_	27	punct	_	PunctSide=Fin|PunctType=Quot|gloss=Closing_quotation_mark
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# tpi_text = “ Long dispela taim stret , tripela man i kam kamap long dispela haus mipela i stap long en . Wanpela man i stap long Sisaria em i bin salim ol i kam long mi .
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|gloss=Opening_quotation_mark
+2	Long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+3	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+4	taim	taim	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Time,_occasion;_when
+5	stret	stret	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Correct,_right;_exactly,_directly,_properly
+6	,	,	PUNCT	_	_	_	_	_	gloss=Comma
+7	tripela	tripela	NUM	_	_	_	nummod	_	NumType=Card|gloss=Three
+8	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+9	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+10	kam	kam	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Come
+11	kamap	kamap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Become,_happen,_appear,_arise
+12	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+13	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+14	haus	haus	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=House,_building
+15	mipela	mipela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_excluding_the_addressee
+16	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+17	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+18	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+19	en	en	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Him,_her,_it,_especially_after_bilong_or_long
+20	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+21	Wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+22	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+23	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+24	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+25	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+26	Sisaria	sisaria	PROPN	_	_	_	pobj	_	Number=Sing|gloss=Caesarea
+27	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+28	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+29	bin	bin	AUX	_	_	30	aux	_	Tense=Past|VerbForm=Fin|gloss=Past-tense_marker
+30	salim	salim	VERB	_	_	_	relcl	_	Aspect=Perf|Tense=Past|VerbForm=Part|gloss=Send
+31	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+32	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+33	kam	kam	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Come
+34	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+35	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+36	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# tpi_text = Bikpela lain manmeri i stap , na ol i singaut nabaut na i mekim ol narapela narapela tok . Ol i mekim bikpela nois tumas , na ofisa i no inap harim as bilong tok . Olsem na em i tokim ol soldia long bringim Pol i go insait long haus bilong ol .
+1	Bikpela	bikpela	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Big,_great,_large;_Lord_when_used_as_a_title
+2	lain	lain	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Group,_crowd,_people,_descendants
+3	manmeri	manmeri	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=People;_men_and_women
+4	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+5	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+7	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+8	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+9	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+10	singaut	singaut	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Call_out,_shout
+11	nabaut	nabaut	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Around,_about;_aimlessly/indiscriminately
+12	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+13	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+14	mekim	mekim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Do,_make,_cause
+15	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+16	narapela	narapela	DET	_	_	_	conj	_	OrigUPOS=PRON|gloss=Another,_other;_another_one
+17	narapela	narapela	DET	_	_	_	conj	_	OrigUPOS=PRON|gloss=Another,_other;_another_one
+18	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+19	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+20	Ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+21	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+22	mekim	mekim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Do,_make,_cause
+23	bikpela	bikpela	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Big,_great,_large;_Lord_when_used_as_a_title
+24	nois	nois	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Noise
+25	tumas	tumas	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Very_much;_greatly;_excessively
+26	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+27	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+28	ofisa	ofisa	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Officer,_official
+29	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+30	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+31	inap	inap	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+32	harim	harim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Hear,_listen_to,_heed
+33	as	as	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Meaning,_reason,_source,_base;_origin_in_as_ples
+34	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+35	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+36	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+37	Olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+38	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+39	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+40	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+41	tokim	tokim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Tell;_say_to
+42	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+43	soldia	soldia	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Soldier
+44	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+45	bringim	bringim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Bring
+46	Pol	pol	PROPN	_	_	_	nsubjpass	_	Number=Sing|gloss=Paul
+47	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+48	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+49	insait	insait	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Inside,_within;_usually_followed_by_long
+50	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+51	haus	haus	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=House,_building
+52	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+53	ol	ol	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+54	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# tpi_text = Mi save long wanpela man bilong Krais , na 14 yia bipo God i kisim em i go antap inap long namba 3 heven . Ating em i stap long bodi o em i lusim bodi , em mi no save . God tasol i save .
+1	Mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+2	save	save	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Know,_understand;_knowledge;_habitual_marker_before_a_verb
+3	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+4	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+5	man	man	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Man,_person;_husband_in_man_bilong…
+6	bilong	bilong	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Of,_belonging_to;_for/to,_introducing_a_purpose
+7	Krais	krais	PROPN	_	_	_	_	_	OrigUPOS=unk|gloss=Christ
+8	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+9	na	na	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=And;_then
+10	14	14	NUM	_	_	11	nummod	_	NumType=Card|gloss=Fourteen
+11	yia	yia	NOUN	_	_	_	npadvmod	_	Number=Plur|gloss=Year
+12	bipo	bipo	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Previously,_formerly,_long_ago
+13	God	god	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+14	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+15	kisim	kisim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Take,_receive,_get;_kisim_bek_means_save/redeem
+16	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+17	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+18	go	go	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Go;_move_away
+19	antap	antap	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Above,_up,_on_top;_high
+20	inap	inap	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=Can/be_able_to;_sufficient/worthy;_up_to/until_in_inap_long…
+21	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+22	namba	namba	ADJ	_	_	_	_	_	OrigUPOS=unk|gloss=Authority,_status/rank;_ordinal-forming_marker_before_a_numeral
+23	3	3	NUM	_	_	24	amod	_	Degree=Pos|OrigUPOS=ADJ|gloss=Three;_part_of_“third”_in_namba_3
+24	heven	heven	NOUN	_	_	_	pobj	_	Number=Sing|OrigUPOS=PROPN|gloss=Heaven
+25	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+26	Ating	ating	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Perhaps;_introduces_tentative_or_rhetorical_questions
+27	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+28	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+29	stap	stap	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Be,_stay,_live;_marks_continuing_action_after_another_verb
+30	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+31	bodi	bodi	NOUN	_	_	_	pobj	_	Number=Sing|gloss=Body
+32	o	o	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=Or
+33	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+34	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+35	lusim	lusim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Leave,_release,_abandon;_forgive_in_lusim_sin/rong
+36	bodi	bodi	NOUN	_	_	_	pobj	_	Number=Sing|gloss=Body
+37	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+38	em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+39	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+40	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+41	save	save	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Know,_understand;_knowledge;_habitual_marker_before_a_verb
+42	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+43	God	god	PROPN	_	_	_	nsubj	_	Number=Sing|gloss=God
+44	tasol	tasol	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Only,_just;_but
+45	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+46	save	save	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Know,_understand;_knowledge;_habitual_marker_before_a_verb
+47	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# tpi_text = God i gat wanpela Pikinini tasol , na em i salim dispela Pikinini i kam long graun , bai yumi kisim laip long em . Long dispela pasin God i soim yumi olsem em i laikim yumi tru .
+1	God	god	PROPN	_	_	31	nsubj	_	Number=Sing|gloss=God
+2	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+3	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+4	wanpela	wanpela	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+5	Pikinini	pikinini	NOUN	_	_	_	conj	_	Number=Sing|OrigUPOS=PROPN|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+6	tasol	tasol	ADV	_	_	5	advmod	_	gloss=Only,_just;_but
+7	,	,	PUNCT	_	_	_	_	_	gloss=Comma
+8	na	na	CCONJ	_	_	_	cc	_	ConjType=Cmp|gloss=And;_then
+9	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+10	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+11	salim	salim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Send
+12	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+13	Pikinini	pikinini	NOUN	_	_	_	conj	_	Number=Sing|OrigUPOS=PROPN|gloss=Child,_offspring;_seed/fruit_in_plant_expressions
+14	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+15	kam	kam	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Come
+16	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+17	graun	graun	NOUN	_	_	_	pobj	_	Number=Sing|gloss=Ground,_soil,_land;_earth/world
+18	,	,	PUNCT	_	_	_	_	_	gloss=Comma
+19	bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+20	yumi	yumi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_including_the_addressee
+21	kisim	kisim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Take,_receive,_get;_kisim_bek_means_save/redeem
+22	laip	laip	NOUN	_	_	_	dobj	_	Number=Sing|gloss=Life
+23	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+24	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+25	.	.	PUNCT	_	_	31	punct	_	PunctType=Peri|gloss=Full_stop
+26	Long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+27	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+28	pasin	pasin	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Behaviour,_way,_practice,_custom
+29	God	god	PROPN	_	_	31	nsubj	_	Number=Sing|gloss=God
+30	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+31	soim	soim	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|gloss=Show,_reveal
+32	yumi	yumi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_including_the_addressee
+33	olsem	olsem	SCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+34	em	em	PRON	_	_	_	pobj	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+35	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+36	laikim	laikim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Love;_like;_desire
+37	yumi	yumi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_including_the_addressee
+38	tru	tru	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Very,_really,_indeed;_true
+39	.	.	PUNCT	_	_	31	punct	_	PunctType=Peri|gloss=Full_stop
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# tpi_text = Tasol meri , mi gat wanpela tok mi laik bai yu mas bihainim . Em i olsem , yumi wan wan i mas laikim tru ol arapela . I no olsem mi givim nupela lo long yu . Nogat . Bipo tru yumi kisim dispela lo .
+1	Tasol	tasol	CCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=Only,_just;_but
+2	meri	meri	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Woman;_wife
+3	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+4	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+5	gat	gat	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Have;_there_is/are;_forms_expressions_such_as_gat_bel_“be_pregnant”
+6	wanpela	wanpela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=One;_a/an;_a_particular_person_or_thing
+7	tok	tok	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Say,_speak;_word,_statement,_message,_teaching
+8	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+9	laik	laik	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Want,_intend;_desire;_be_about_to
+10	bai	bai	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Will;_future_or_prospective_marker
+11	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+12	mas	mas	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Must,_have_to
+13	bihainim	bihainim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Follow,_obey
+14	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+15	Em	em	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=He,_she,_it;_him,_her;_sometimes_emphatic_“that_is…”
+16	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+17	olsem	olsem	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+18	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm|gloss=Comma
+19	yumi	yumi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_including_the_addressee
+20	wan	wan	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_namba_wan_“first/chief”;_wan_wan_“each/individual”
+21	wan	wan	NUM	_	_	_	_	_	OrigUPOS=unk|gloss=One;_namba_wan_“first/chief”;_wan_wan_“each/individual”
+22	i	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+23	mas	mas	AUX	_	_	_	_	_	OrigUPOS=unk|gloss=Must,_have_to
+24	laikim	laikim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Love;_like;_desire
+25	tru	tru	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Very,_really,_indeed;_true
+26	ol	ol	DET	_	_	_	_	_	OrigUPOS=unk|gloss=They/them;_plural_marker_before_nouns
+27	arapela	arapela	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=Other,_another;_others
+28	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+29	I	i	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Predicate_marker;_no_direct_English_translation
+30	no	no	PART	_	_	_	_	_	OrigUPOS=unk|gloss=Not
+31	olsem	olsem	SCONJ	_	_	_	_	_	OrigUPOS=unk|gloss=Thus,_like_this;_like;_that,_introducing_reported_speech_or_a_clause
+32	mi	mi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=I/me
+33	givim	givim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Give
+34	nupela	nupela	ADJ	_	_	_	amod	_	Degree=Pos|gloss=New
+35	lo	lo	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Law;_commandment
+36	long	long	ADP	_	_	_	_	_	OrigUPOS=unk|gloss=At,_in,_on,_to,_from,_about;_also_introduces_clauses_in_some_constructions
+37	yu	yu	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=You,_singular
+38	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+39	Nogat	nogat	PART	_	_	_	_	_	OrigUPOS=unk|gloss=No;_not_so;_“not”_in_o_nogat_“or_not”;_absence/non-existence
+40	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+41	Bipo	bipo	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Previously,_formerly,_long_ago
+42	tru	tru	ADV	_	_	_	_	_	OrigUPOS=unk|gloss=Very,_really,_indeed;_true
+43	yumi	yumi	PRON	_	_	_	_	_	OrigUPOS=unk|gloss=We/us,_including_the_addressee
+44	kisim	kisim	VERB	_	_	_	_	_	OrigUPOS=unk|gloss=Take,_receive,_get;_kisim_bek_means_save/redeem
+45	dispela	dispela	DET	_	_	_	_	_	OrigUPOS=unk|gloss=This/that;_this/that_one
+46	lo	lo	NOUN	_	_	_	_	_	OrigUPOS=unk|gloss=Law;_commandment
+47	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|gloss=Full_stop
+

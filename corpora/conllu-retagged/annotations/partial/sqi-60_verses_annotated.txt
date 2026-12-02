@@ -1,0 +1,1576 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: sqi, Language: Albanian, Number of verses: 60
+## Contributors: # Acosta Andreana Cain: andreana001 AT e DOT ntu DOT edu DOT sg #
+
+# sent_id = 40026038
+# ref_id = Matthew 26:38
+# eng_text = Then he said to them , " My soul is exceedingly sorrowful , even to death . Stay here , and watch with me . "
+# sqi_text = Atëherë u tha : « Shpirti im është i trishtuar deri në vdekje . Qëndroni këtu dhe rrini zgjuar me mua » .
+1	Atëherë	atëherë	ADV	_	_	_	_	_	gloss=aked
+2	u	u	PRON	_	_	_	_	_	gloss=up
+3	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	Shpirti	shpirti	NOUN	_	_	0	root	_	gloss=Stay|VerbForm=Inf
+7	im	im	DET	_	_	_	_	_	gloss=my
+8	është	është	AUX	_	_	15	auxpass	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+9	i	i	DET	_	_	_	_	_	gloss=kn
+10	trishtuar	trishtuar	ADJ	_	_	20	pobj	_	gloss=grief|Number=Sing
+11	deri	deri	ADP	_	_	3	ccomp	_	gloss=crushed|Aspect=Perf|Tense=Past|VerbForm=Part
+12	në	në	ADP	_	_	_	_	_	gloss=into
+13	vdekje	vdekje	NOUN	_	_	_	pobj	_	gloss=death|Number=Sing
+14	.	.	PUNCT	_	_	_	_	_
+15	Qëndroni	qëndroni	VERB	_	_	3	ccomp	_	gloss=crushed|Aspect=Perf|Tense=Past|VerbForm=Part
+16	këtu	këtu	ADV	_	_	18	advmod	_	gloss=here|PronType=Dem
+17	dhe	dhe	CCONJ	_	_	18	cc	_	gloss=and|ConjType=Cmp
+18	rrini	rrini	VERB	_	_	0	root	_	gloss=Stay|VerbForm=Inf
+19	zgjuar	zgjuar	ADJ	_	_	_	xcomp	_	gloss=watch|Number=Sing
+20	me	me	ADP	_	_	19	prep	_	gloss=with
+21	mua	mua	PRON	_	_	20	pobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+22	»	»	PUNCT	_	_	18	punct	_	PunctSide=Fin|PunctType=Quot
+23	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40026041
+# ref_id = Matthew 26:41
+# eng_text = Watch and pray , that you don't enter into temptation . The spirit indeed is willing , but the flesh is weak . "
+# sqi_text = Rrini zgjuar dhe lutuni që të mos bini në tundim , se shpirti është i gatshëm , por trupi është i dobët » .
+1	Rrini	rrini	VERB	_	_	_	_	_	gloss=Sit
+2	zgjuar	zgjuar	ADJ	_	_	_	dobj	_	gloss=watch|Number=Sing
+3	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+4	lutuni	lutuni	VERB	_	_	14	acomp	_	gloss=weak|Degree=Pos
+5	që	që	SCONJ	_	_	_	_	_	gloss=who
+6	të	të	PART	_	_	_	_	_	gloss=be
+7	mos	mos	PART	_	_	_	_	_	gloss=look
+8	bini	bini	VERB	_	_	_	pobj	_	gloss=temptation|Number=Sing
+9	në	në	ADP	_	_	_	_	_	gloss=into
+10	tundim	tundim	NOUN	_	_	14	acomp	_	gloss=weak|Degree=Pos
+11	,	,	PUNCT	_	_	14	punct	_	PunctType=Comm
+12	se	se	SCONJ	_	_	_	mark	_	gloss=that
+13	shpirti	shpirti	NOUN	_	_	_	pobj	_	gloss=spirit|Number=Sing
+14	është	është	AUX	_	_	14	conj	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+15	i	i	DET	_	_	_	_	_	gloss=kn
+16	gatshëm	gatshëm	ADJ	_	_	14	acomp	_	gloss=weak|Degree=Pos
+17	,	,	PUNCT	_	_	14	punct	_	PunctType=Comm
+18	por	por	CCONJ	_	_	20	cc	_	gloss=but|ConjType=Cmp
+19	trupi	trupi	NOUN	_	_	20	nsubj	_	gloss=body|Number=Sing
+20	është	është	AUX	_	_	20	conj	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+21	i	i	DET	_	_	_	_	_	gloss=kn
+22	dobët	dobët	ADJ	_	_	_	pobj	_	gloss=temptation|Number=Sing
+23	»	»	PUNCT	_	_	20	punct	_	PunctSide=Fin|PunctType=Quot
+24	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40017010
+# ref_id = Matthew 17:10
+# eng_text = His disciples asked him , saying , " Then why do the scribes say that Elijah must come first ?
+# sqi_text = Atëherë dishepujt e pyetën : « Përse thonë skribët se duhet të vijë më parë Elia ? » .
+1	Atëherë	atëherë	ADV	_	_	_	_	_	gloss=aked
+2	dishepujt	dishepujt	NOUN	_	_	_	nsubj	_	gloss=disciples|Number=Plur
+3	e	e	PRON	_	_	_	_	_	gloss=it
+4	pyetën	pyetën	VERB	_	_	_	ccomp	_	gloss=insist|Tense=Pres|VerbForm=Fin
+5	:	:	PUNCT	_	_	_	_	_
+6	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+7	Përse	përse	ADV	_	_	8	advmod	_	gloss=Why
+8	thonë	thonë	VERB	_	_	_	ccomp	_	gloss=insist|Tense=Pres|VerbForm=Fin
+9	skribët	skribët	NOUN	_	_	8	nsubj	_	gloss=teachers|Number=Plur
+10	se	se	SCONJ	_	_	_	mark	_	gloss=that
+11	duhet	duhet	VERB	_	_	_	_	_	gloss=ought
+12	të	të	PART	_	_	_	_	_	gloss=be
+13	vijë	vijë	VERB	_	_	_	advcl	_	gloss=comes|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+14	më	më	ADV	_	_	_	_	_	gloss=me
+15	parë	parë	ADV	_	_	_	_	_	gloss=seen
+16	Elia	elia	PROPN	_	_	_	nsubj	_	gloss=Elijah|Number=Sing
+17	?	?	PUNCT	_	_	_	_	_	gloss=top
+18	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+19	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40022037
+# ref_id = Matthew 22:37
+# eng_text = Jesus said to him , " ' You shall love the Lord your God with all your heart , and with all your soul , and with all your mind . '
+# sqi_text = Jezui i tha : « Duaje Zotin , Perëndinë tënd me gjithë zemrën tënde , me gjithë shpirtin tënd dhe me gjithë mendjen tënde .
+1	Jezui	jezui	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=kn
+3	tha	tha	VERB	_	_	_	_	_	gloss=told
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	Duaje	duaje	VERB	_	_	_	conj	_	gloss=soul|Number=Sing
+7	Zotin	zotin	NOUN	_	_	_	_	_	gloss=serving
+8	,	,	PUNCT	_	_	18	punct	_	PunctType=Comm
+9	Perëndinë	perëndinë	PROPN	_	_	_	_	_	gloss=rej
+10	tënd	tënd	DET	_	_	_	_	_	gloss=private
+11	me	me	ADP	_	_	_	prep	_	gloss=with
+12	gjithë	gjithë	DET	_	_	23	det	_	gloss=all
+13	zemrën	zemrën	NOUN	_	_	18	conj	_	gloss=mind|Number=Sing
+14	tënde	tënde	DET	_	_	_	_	_	gloss=cons
+15	,	,	PUNCT	_	_	18	punct	_	PunctType=Comm
+16	me	me	ADP	_	_	_	prep	_	gloss=with
+17	gjithë	gjithë	DET	_	_	23	det	_	gloss=all
+18	shpirtin	shpirtin	NOUN	_	_	_	conj	_	gloss=soul|Number=Sing
+19	tënd	tënd	DET	_	_	_	_	_	gloss=private
+20	dhe	dhe	CCONJ	_	_	18	cc	_	gloss=and|ConjType=Cmp
+21	me	me	ADP	_	_	_	prep	_	gloss=with
+22	gjithë	gjithë	DET	_	_	23	det	_	gloss=all
+23	mendjen	mendjen	NOUN	_	_	18	conj	_	gloss=mind|Number=Sing
+24	tënde	tënde	DET	_	_	_	_	_	gloss=cons
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40014029
+# ref_id = Matthew 14:29
+# eng_text = He said , " Come ! " Peter went down from the boat , and walked on the waters to come to Jesus .
+# sqi_text = Jezui i tha : « Eja ! » . Pjetri zbriti nga varka , eci mbi ujë dhe shkoi te Jezui ,
+1	Jezui	jezui	PROPN	_	_	_	pobj	_	gloss=Jesus|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=kn
+3	tha	tha	VERB	_	_	_	_	_	gloss=told
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	Eja	eja	VERB	_	_	_	_	_	gloss=Lamb
+7	!	!	PUNCT	_	_	_	_	_	gloss=buy
+8	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+9	.	.	PUNCT	_	_	_	_	_
+10	Pjetri	pjetri	PROPN	_	_	19	nsubj	_	gloss=Peter|Number=Sing
+11	zbriti	zbriti	VERB	_	_	_	_	_	gloss=mur
+12	nga	nga	ADP	_	_	_	_	_	gloss=from
+13	varka	varka	NOUN	_	_	_	_	_	gloss=boats
+14	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+15	eci	eci	VERB	_	_	_	_	_	gloss=sed
+16	mbi	mbi	ADP	_	_	19	prep	_	gloss=over
+17	ujë	ujë	NOUN	_	_	_	pobj	_	gloss=water|Number=Sing
+18	dhe	dhe	CCONJ	_	_	19	cc	_	gloss=and|ConjType=Cmp
+19	shkoi	shkoi	VERB	_	_	0	root	_	gloss=went|Tense=Past|VerbForm=Fin
+20	te	te	ADP	_	_	_	_	_	gloss=visit
+21	Jezui	jezui	PROPN	_	_	_	pobj	_	gloss=Jesus|Number=Sing
+22	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+
+# sent_id = 41010012
+# ref_id = Mark 10:12
+# eng_text = If a woman herself divorces her husband , and marries another , she commits adultery . "
+# sqi_text = dhe kushdo që e ndan burrin e vet dhe martohet me një tjetër , bën tradhti bashkëshortore » .
+1	dhe	dhe	CCONJ	_	_	15	cc	_	gloss=and|ConjType=Cmp
+2	kushdo	kushdo	PRON	_	_	_	advcl	_	gloss=divorces|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+3	që	që	PRON	_	_	_	_	_	gloss=who
+4	e	e	PRON	_	_	_	_	_	gloss=it
+5	ndan	ndan	VERB	_	_	_	advcl	_	gloss=divorces|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+6	burrin	burrin	NOUN	_	_	15	dobj	_	gloss=husband|Number=Sing
+7	e	e	DET	_	_	_	_	_	gloss=it
+8	vet	vet	DET	_	_	15	conj	_	gloss=marries|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+9	dhe	dhe	CCONJ	_	_	15	cc	_	gloss=and|ConjType=Cmp
+10	martohet	martohet	VERB	_	_	15	conj	_	gloss=marries|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+11	me	me	ADP	_	_	_	_	_	gloss=with
+12	një	një	DET	_	_	_	det	_	gloss=a|Definite=Ind|PronType=Art
+13	tjetër	tjetër	ADJ	_	_	_	_	_	gloss=another
+14	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+15	bën	bën	VERB	_	_	_	advcl	_	gloss=divorces|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+16	tradhti	tradhti	NOUN	_	_	_	dobj	_	gloss=adultery|Number=Sing
+17	bashkëshortore	bashkëshortore	ADJ	_	_	_	dobj	_	gloss=adultery|Number=Sing
+18	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+19	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41013029
+# ref_id = Mark 13:29
+# eng_text = even so you also , when you see these things coming to pass , know that it is near , at the doors .
+# sqi_text = Kështu edhe ju , kur të shihni se po ndodhin këto gjëra , ta dini se fundi është afër , te dera .
+1	Kështu	kështu	ADV	_	_	_	_	_	gloss=sion
+2	edhe	edhe	ADV	_	_	_	_	_	gloss=hate
+3	ju	ju	PRON	_	_	15	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+4	,	,	PUNCT	_	_	18	punct	_	PunctType=Comm
+5	kur	kur	SCONJ	_	_	7	advmod	_	gloss=when
+6	të	të	PART	_	_	_	_	_	gloss=be
+7	shihni	shihni	VERB	_	_	15	advcl	_	gloss=see|Tense=Pres|VerbForm=Fin
+8	se	se	SCONJ	_	_	18	mark	_	gloss=that
+9	po	po	PART	_	_	_	_	_	gloss=going
+10	ndodhin	ndodhin	VERB	_	_	7	ccomp	_	gloss=taking|Aspect=Prog|Tense=Pres|VerbForm=Part
+11	këto	këto	DET	_	_	12	det	_	gloss=these|Number=Plur|PronType=Dem
+12	gjëra	gjëra	NOUN	_	_	10	nsubj	_	gloss=things|Number=Plur
+13	,	,	PUNCT	_	_	18	punct	_	PunctType=Comm
+14	ta	ta	PRON	_	_	_	_	_	gloss=ving
+15	dini	dini	VERB	_	_	0	root	_	gloss=know|VerbForm=Inf
+16	se	se	SCONJ	_	_	18	mark	_	gloss=that
+17	fundi	fundi	NOUN	_	_	_	_	_	gloss=end
+18	është	është	AUX	_	_	15	ccomp	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+19	afër	afër	ADV	_	_	18	acomp	_	gloss=near|Degree=Pos
+20	,	,	PUNCT	_	_	18	punct	_	PunctType=Comm
+21	te	te	ADP	_	_	_	_	_	gloss=visit
+22	dera	dera	NOUN	_	_	_	pobj	_	gloss=door|Number=Sing
+23	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41007028
+# ref_id = Mark 7:28
+# eng_text = But she answered him , " Yes , Lord . For even the dogs under the table eat the children's crumbs . "
+# sqi_text = Ajo u përgjigj : « Zot , edhe qentë nën tryezë hanë thërrimet e fëmijëve ! » .
+1	Ajo	ajo	PRON	_	_	3	nsubj	_	gloss=She|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs
+2	u	u	PRON	_	_	_	_	_	gloss=up
+3	përgjigj	përgjigj	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	Zot	zot	PROPN	_	_	_	npadvmod	_	gloss=Lord|Number=Sing
+7	,	,	PUNCT	_	_	6	punct	_	PunctType=Comm
+8	edhe	edhe	ADV	_	_	_	_	_	gloss=hate
+9	qentë	qentë	NOUN	_	_	_	_	_
+10	nën	nën	ADP	_	_	_	prep	_	gloss=under
+11	tryezë	tryezë	NOUN	_	_	_	_	_	gloss=perfume
+12	hanë	hanë	VERB	_	_	_	dobj	_	gloss=scraps|Number=Plur
+13	thërrimet	thërrimet	NOUN	_	_	_	_	_
+14	e	e	DET	_	_	_	_	_	gloss=it
+15	fëmijëve	fëmijëve	NOUN	_	_	_	dobj	_	gloss=scraps|Number=Plur
+16	!	!	PUNCT	_	_	_	_	_	gloss=buy
+17	»	»	PUNCT	_	_	3	punct	_	PunctSide=Fin|PunctType=Quot
+18	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41006024
+# ref_id = Mark 6:24
+# eng_text = She went out , and said to her mother , " What shall I ask ? " She said , " The head of John the Baptizer . "
+# sqi_text = Ajo doli dhe i tha së ëmës : « Çfarë të kërkoj ? » . Ajo i tha : « Kokën e Gjon Pagëzorit » .
+1	Ajo	ajo	PRON	_	_	_	nsubj	_	gloss=She|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs
+2	doli	doli	VERB	_	_	_	_	_	gloss=farmer
+3	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+4	i	i	PRON	_	_	_	_	_	gloss=kn
+5	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+6	së	së	DET	_	_	_	_	_	gloss=it
+7	ëmës	ëmës	NOUN	_	_	_	_	_
+8	:	:	PUNCT	_	_	_	_	_
+9	«	«	PUNCT	_	_	5	punct	_	PunctSide=Ini|PunctType=Quot
+10	Çfarë	çfarë	PRON	_	_	_	pobj	_	gloss=What
+11	të	të	PART	_	_	_	_	_	gloss=be
+12	kërkoj	kërkoj	VERB	_	_	_	poss	_	gloss=Her|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+13	?	?	PUNCT	_	_	_	_	_	gloss=top
+14	»	»	PUNCT	_	_	18	punct	_	PunctSide=Fin|PunctType=Quot
+15	.	.	PUNCT	_	_	_	_	_
+16	Ajo	ajo	PRON	_	_	_	nsubj	_	gloss=She|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs
+17	i	i	PRON	_	_	_	_	_	gloss=kn
+18	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+19	:	:	PUNCT	_	_	_	_	_
+20	«	«	PUNCT	_	_	18	punct	_	PunctSide=Ini|PunctType=Quot
+21	Kokën	kokën	NOUN	_	_	_	_	_
+22	e	e	DET	_	_	_	_	_	gloss=it
+23	Gjon	gjon	PROPN	_	_	_	appos	_	gloss=Baptist|Number=Sing
+24	Pagëzorit	pagëzorit	PROPN	_	_	_	_	_
+25	»	»	PUNCT	_	_	18	punct	_	PunctSide=Fin|PunctType=Quot
+26	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42009035
+# ref_id = Luke 9:35
+# eng_text = A voice came out of the cloud , saying , " This is my beloved Son . Listen to him ! "
+# sqi_text = Pastaj nga reja u dëgjua një zë që tha : « Ky është Biri im i zgjedhur . Dëgjojeni ! » .
+1	Pastaj	pastaj	ADV	_	_	_	_	_	gloss=0
+2	nga	nga	ADP	_	_	7	prep	_	gloss=from
+3	reja	reja	NOUN	_	_	2	pobj	_	gloss=cloud|Number=Sing
+4	u	u	PRON	_	_	_	_	_	gloss=up
+5	dëgjua	dëgjua	VERB	_	_	2	pobj	_	gloss=cloud|Number=Sing
+6	një	një	DET	_	_	7	det	_	gloss=a|Definite=Ind|PronType=Art
+7	zë	zë	NOUN	_	_	_	nsubj	_	gloss=voice|Number=Sing
+8	që	që	PRON	_	_	_	_	_	gloss=who
+9	tha	tha	VERB	_	_	_	_	_	gloss=told
+10	:	:	PUNCT	_	_	_	_	_
+11	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+12	Ky	ky	PRON	_	_	13	nsubj	_	gloss=This|Number=Sing|PronType=Dem
+13	është	është	AUX	_	_	_	ccomp	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+14	Biri	biri	NOUN	_	_	13	attr	_	gloss=Son|Number=Sing
+15	im	im	DET	_	_	_	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+16	i	i	DET	_	_	_	_	_	gloss=kn
+17	zgjedhur	zgjedhur	ADJ	_	_	_	_	_	gloss=chosen
+18	.	.	PUNCT	_	_	_	_	_
+19	Dëgjojeni	dëgjojeni	VERB	_	_	_	_	_
+20	!	!	PUNCT	_	_	_	_	_	gloss=buy
+21	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+22	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42011028
+# ref_id = Luke 11:28
+# eng_text = But he said , " On the contrary , blessed are those who hear the word of God , and keep it . "
+# sqi_text = Por Jezui i tha : « Më mirë , lum ata që e dëgjojnë fjalën e Perëndisë dhe e zbatojnë ! » .
+1	Por	por	CCONJ	_	_	_	cc	_	gloss=But|ConjType=Cmp
+2	Jezui	jezui	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+3	i	i	PRON	_	_	_	_	_	gloss=kn
+4	tha	tha	VERB	_	_	_	_	_	gloss=told
+5	:	:	PUNCT	_	_	_	_	_
+6	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+7	Më	më	ADV	_	_	_	_	_	gloss=Please
+8	mirë	mirë	ADV	_	_	_	_	_	gloss=good
+9	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+10	lum	lum	ADJ	_	_	_	pobj	_	gloss=practice|Number=Sing
+11	ata	ata	PRON	_	_	_	_	_	gloss=those
+12	që	që	PRON	_	_	_	nsubj	_	gloss=who
+13	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+14	dëgjojnë	dëgjojnë	VERB	_	_	_	_	_	gloss=listen
+15	fjalën	fjalën	NOUN	_	_	_	dobj	_	gloss=word|Number=Sing
+16	e	e	DET	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+17	Perëndisë	perëndisë	PROPN	_	_	_	_	_	gloss=God’s
+18	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+19	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+20	zbatojnë	zbatojnë	VERB	_	_	_	_	_	gloss=listening
+21	!	!	PUNCT	_	_	_	_	_	gloss=buy
+22	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+23	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42011047
+# ref_id = Luke 11:47
+# eng_text = Woe to you ! For you build the tombs of the prophets , and your fathers killed them .
+# sqi_text = Mjerë ju , se ndërtoni varret e profetëve që etërit tuaj i vranë !
+1	Mjerë	mjerë	ADJ	_	_	_	_	_
+2	ju	ju	PRON	_	_	_	pobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+3	,	,	PUNCT	_	_	_	_	_
+4	se	se	SCONJ	_	_	_	_	_	gloss=that
+5	ndërtoni	ndërtoni	VERB	_	_	_	dobj	_	gloss=monuments|Number=Plur
+6	varret	varret	NOUN	_	_	_	dobj	_	gloss=monuments|Number=Plur
+7	e	e	DET	_	_	_	_	_	gloss=it
+8	profetëve	profetëve	NOUN	_	_	_	pobj	_	gloss=prophets|Number=Plur
+9	që	që	PRON	_	_	_	_	_	gloss=who
+10	etërit	etërit	NOUN	_	_	0	root	_	gloss=awaits|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+11	tuaj	tuaj	DET	_	_	_	poss	_	gloss=your|Person=2|Poss=Yes|PronType=Prs
+12	i	i	PRON	_	_	_	_	_	gloss=kn
+13	vranë	vranë	VERB	_	_	_	dobj	_	gloss=monuments|Number=Plur
+14	!	!	PUNCT	_	_	_	_	_	gloss=buy
+
+# sent_id = 43005008
+# ref_id = John 5:8
+# eng_text = Jesus said to him , " Arise , take up your mat , and walk . "
+# sqi_text = Jezui i tha : « Ngrihu , merre shtrojën tënde dhe ec ! » .
+1	Jezui	jezui	PROPN	_	_	3	nsubj	_	gloss=Jesus|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=kn
+3	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	Ngrihu	ngrihu	VERB	_	_	3	xcomp	_	gloss=Stand|VerbForm=Inf
+7	,	,	PUNCT	_	_	8	punct	_	PunctType=Comm
+8	merre	merre	VERB	_	_	6	conj	_	gloss=pick|VerbForm=Inf
+9	shtrojën	shtrojën	NOUN	_	_	_	_	_
+10	tënde	tënde	DET	_	_	_	_	_	gloss=cons
+11	dhe	dhe	CCONJ	_	_	8	cc	_	gloss=and|ConjType=Cmp
+12	ec	ec	VERB	_	_	8	conj	_	gloss=walk|VerbForm=Inf
+13	!	!	PUNCT	_	_	_	_	_	gloss=buy
+14	»	»	PUNCT	_	_	3	punct	_	PunctSide=Fin|PunctType=Quot
+15	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43006047
+# ref_id = John 6:47
+# eng_text = Most assuredly , I tell you , he who believes in me has eternal life .
+# sqi_text = Me të vërtetë po ju them : ai që beson ka jetën e amshuar .
+1	Me	me	ADP	_	_	6	dobj	_	gloss=truth|Number=Sing
+2	të	të	DET	_	_	_	_	_	gloss=be
+3	vërtetë	vërtetë	ADJ	_	_	6	dobj	_	gloss=truth|Number=Sing
+4	po	po	PART	_	_	_	_	_	gloss=going
+5	ju	ju	PRON	_	_	6	dative	_	gloss=you|Person=2|PronType=Prs
+6	them	them	VERB	_	_	0	root	_	gloss=tell|Tense=Pres|VerbForm=Fin
+7	:	:	PUNCT	_	_	_	_	_
+8	ai	ai	PRON	_	_	_	nsubj	_	gloss=anyone|Number=Sing|PronType=Ind
+9	që	që	PRON	_	_	10	nsubj	_	gloss=who
+10	beson	beson	VERB	_	_	8	relcl	_	gloss=believes|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+11	ka	ka	VERB	_	_	_	_	_	gloss=gam
+12	jetën	jetën	NOUN	_	_	_	dobj	_	gloss=life|Number=Sing
+13	e	e	DET	_	_	_	_	_	gloss=it
+14	amshuar	amshuar	ADJ	_	_	12	amod	_	gloss=eternal|Degree=Pos
+15	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43002013
+# ref_id = John 2:13
+# eng_text = The Passover of the Jews was at hand , and Jesus went up to Jerusalem .
+# sqi_text = Meqenëse po afrohej Pashka e judenjve , Jezui shkoi në Jerusalem .
+1	Meqenëse	meqenëse	SCONJ	_	_	_	pobj	_	gloss=celebration|Number=Sing
+2	po	po	PART	_	_	_	_	_	gloss=going
+3	afrohej	afrohej	VERB	_	_	_	pobj	_	gloss=celebration|Number=Sing
+4	Pashka	pashka	NOUN	_	_	_	_	_
+5	e	e	DET	_	_	_	_	_	gloss=it
+6	judenjve	judenjve	NOUN	_	_	3	amod	_	gloss=Jewish|Degree=Pos
+7	,	,	PUNCT	_	_	9	punct	_	PunctType=Comm
+8	Jezui	jezui	PROPN	_	_	9	nsubj	_	gloss=Jesus|Number=Sing
+9	shkoi	shkoi	VERB	_	_	0	root	_	gloss=went|Tense=Past|VerbForm=Fin
+10	në	në	ADP	_	_	_	_	_	gloss=into
+11	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+12	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43019009
+# ref_id = John 19:9
+# eng_text = He entered into the Praetorium again , and said to Jesus , " Where are you from ? " But Jesus gave him no answer .
+# sqi_text = hyri përsëri në pretorium dhe e pyeti Jezuin : « Nga je ti ? » . Jezui nuk i dha asnjë përgjigje .
+1	hyri	hyri	VERB	_	_	_	_	_	gloss=entered
+2	përsëri	përsëri	ADV	_	_	_	advmod	_	gloss=again
+3	në	në	ADP	_	_	_	prep	_	gloss=into
+4	pretorium	pretorium	NOUN	_	_	3	pobj	_	gloss=headquarters|Number=Sing
+5	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+6	e	e	PRON	_	_	_	_	_	gloss=it
+7	pyeti	pyeti	VERB	_	_	_	conj	_	gloss=asked|Tense=Past|VerbForm=Fin
+8	Jezuin	jezuin	PROPN	_	_	_	_	_	gloss=owed
+9	:	:	PUNCT	_	_	_	_	_
+10	«	«	PUNCT	_	_	7	punct	_	PunctSide=Ini|PunctType=Quot
+11	Nga	nga	ADP	_	_	_	advmod	_	gloss=Where
+12	je	je	AUX	_	_	_	_	_	gloss=dared
+13	ti	ti	PRON	_	_	_	_	_	gloss=n’t
+14	?	?	PUNCT	_	_	_	_	_	gloss=top
+15	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+16	.	.	PUNCT	_	_	_	_	_
+17	Jezui	jezui	PROPN	_	_	20	nsubj	_	gloss=Jesus|Number=Sing
+18	nuk	nuk	PART	_	_	_	_	_	gloss=don’t
+19	i	i	PRON	_	_	_	_	_	gloss=kn
+20	dha	dha	VERB	_	_	0	root	_	gloss=gave|Tense=Past|VerbForm=Fin
+21	asnjë	asnjë	DET	_	_	_	_	_	gloss=murderer
+22	përgjigje	përgjigje	NOUN	_	_	20	dobj	_	gloss=answer|Number=Sing
+23	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44023019
+# ref_id = Acts 23:19
+# eng_text = The commanding officer took him by the hand , and going aside , asked him privately , " What is it that you have to tell me ? "
+# sqi_text = Komandanti e mori për dore , shkoi mënjanë dhe e pyeti : « Çfarë ke për të më thënë ? » .
+1	Komandanti	komandanti	NOUN	_	_	_	_	_
+2	e	e	PRON	_	_	_	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+3	mori	mori	VERB	_	_	0	root	_	gloss=took|Tense=Past|VerbForm=Fin
+4	për	për	ADP	_	_	_	_	_	gloss=fam
+5	dore	dore	NOUN	_	_	3	dobj	_	gloss=hand|Number=Sing
+6	,	,	PUNCT	_	_	11	punct	_	PunctType=Comm
+7	shkoi	shkoi	VERB	_	_	_	_	_	gloss=went
+8	mënjanë	mënjanë	ADV	_	_	_	advmod	_	gloss=aside
+9	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+10	e	e	PRON	_	_	_	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+11	pyeti	pyeti	VERB	_	_	_	conj	_	gloss=asked|Tense=Past|VerbForm=Fin
+12	:	:	PUNCT	_	_	_	_	_
+13	«	«	PUNCT	_	_	11	punct	_	PunctSide=Ini|PunctType=Quot
+14	Çfarë	çfarë	PRON	_	_	_	attr	_	gloss=What
+15	ke	ke	VERB	_	_	_	_	_	gloss=yourself
+16	për	për	ADP	_	_	_	_	_	gloss=fam
+17	të	të	PART	_	_	_	_	_	gloss=be
+18	më	më	PRON	_	_	_	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+19	thënë	thënë	VERB	_	_	_	_	_	gloss=blasphe
+20	?	?	PUNCT	_	_	_	_	_	gloss=top
+21	»	»	PUNCT	_	_	3	punct	_	PunctSide=Fin|PunctType=Quot
+22	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44015004
+# ref_id = Acts 15:4
+# eng_text = When they had come to Jerusalem , they were received by the assembly and the apostles and the elders , and they reported all things that God had done with them .
+# sqi_text = Kur arritën në Jerusalem , kisha , apostujt dhe pleqtë i mirëpritën . Ata u treguan gjithçka që kishte bërë Perëndia përmes tyre .
+1	Kur	kur	SCONJ	_	_	_	advmod	_	gloss=When
+2	arritën	arritën	VERB	_	_	_	_	_	gloss=arri
+3	në	në	ADP	_	_	_	_	_	gloss=into
+4	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+5	,	,	PUNCT	_	_	6	punct	_	PunctType=Comm
+6	kisha	kisha	NOUN	_	_	_	pobj	_	gloss=church|Number=Sing
+7	,	,	PUNCT	_	_	6	punct	_	PunctType=Comm
+8	apostujt	apostujt	NOUN	_	_	_	pobj	_	gloss=apostles|Number=Plur
+9	dhe	dhe	CCONJ	_	_	8	cc	_	gloss=and|ConjType=Cmp
+10	pleqtë	pleqtë	NOUN	_	_	8	conj	_	gloss=elders|Number=Plur
+11	i	i	PRON	_	_	_	_	_	gloss=kn
+12	mirëpritën	mirëpritën	VERB	_	_	_	_	_
+13	.	.	PUNCT	_	_	_	_	_
+14	Ata	ata	PRON	_	_	_	_	_	gloss=Or
+15	u	u	PRON	_	_	_	_	_	gloss=up
+16	treguan	treguan	VERB	_	_	0	root	_	gloss=reported|Tense=Past|VerbForm=Fin
+17	gjithçka	gjithçka	PRON	_	_	16	dobj	_	gloss=everything|Number=Sing|PronType=Ind
+18	që	që	PRON	_	_	_	_	_	gloss=who
+19	kishte	kishte	AUX	_	_	20	aux	_	gloss=had|Tense=Past|VerbForm=Fin
+20	bërë	bërë	VERB	_	_	17	relcl	_	gloss=done|Aspect=Perf|Tense=Past|VerbForm=Part
+21	Perëndia	perëndia	PROPN	_	_	20	nsubj	_	gloss=God|Number=Sing
+22	përmes	përmes	ADP	_	_	20	prep	_	gloss=through
+23	tyre	tyre	PRON	_	_	_	_	_	gloss=their
+24	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 46011024
+# ref_id = 1 Corinthians 11:24
+# eng_text = When he had given thanks , he broke it , and said , " Take , eat . This is my body , which is broken for you . Do this in memory of me . "
+# sqi_text = tha lutjen e falënderimit , e theu dhe tha : « Ky është trupi im për ju . Bëjeni këtë në përkujtimin tim » .
+1	tha	tha	VERB	_	_	_	_	_	gloss=told
+2	lutjen	lutjen	NOUN	_	_	_	dobj	_	gloss=thanks|Number=Plur
+3	e	e	DET	_	_	7	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+4	falënderimit	falënderimit	NOUN	_	_	_	dobj	_	gloss=thanks|Number=Plur
+5	,	,	PUNCT	_	_	14	punct	_	PunctType=Comm
+6	e	e	PRON	_	_	7	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+7	theu	theu	VERB	_	_	0	root	_	gloss=broke|Tense=Past|VerbForm=Fin
+8	dhe	dhe	CCONJ	_	_	7	cc	_	gloss=and|ConjType=Cmp
+9	tha	tha	VERB	_	_	_	_	_	gloss=told
+10	:	:	PUNCT	_	_	_	_	_
+11	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+12	Ky	ky	PRON	_	_	13	nsubj	_	gloss=This|Number=Sing|PronType=Dem
+13	është	është	AUX	_	_	_	auxpass	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+14	trupi	trupi	NOUN	_	_	13	attr	_	gloss=body|Number=Sing
+15	im	im	DET	_	_	14	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+16	për	për	ADP	_	_	_	_	_	gloss=fam
+17	ju	ju	PRON	_	_	_	pobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+18	.	.	PUNCT	_	_	_	_	_
+19	Bëjeni	bëjeni	VERB	_	_	_	_	_
+20	këtë	këtë	PRON	_	_	_	_	_	gloss=certainly
+21	në	në	ADP	_	_	_	_	_	gloss=into
+22	përkujtimin	përkujtimin	NOUN	_	_	_	_	_
+23	tim	tim	DET	_	_	14	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+24	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 60005014
+# ref_id = 1 Peter 5:14
+# eng_text = Greet one another with a kiss of love . Peace be to you all who are in Christ Jesus . Amen .
+# sqi_text = Përshëndetni njëri-tjetrin me puthjen e dashurisë vëllazërore . Paqja qoftë me të gjithë ju që i përkisni Krishtit !
+1	Përshëndetni	përshëndetni	VERB	_	_	0	root	_	gloss=Greet|VerbForm=Inf
+2	njëri-tjetrin	njëri-tjetrin	PRON	_	_	_	det	_	gloss=each
+3	me	me	ADP	_	_	12	prep	_	gloss=with
+4	puthjen	puthjen	NOUN	_	_	_	_	_
+5	e	e	DET	_	_	_	_	_	gloss=it
+6	dashurisë	dashurisë	NOUN	_	_	_	amod	_	gloss=Christian|Degree=Pos
+7	vëllazërore	vëllazërore	ADJ	_	_	_	amod	_	gloss=Christian|Degree=Pos
+8	.	.	PUNCT	_	_	_	_	_
+9	Paqja	paqja	NOUN	_	_	12	nsubj	_	gloss=Peace|Number=Sing
+10	qoftë	qoftë	AUX	_	_	_	_	_	gloss=Amen
+11	me	me	ADP	_	_	12	prep	_	gloss=with
+12	të	të	DET	_	_	0	root	_	gloss=be|Tense=Pres|VerbForm=Fin
+13	gjithë	gjithë	DET	_	_	11	pobj	_	gloss=all
+14	ju	ju	PRON	_	_	_	pobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+15	që	që	PRON	_	_	_	nsubj	_	gloss=who
+16	i	i	PRON	_	_	_	_	_	gloss=kn
+17	përkisni	përkisni	VERB	_	_	_	_	_
+18	Krishtit	krishtit	PROPN	_	_	_	_	_	gloss=Christ’s
+19	!	!	PUNCT	_	_	_	_	_	gloss=buy
+
+# sent_id = 40009005
+# ref_id = Matthew 9:5
+# eng_text = For which is easier , to say , ' Your sins are forgiven ; ' or to say , ' Get up , and walk ? '
+# sqi_text = Çfarë është më e lehtë , të thuash “ të janë falur mëkatet ” , apo të thuash “ ngrihu dhe ec ” ?
+1	Çfarë	çfarë	PRON	_	_	_	_	_	gloss=What
+2	është	është	AUX	_	_	_	_	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+3	më	më	ADV	_	_	_	_	_	gloss=with
+4	e	e	PRON	_	_	_	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+5	lehtë	lehtë	ADJ	_	_	_	acomp	_	gloss=easier|Degree=Cmp
+6	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+7	të	të	PART	_	_	_	_	_	gloss=to
+8	thuash	thuash	VERB	_	_	12	conj	_	gloss=Stand|VerbForm=Inf
+9	“	“	PUNCT	_	_	20	punct	_	PunctSide=Ini|PunctType=Quot
+10	të	të	PRON	_	_	_	_	_	gloss=you
+11	janë	janë	AUX	_	_	_	_	_	gloss=are
+12	falur	falur	VERB	_	_	_	ccomp	_	gloss=forgiven|Aspect=Perf|Tense=Past|VerbForm=Part
+13	mëkatet	mëkatet	NOUN	_	_	12	nsubjpass	_	gloss=sins|Number=Plur
+14	”	”	PUNCT	_	_	20	punct	_	PunctSide=Fin|PunctType=Quot
+15	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+16	apo	apo	CCONJ	_	_	12	cc	_	gloss=or|ConjType=Cmp
+17	të	të	PART	_	_	_	_	_	gloss=to
+18	thuash	thuash	VERB	_	_	12	conj	_	gloss=Stand|VerbForm=Inf
+19	“	“	PUNCT	_	_	20	punct	_	PunctSide=Ini|PunctType=Quot
+20	ngrihu	ngrihu	VERB	_	_	12	conj	_	gloss=Stand|VerbForm=Inf
+21	dhe	dhe	CCONJ	_	_	20	cc	_	gloss=and|ConjType=Cmp
+22	ec	ec	VERB	_	_	20	conj	_	gloss=walk|VerbForm=Inf
+23	”	”	PUNCT	_	_	20	punct	_	PunctSide=Fin|PunctType=Quot
+24	?	?	PUNCT	_	_	_	_	_	gloss=top
+
+# sent_id = 40027059
+# ref_id = Matthew 27:59
+# eng_text = Joseph took the body , and wrapped it in a clean linen cloth ,
+# sqi_text = Jozefi e mori trupin e Jezuit , e mbështolli me një pëlhurë të pastër prej liri
+1	Jozefi	jozefi	PROPN	_	_	3	nsubj	_	gloss=Joseph|Number=Sing
+2	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+3	mori	mori	VERB	_	_	0	root	_	gloss=took|Tense=Past|VerbForm=Fin
+4	trupin	trupin	NOUN	_	_	3	dobj	_	gloss=body|Number=Sing
+5	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+6	Jezuit	jezuit	PROPN	_	_	_	_	_	gloss=Jesus
+7	,	,	PUNCT	_	_	_	_	_
+8	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+9	mbështolli	mbështolli	VERB	_	_	_	_	_	gloss=wrap|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin
+10	me	me	ADP	_	_	_	_	_	gloss=with
+11	një	një	DET	_	_	12	det	_	gloss=a|Definite=Ind|PronType=Art
+12	pëlhurë	pëlhurë	NOUN	_	_	_	pobj	_	gloss=sheet|Number=Sing
+13	të	të	DET	_	_	_	_	_	gloss=the
+14	pastër	pastër	NOUN	_	_	16	compound	_	gloss=linen|Number=Sing
+15	prej	prej	ADP	_	_	_	_	_	gloss=from
+16	liri	liri	NOUN	_	_	_	pobj	_	gloss=cloth|Number=Sing
+
+# sent_id = 40019026
+# ref_id = Matthew 19:26
+# eng_text = Looking at them , Jesus said , " With men this is impossible ; but with God all things are possible . "
+# sqi_text = Por Jezui i vështroi e u tha : « Kjo është e pamundur për njerëzit , po për Perëndinë gjithçka është e mundur » .
+1	Por	por	CCONJ	_	_	11	cc	_	gloss=But|ConjType=Cmp
+2	Jezui	jezui	PROPN	_	_	4	nsubj	_	gloss=Jesus|Number=Sing
+3	i	i	PRON	_	_	_	_	_	gloss=them
+4	vështroi	vështroi	VERB	_	_	0	root	_	gloss=looked|Tense=Past|VerbForm=Fin
+5	e	e	PRON	_	_	11	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+6	u	u	PRON	_	_	_	_	_	gloss=to them
+7	tha	tha	VERB	_	_	_	_	_	gloss=told|Tense=Past|VerbForm=Fin
+8	:	:	PUNCT	_	_	_	_	_
+9	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+10	Kjo	kjo	ADV	_	_	_	advmod	_	gloss=Humanly
+11	është	është	AUX	_	_	0	root	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+12	e	e	PRON	_	_	11	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+13	pamundur	pamundur	ADJ	_	_	11	acomp	_	gloss=impossible|Degree=Pos
+14	për	për	ADP	_	_	_	_	_	gloss=for
+15	njerëzit	njerëzit	NOUN	_	_	_	_	_	gloss=people|Gender=Masc|Number=Plur
+16	,	,	PUNCT	_	_	11	punct	_	PunctType=Comm
+17	po	po	CCONJ	_	_	_	_	_	gloss=but
+18	për	për	ADP	_	_	_	_	_	gloss=for
+19	Perëndinë	perëndinë	PROPN	_	_	_	_	_	gloss=God|Case=Acc|Definite=Def|Number=Sing
+20	gjithçka	gjithçka	PRON	_	_	21	nsubj	_	gloss=everything|Number=Sing|PronType=Ind
+21	është	është	AUX	_	_	0	root	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+22	e	e	PRON	_	_	21	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+23	mundur	mundur	ADJ	_	_	21	acomp	_	gloss=possible|Degree=Pos
+24	»	»	PUNCT	_	_	21	punct	_	PunctSide=Fin|PunctType=Quot
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40009019
+# ref_id = Matthew 9:19
+# eng_text = Jesus got up and followed him , as did his disciples .
+# sqi_text = Jezui u ngrit e shkoi pas tij bashkë me dishepujt .
+1	Jezui	jezui	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+2	u	u	PRON	_	_	_	prt	_	gloss=reflexive clitic
+3	ngrit	ngrit	VERB	_	_	_	_	_	gloss=stood
+4	e	e	CCONJ	_	_	_	_	_	gloss=and
+5	shkoi	shkoi	VERB	_	_	_	conj	_	gloss=went|Tense=Past|VerbForm=Fin
+6	pas	pas	ADP	_	_	_	_	_	gloss=after
+7	tij	tij	PRON	_	_	10	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+8	bashkë	bashkë	ADV	_	_	_	_	_	gloss=together
+9	me	me	ADP	_	_	5	prep	_	gloss=with
+10	dishepujt	dishepujt	NOUN	_	_	1	conj	_	gloss=disciples|Number=Plur
+11	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41001041
+# ref_id = Mark 1:41
+# eng_text = Being moved with compassion , he stretched forth his hand , and touched him , and said to him , " I want to . Be made clean . "
+# sqi_text = Jezui ndjeu dhembshuri , shtriu dorën , e preku dhe i tha : « Dua . Pastrohu ! » .
+1	Jezui	jezui	PROPN	_	_	6	nsubj	_	gloss=Jesus|Number=Sing
+2	ndjeu	ndjeu	NOUN	_	_	_	pobj	_	gloss=compassion|Number=Sing
+3	dhembshuri	dhembshuri	NOUN	_	_	_	pobj	_	gloss=compassion|Number=Sing
+4	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+5	shtriu	shtriu	VERB	_	_	0	root	_	gloss=reached|Tense=Past|VerbForm=Fin
+6	dorën	dorën	VERB	_	_	0	root	_	gloss=reached|Tense=Past|VerbForm=Fin
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+8	e	e	PRON	_	_	_	_	_	gloss=him
+9	preku	preku	VERB	_	_	6	conj	_	gloss=touched|Tense=Past|VerbForm=Fin
+10	dhe	dhe	CCONJ	_	_	6	cc	_	gloss=and|ConjType=Cmp
+11	i	i	PRON	_	_	_	_	_	gloss=to him
+12	tha	tha	VERB	_	_	_	_	_	gloss=told|Tense=Past|VerbForm=Fin
+13	:	:	PUNCT	_	_	_	_	_
+14	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+15	Dua	dua	VERB	_	_	_	_	_	gloss=want|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=1|Number=Sing
+16	.	.	PUNCT	_	_	_	_	_
+17	Pastrohu	pastrohu	VERB	_	_	_	_	_   gloss=clean|Mood=Imp|VerbForm=Fin|Person=2|Number=Sing
+18	!	!	PUNCT	_	_	_	_	_	gloss=buy
+19	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+20	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41014038
+# ref_id = Mark 14:38
+# eng_text = Watch and pray , that you not enter into temptation . The spirit indeed is willing , but the flesh is weak . "
+# sqi_text = Rrini zgjuar dhe lutuni që të mos bini në tundim , se shpirti është i gatshëm , por trupi është i dobët » .
+1	Rrini	rrini	VERB	_	_	_	_	_	gloss=Stay|VerbForm=Fin
+2	zgjuar	zgjuar	ADJ	_	_	_	dobj	_	gloss=watch|Number=Sing
+3	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+4	lutuni	lutuni	VERB	_	_	14	acomp	_	gloss=weak|Degree=Pos
+5	që	që	SCONJ	_	_	_	_	_	gloss=that
+6	të	të	PART	_	_	_	_	_	gloss=to
+7	mos	mos	PART	_	_	_	_	_	gloss=not
+8	bini	bini	VERB	_	_	_	pobj	_	gloss=temptation|Number=Sing
+9	në	në	ADP	_	_	_	_	_	gloss=into
+10	tundim	tundim	NOUN	_	_	14	acomp	_	gloss=weak|Degree=Pos
+11	,	,	PUNCT	_	_	14	punct	_	PunctType=Comm
+12	se	se	SCONJ	_	_	_	mark	_	gloss=that
+13	shpirti	shpirti	NOUN	_	_	_	pobj	_	gloss=spirit|Number=Sing
+14	është	është	AUX	_	_	14	conj	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+15	i	i	PART	_	_	_	_	_	gloss=adjectival marker
+16	gatshëm	gatshëm	ADJ	_	_	14	acomp	_	gloss=weak|Degree=Pos
+17	,	,	PUNCT	_	_	14	punct	_	PunctType=Comm
+18	por	por	CCONJ	_	_	20	cc	_	gloss=but|ConjType=Cmp
+19	trupi	trupi	NOUN	_	_	20	nsubj	_	gloss=body|Number=Sing
+20	është	është	AUX	_	_	20	conj	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+21	i	i	PART	_	_	_	_	_	gloss=adjectival marker
+22	dobët	dobët	ADJ	_	_	_	pobj	_	gloss=temptation|Number=Sing
+23	»	»	PUNCT	_	_	20	punct	_	PunctSide=Fin|PunctType=Quot
+24	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41008005
+# ref_id = Mark 8:5
+# eng_text = He asked them , " How many loaves do you have ? " They said , " Seven . "
+# sqi_text = Jezui i pyeti : « Sa bukë keni ? » . Ata iu përgjigjën : « Shtatë » .
+1	Jezui	jezui	PROPN	_	_	3	nsubj	_	gloss=Jesus|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=them
+3	pyeti	pyeti	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	Sa	sa	DET	_	_	_	_	_	gloss=how many
+7	bukë	bukë	NOUN	_	_	_	dobj	_	gloss=bread|Number=Sing
+8	keni	keni	VERB	_	_	_	_	_	gloss=have
+9	?	?	PUNCT	_	_	_	_	_	gloss=top
+10	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+11	.	.	PUNCT	_	_	_	_	_
+12	Ata	ata	PRON	_	_	_	_	_	gloss=they|Case=Nom|Number=Plur|Person=3|PronType=Prs
+13	iu	iu	PRON	_	_	_	_	_	gloss=to them
+14	përgjigjën	përgjigjën	VERB	_	_	_	npadvmod	_	gloss=loaves|Number=Plur
+15	:	:	PUNCT	_	_	_	_	_
+16	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+17	Shtatë	shtatë	NUM	_	_	_	_	_	gloss=seven|NumType=Card
+18	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+19	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41015009
+# ref_id = Mark 15:9
+# eng_text = Pilate answered them , saying , " Do you you want me to release to you the King of the Jews ? "
+# sqi_text = Pilati i pyeti : « A doni t'ju liroj mbretin e judenjve ? » .
+1	Pilati	pilati	PROPN	_	_	3	nsubj	_	gloss=Pilate|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=them
+3	pyeti	pyeti	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	A	a	PART	_	_	_	_	_	gloss=question marker
+7	doni	doni	VERB	_	_	_	xcomp	_	gloss=release|VerbForm=Inf
+8	t'ju	t'ju	PRON	_	_	_	_	_	gloss=you|Case=Dat|Person=2|Number=Plur|PronType=Prs
+9	liroj	liroj	VERB	_	_	_	xcomp	_	gloss=release|VerbForm=Inf
+10	mbretin	mbretin	NOUN	_	_	_	_	_	gloss=king|Number=Sing|Case=Acc|Definite=Def
+11	e	e	DET	_	_	_	_	_	gloss=of
+12	judenjve	judenjve	NOUN	_	_	_	_	_	gloss=Jews
+13	?	?	PUNCT	_	_	_	_	_	gloss=top
+14	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+15	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42005023
+# ref_id = Luke 5:23
+# eng_text = Which is easier to say , ' Your sins are forgiven you ; ' or to say , ' Arise and walk ? '
+# sqi_text = Çfarë është më e lehtë , të thuash “ të janë falur mëkatet ” , apo të thuash “ ngrihu dhe ec ” ?
+1	Çfarë	çfarë	PRON	_	_	_	_	_	gloss=What
+2	është	është	AUX	_	_	_	_	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+3	më	më	PRON	_	_	_	_	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+4	e	e	PRON	_	_	_	nsubj	_	gloss=it|Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+5	lehtë	lehtë	ADJ	_	_	_	acomp	_	gloss=easier|Degree=Cmp
+6	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+7	të	të	PART	_	_	_	_	_	gloss=to
+8	thuash	thuash	VERB	_	_	12	conj	_	gloss=Stand|VerbForm=Inf
+9	“	“	PUNCT	_	_	20	punct	_	PunctSide=Ini|PunctType=Quot
+10	të	të	PRON	_	_	_	_	_	gloss=you
+11	janë	janë	AUX	_	_	_	_	_	gloss=are
+12	falur	falur	VERB	_	_	_	ccomp	_	gloss=forgiven|Aspect=Perf|Tense=Past|VerbForm=Part
+13	mëkatet	mëkatet	NOUN	_	_	12	nsubjpass	_	gloss=sins|Number=Plur
+14	”	”	PUNCT	_	_	20	punct	_	PunctSide=Fin|PunctType=Quot
+15	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+16	apo	apo	CCONJ	_	_	12	cc	_	gloss=or|ConjType=Cmp
+17	të	të	PART	_	_	_	_	_	gloss=to
+18	thuash	thuash	VERB	_	_	12	conj	_	gloss=Stand|VerbForm=Inf
+19	“	“	PUNCT	_	_	20	punct	_	PunctSide=Ini|PunctType=Quot
+20	ngrihu	ngrihu	VERB	_	_	12	conj	_	gloss=Stand|VerbForm=Inf
+21	dhe	dhe	CCONJ	_	_	20	cc	_	gloss=and|ConjType=Cmp
+22	ec	ec	VERB	_	_	20	conj	_	gloss=walk|VerbForm=Inf
+23	”	”	PUNCT	_	_	20	punct	_	PunctSide=Fin|PunctType=Quot
+24	?	?	PUNCT	_	_	_	_	_	gloss=top
+
+# sent_id = 42023003
+# ref_id = Luke 23:3
+# eng_text = Pilate asked him , " Are you the King of the Jews ? " He answered him , " So you say . "
+# sqi_text = Atëherë Pilati e pyeti : « A je ti mbreti i judenjve ? » . Jezui iu përgjigj : « Ti vetë po e thua » .
+1	Atëherë	atëherë	ADV	_	_	_	_	_	gloss=then
+2	Pilati	pilati	PROPN	_	_	4	nsubj	_	gloss=Pilate|Number=Sing
+3	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+4	pyeti	pyeti	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+5	:	:	PUNCT	_	_	_	_	_
+6	«	«	PUNCT	_	_	18	punct	_	PunctSide=Ini|PunctType=Quot
+7	A	a	PART	_	_	_	_	_	gloss=question marker
+8	je	je	AUX	_	_	_	_	_	gloss=are
+9	ti	ti	PRON	_	_	_	_	_	gloss=you
+10	mbreti	mbreti	NOUN	_	_	_	attr	_	gloss=king|Number=Sing
+11	i	i	PRON	_	_	_	_	_	gloss=to him
+12	judenjve	judenjve	NOUN	_	_	_	_	_	gloss=Jews
+13	?	?	PUNCT	_	_	_	_	_	gloss=top
+14	»	»	PUNCT	_	_	18	punct	_	PunctSide=Fin|PunctType=Quot
+15	.	.	PUNCT	_	_	_	_	_
+16	Jezui	jezui	PROPN	_	_	18	nsubj	_	gloss=Jesus|Number=Sing
+17	iu	iu	PRON	_	_	_	_	_	gloss=to him
+18	përgjigj	përgjigj	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+19	:	:	PUNCT	_	_	_	_	_
+20	«	«	PUNCT	_	_	18	punct	_	PunctSide=Ini|PunctType=Quot
+21	Ti	ti	PRON	_	_	_	nsubj	_	gloss=You|Case=Nom|Person=2|PronType=Prs
+22	vetë	vetë	PRON	_	_	_	_	_	gloss=yourself
+23	po	po	ADV	_	_	_	_	_	gloss=just
+24	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+25	thua	thua	VERB	_	_	_	attr	_	gloss=king|Number=Sing
+26	»	»	PUNCT	_	_	18	punct	_	PunctSide=Fin|PunctType=Quot
+27	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42011049
+# ref_id = Luke 11:49
+# eng_text = Therefore also the wisdom of God said , ' I will send to them prophets and apostles ; and some of them they will kill and persecute ,
+# sqi_text = Prandaj edhe Perëndia në urtinë e tij ka thënë : “ Unë do t'u dërgoj profetë dhe apostuj , por ata do t'i vrasin e disa do t'i përndjekin ” ,
+1	Prandaj	prandaj	ADV	_	_	_	_	_	gloss=Therefore
+2	edhe	edhe	ADV	_	_	_	_	_	gloss=also
+3	Perëndia	perëndia	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+4	në	në	ADP	_	_	_	_	_	gloss=into
+5	urtinë	urtinë	NOUN	_	_	_	pobj	_	gloss=wisdom|Number=Sing
+6	e	e	DET	_	_	_	_	_	gloss=of
+7	tij	tij	PRON	_	_	5	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+8	ka	ka	AUX	_	_	_	_	_	gloss=have|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=3|Number=Sing
+9	thënë	thënë	VERB	_	_	_	_	_	gloss=say|Aspect=Perf|VerbForm=Part
+10	:	:	PUNCT	_	_	_	punct	_
+11	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+12	Unë	unë	PRON	_	_	15	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+13	do	do	AUX	_	_	24	aux	_	gloss=will|VerbForm=Fin
+14	t'u	t'u	PRON	_	_	_	_	_	gloss=them|Case=Dat|Person=3|Number=Plur|PronType=Prs
+15	dërgoj	dërgoj	VERB	_	_	_	ccomp	_	gloss=send|VerbForm=Inf
+16	profetë	profetë	NOUN	_	_	15	dobj	_	gloss=prophets|Number=Plur
+17	dhe	dhe	CCONJ	_	_	24	cc	_	gloss=and|ConjType=Cmp
+18	apostuj	apostuj	NOUN	_	_	16	conj	_	gloss=apostles|Number=Plur
+19	,	,	PUNCT	_	_	15	punct	_	PunctType=Comm
+20	por	por	CCONJ	_	_	15	cc	_	gloss=but|ConjType=Cmp
+21	ata	ata	PRON	_	_	_	_	_	gloss=they|Case=Nom|Number=Plur|Person=3|PronType=Prs
+22	do	do	AUX	_	_	24	aux	_	gloss=will|VerbForm=Fin
+23	t'i	t'i	PRON	_	_	_	_	_	gloss=them|Case=Acc|Person=3|Number=Plur|PronType=Prs
+24	vrasin	vrasin	VERB	_	_	15	conj	_	gloss=kill|VerbForm=Inf
+25	e	e	CCONJ	_	_	_	_	_	gloss=and
+26	disa	disa	PRON	_	_	24	dobj	_	gloss=some
+27	do	do	AUX	_	_	24	aux	_	gloss=will|VerbForm=Fin
+28	t'i	t'i	PRON	_	_	_	_	_	gloss=them|Case=Acc|Person=3|Number=Plur|PronType=Prs
+29	përndjekin	përndjekin	VERB	_	_	24	conj	_	gloss=persecute|VerbForm=Inf
+30	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+31	,	,	PUNCT	_	_	15	punct	_	PunctType=Comm
+
+# sent_id = 42004017
+# ref_id = Luke 4:17
+# eng_text = The book of the prophet Isaiah was handed to him . He opened the book , and found the place where it was written ,
+# sqi_text = dhe i dhanë librin e profetit Isaia . Ai e hapi librin dhe gjeti vendin ku ishte shkruar :
+1	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+2	i	i	PRON	_	_	_	_	_	gloss=to him
+3	dhanë	dhanë	VERB	_	_	_	_	_	gloss=give|Mood=Ind|Tense=Past|VerbForm=Fin|Person=3|Number=Plur
+4	librin	librin	NOUN	_	_	_	dobj	_	gloss=scroll|Number=Sing
+5	e	e	PRON	_	_	_	_	_	gloss=of
+6	profetit	profetit	NOUN	_	_	7	appos	_	gloss=prophet|Number=Sing
+7	Isaia	isaia	PROPN	_	_	_	pobj	_	gloss=Isaiah|Number=Sing
+8	.	.	PUNCT	_	_	_	_	_
+9	Ai	ai	PRON	_	_	_	nsubj	_	gloss=He|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+10	e	e	DET	_	_	_	_	_	gloss=it
+11	hapi	hapi	VERB	_	_	_	_	_	gloss=open|Mood=Ind|Tense=Past|VerbForm=Fin|Person=3|Number=Sing
+12	librin	librin	NOUN	_	_	_	dobj	_	gloss=scroll|Number=Sing
+13	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+14	gjeti	gjeti	VERB	_	_	_	_	_	gloss=find|Mood=Ind|Tense=Past|VerbForm=Fin|Person=3|Number=Sing
+15	vendin	vendin	NOUN	_	_	_	dobj	_	gloss=place|Number=Sing
+16	ku	ku	SCONJ	_	_	18	advmod	_	gloss=where
+17	ishte	ishte	AUX	_	_	_	_	_	gloss=was
+18	shkruar	shkruar	VERB	_	_	15	relcl	_	gloss=written|Aspect=Perf|Tense=Past|VerbForm=Part
+19	:	:	PUNCT	_	_	_	punct	_
+
+# sent_id = 43020029
+# ref_id = John 20:29
+# eng_text = Jesus said to him , " Because you have seen me , you have believed . Blessed are those who have not seen , and have believed . "
+# sqi_text = Jezui i tha : « Besove sepse më pe . Lum ata që besojnë pa parë ! » .
+1	Jezui	jezui	PROPN	_	_	3	nsubj	_	gloss=Jesus|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=to him
+3	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	Besove	besove	VERB	_	_	_	_	_	gloss=see|Mood=Ind|Tense=Past|VerbForm=Fin|Person=2|Number=Sing
+7	sepse	sepse	SCONJ	_	_	16	mark	_	gloss=because
+8	më	më	PRON	_	_	_	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+9	pe	pe	VERB	_	_	_	_	_	gloss=see
+10	.	.	PUNCT	_	_	_	_	_
+11	Lum	lum	ADJ	_	_	_	nsubj	_	gloss=Blessed|NumType=Card
+12	ata	ata	PRON	_	_	_	attr	_	gloss=those|Number=Plur|PronType=Dem
+13	që	që	PRON	_	_	_	nsubj	_	gloss=who|PronType=Rel|Case=Nom
+14	besojnë	besojnë	VERB	_	_	_	_	_	gloss=believe|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=3|Number=Plur
+15	pa	pa	ADP	_	_	_	_	_	gloss=without
+16	parë	parë	VERB	_	_	_	advcl	_	gloss=seen|Aspect=Perf|Tense=Past|VerbForm=Part
+17	!	!	PUNCT	_	_	_	_	_	gloss=buy
+18	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+19	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43010034
+# ref_id = John 10:34
+# eng_text = Jesus answered them , " Isn't it written in your law , ' I said , you are gods ? '
+# sqi_text = Jezui u përgjigj : « A nuk është shkruar në ligjin tuaj : Unë thashë : Jeni perëndi .
+1	Jezui	jezui	PROPN	_	_	3	nsubj	_	gloss=Jesus|Number=Sing
+2	u	u	PRON	_	_	_	_	_	gloss=to them
+3	përgjigj	përgjigj	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	A	a	PART	_	_	_	_	_	gloss=question marker
+7	nuk	nuk	PART	_	_	_	_	_	gloss=not
+8	është	është	AUX	_	_	9	auxpass	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+9	shkruar	shkruar	VERB	_	_	3	ccomp	_	gloss=written|Aspect=Perf|Tense=Past|VerbForm=Part
+10	në	në	ADP	_	_	_	_	_	gloss=into
+11	ligjin	ligjin	ADJ	_	_	_	amod	_	gloss=certain|Degree=Pos
+12	tuaj	tuaj	PRON	_	_	_	poss	_	gloss=your|Person=2|Poss=Yes|PronType=Prs
+13	:	:	PUNCT	_	_	_	_	_
+14	Unë	unë	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+15	thashë	thashë	VERB	_	_	_	_	_	gloss=say|Mood=Ind|Tense=Past|VerbForm=Fin|Person=1|Number=Sing
+16	:	:	PUNCT	_	_	_	_	_
+17	Jeni	jeni	AUX	_	_	_	_	_	gloss=be|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=2|Number=Plur
+18	perëndi	perëndi	NOUN	_	_	_	attr	_	gloss=gods|Number=Plur
+19	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43006054
+# ref_id = John 6:54
+# eng_text = He who eats my flesh and drinks my blood has eternal life , and I will raise him up at the last day .
+# sqi_text = Kush ha mishin tim dhe pi gjakun tim , ka jetë të amshuar dhe unë do ta ngjall në ditën e fundit ,
+1	Kush	kush	PRON	_	_	_	_	_	gloss=Who
+2	ha	ha	VERB	_	_	_	relcl	_	gloss=eats|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+3	mishin	mishin	NOUN	_	_	2	dobj	_	gloss=flesh|Number=Sing
+4	tim	tim	DET	_	_	_	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+5	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+6	pi	pi	VERB	_	_	2	conj	_	gloss=drinks|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+7	gjakun	gjakun	NOUN	_	_	2	conj	_	gloss=drinks|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+8	tim	tim	DET	_	_	_	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+9	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+10	ka	ka	VERB	_	_	_	_	_	gloss=have|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=3|Number=Sing
+11	jetë	jetë	NOUN	_	_	_	dobj	_	gloss=life|Number=Sing
+12	të	të	DET	_	_	_	_	_	gloss=the
+13	amshuar	amshuar	ADJ	_	_	11	amod	_	gloss=eternal|Degree=Pos
+14	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+15	unë	unë	PRON	_	_	_	_	_	gloss=I
+16	do	do	AUX	_	_	_	aux	_	gloss=will|VerbForm=Fin
+17	ta	ta	PRON	_	_	_	_	_	gloss=him|Case=Acc|Person=3|Number=Sing|PronType=Prs
+18	ngjall	ngjall	VERB	_	_	_	_	_	gloss=fall|Mood=Ind|Tense=Past|VerbForm=Fin|Person=3|Number=Sing
+19	në	në	ADP	_	_	_	_	_	gloss=on
+20	ditën	ditën	NOUN	_	_	_	pobj	_	gloss=day|Number=Sing
+21	e	e	DET	_	_	_	_	_	gloss=the
+22	fundit	fundit	ADJ	_	_	20	amod	_	gloss=last|Degree=Pos
+23	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+
+# sent_id = 44009004
+# ref_id = Acts 9:4
+# eng_text = He fell on the earth , and heard a voice saying to him , " Saul , Saul , why do you persecute me ? "
+# sqi_text = Ai u rrëzua dhe dëgjoi një zë që i tha : « Saul , Saul , përse më përndjek ? » .
+1	Ai	ai	PRON	_	_	_	nsubj	_	gloss=He|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+2	u	u	PRON	_	_	_	_	_	gloss=reflexive clitic
+3	rrëzua	rrëzua	VERB	_	_	_	_	_	gloss=fall|Mood=Ind|Tense=Past|VerbForm=Fin|Person=3|Number=Sing
+4	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+5	dëgjoi	dëgjoi	VERB	_	_	_	_	_	gloss=heard
+6	një	një	DET	_	_	7	det	_	gloss=a|Definite=Ind|PronType=Art
+7	zë	zë	NOUN	_	_	_	dobj	_	gloss=voice|Number=Sing
+8	që	që	PRON	_	_	_	_	_	gloss=who|PronType=Rel|Case=Nom
+9	i	i	PRON	_	_	_	_	_	gloss=to him
+10	tha	tha	VERB	_	_	_	_	_	gloss=told|Tense=Past|VerbForm=Fin
+11	:	:	PUNCT	_	_	_	_	_
+12	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+13	Saul	saul	PROPN	_	_	0	root	_	gloss=Saul|Number=Sing
+14	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+15	Saul	saul	PROPN	_	_	0	root	_	gloss=Saul|Number=Sing
+16	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+17	përse	përse	SCONJ	_	_	_	_	_	gloss=why
+18	më	më	PRON	_	_	19	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+19	përndjek	përndjek	VERB	_	_	0	root	_	gloss=persecuting|Aspect=Prog|Tense=Pres|VerbForm=Part
+20	?	?	PUNCT	_	_	_	_	_	gloss=top
+21	»	»	PUNCT	_	_	19	punct	_	PunctSide=Fin|PunctType=Quot
+22	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44009005
+# ref_id = Acts 9:5
+# eng_text = He said , " Who are you , Lord ? " The Lord said , " I am Jesus , whom you are persecuting .
+# sqi_text = Sauli pyeti : « Kush je ti , o Zot ? » . Ai u përgjigj : « Unë jam Jezui , që ti po përndjek .
+1	Sauli	sauli	PROPN	_	_	2	nsubj	_	gloss=Saul|Number=Sing
+2	pyeti	pyeti	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+3	:	:	PUNCT	_	_	_	_	_
+4	«	«	PUNCT	_	_	16	punct	_	PunctSide=Ini|PunctType=Quot
+5	Kush	kush	PRON	_	_	_	attr	_	gloss=Who
+6	je	je	AUX	_	_	_	_	_	gloss=are
+7	ti	ti	PRON	_	_	_	_	_	gloss=you
+8	,	,	PUNCT	_	_	21	punct	_	PunctType=Comm
+9	o	o	INTJ	_	_	_	_	_	gloss=O
+10	Zot	zot	PROPN	_	_	_	_	_	gloss=Lord|Number=Sing
+11	?	?	PUNCT	_	_	_	_	_	gloss=top
+12	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+13	.	.	PUNCT	_	_	_	_	_
+14	Ai	ai	PRON	_	_	_	_	_	gloss=He
+15	u	u	PRON	_	_	_	_	_	gloss=reflexive clitic
+16	përgjigj	përgjigj	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+17	:	:	PUNCT	_	_	_	_	_
+18	«	«	PUNCT	_	_	16	punct	_	PunctSide=Ini|PunctType=Quot
+19	Unë	unë	PRON	_	_	20	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+20	jam	jam	AUX	_	_	16	ccomp	_	gloss=am|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin
+21	Jezui	jezui	PROPN	_	_	20	attr	_	gloss=Jesus|Number=Sing
+22	,	,	PUNCT	_	_	21	punct	_	PunctType=Comm
+23	që	që	PRON	_	_	_	_	_	gloss=whom|PronType=Rel|Case=Acc
+24	ti	ti	PRON	_	_	_	_	_	gloss=you
+25	po	po	AUX	_	_	_	_	_	gloss=progressive marker
+26	përndjek	përndjek	VERB	_	_	_	relcl	_	gloss=persecuting|Aspect=Prog|Tense=Pres|VerbForm=Part
+27	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 46006020
+# ref_id = 1 Corinthians 6:20
+# eng_text = for you were bought with a price . Therefore glorify God in your body and in your spirit , which are God's .
+# sqi_text = Perëndia ju bleu me një çmim . Përlëvdojeni , pra , Perëndinë me trupin tuaj !
+1	Perëndia	perëndia	PROPN	_	_	_	dobj	_	gloss=God|Number=Sing
+2	ju	ju	PRON	_	_	_	nsubj	_	gloss=you|Case=Nom|Person=2|PronType=Prs
+3	bleu	bleu	VERB	_	_	0	root	_	gloss=bought|Tense=Past|VerbForm=Fin
+4	me	me	ADP	_	_	_	prep	_	gloss=with
+5	një	një	DET	_	_	_	det	_	gloss=a|Definite=Ind|PronType=Art
+6	çmim	çmim	NOUN	_	_	_	_	_	gloss=price
+7	.	.	PUNCT	_	_	_	_	_
+8	Përlëvdojeni	përlëvdojeni	VERB	_	_	_	_	_	gloss=glorify
+9	,	,	PUNCT	_	_	_	_	_
+10	pra	pra	ADV	_	_	_	_	_	gloss=therefore
+11	,	,	PUNCT	_	_	_	_	_
+12	Perëndinë	perëndinë	PROPN	_	_	_	_	_	gloss=God|Case=Acc|Definite=Def|Number=Sing
+13	me	me	ADP	_	_	_	prep	_	gloss=with
+14	trupin	trupin	NOUN	_	_	13	pobj	_	gloss=body|Number=Sing
+15	tuaj	tuaj	PRON	_	_	14	poss	_	gloss=your|Person=2|Poss=Yes|PronType=Prs
+16	!	!	PUNCT	_	_	_	_	_	gloss=buy
+
+# sent_id = 52001004
+# ref_id = 1 Thessalonians 1:4
+# eng_text = We know , brothers loved by God , that you are chosen ,
+# sqi_text = O vëllezër , ne e dimë se Perëndia ju do dhe se ju ka zgjedhur ,
+1	O	o	INTJ	_	_	_	_	_	gloss=O
+2	vëllezër	vëllezër	NOUN	_	_	_	conj	_	gloss=sisters|Number=Plur
+3	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+4	ne	ne	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+5	e	e	PRON	_	_	_	_	_	gloss=it
+6	dimë	dimë	VERB	_	_	_	_	_	gloss=know|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=1|Number=Plur
+7	se	se	SCONJ	_	_	_	mark	_	gloss=that
+8	Perëndia	perëndia	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+9	ju	ju	PRON	_	_	15	dobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+10	do	do	VERB	_	_	_	_	_	gloss=love|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=3|Number=Sing
+11	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+12	se	se	SCONJ	_	_	_	mark	_	gloss=that
+13	ju	ju	PRON	_	_	15	dobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+14	ka	ka	VERB	_	_	_	_	_	gloss=have|Mood=Ind|Tense=Pres|VerbForm=Fin|Person=3|Number=Sing
+15	zgjedhur	zgjedhur	VERB	_	_	_	conj	_	gloss=chosen|Aspect=Perf|Tense=Past|VerbForm=Part
+16	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+
+# sent_id = 66022020
+# ref_id = Revelation 22:20
+# eng_text = He who testifies these things says , " Yes , I come quickly . " Amen ! Come , Lord Jesus .
+# sqi_text = Ai që i dëshmon këto , thotë : « Po , po vij shpejt » . Amen ! Eja Zoti Jezu !
+1	Ai	ai	PRON	_	_	7	nsubj	_	gloss=He|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+2	që	që	PRON	_	_	_	nsubj	_	gloss=who|PronType=Rel|Case=Nom
+3	i	i	PRON	_	_	_	_	_	gloss=them
+4	dëshmon	dëshmon	NOUN	_	_	_	attr	_	gloss=witness|Number=Sing
+5	këto	këto	DET	_	_	_	det	_	gloss=these|Number=Plur|PronType=Dem
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+7	thotë	thotë	VERB	_	_	0	root	_	gloss=says|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+8	:	:	PUNCT	_	_	_	_	_
+9	«	«	PUNCT	_	_	7	punct	_	PunctSide=Ini|PunctType=Quot
+10	Po	po	INTJ	_	_	_	intj	_	gloss=Yes
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	po	po	AUX	_	_	_	_	_	gloss=progressive marker
+13	vij	vij	ADV	_	_	_	advmod	_	gloss=soon
+14	shpejt	shpejt	ADV	_	_	_	_	_	gloss=Hurry
+15	»	»	PUNCT	_	_	7	punct	_	PunctSide=Fin|PunctType=Quot
+16	.	.	PUNCT	_	_	_	_	_
+17	Amen	amen	INTJ	_	_	0	root	_	gloss=Amen
+18	!	!	PUNCT	_	_	_	_	_	gloss=buy
+19	Eja	eja	VERB	_	_	_	_	_	gloss=come|Mood=Imp|VerbForm=Fin|Person=2|Number=Sing
+20	Zoti	zoti	PROPN	_	_	_	compound	_	gloss=Lord|Number=Sing
+21	Jezu	jezu	PROPN	_	_	_	_	_	gloss=Jesus
+22	!	!	PUNCT	_	_	_	_	_	gloss=buy
+
+# sent_id = 40014027
+# ref_id = Matthew 14:27
+# eng_text = But immediately Jesus spoke to them , saying " Cheer up ! I AM ! Don't be afraid . "
+# sqi_text = Por menjëherë Jezui u tha : « Merrni zemër ! Jam unë . Mos kini frikë ! » .
+1	Por	por	CCONJ	_	_	_	cc	_	gloss=But|ConjType=Cmp
+2	menjëherë	menjëherë	ADV	_	_	_	pcomp	_	gloss=immediately
+3	Jezui	jezui	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+4	u	u	PRON	_	_	_	_	_	gloss=to them
+5	tha	tha	VERB	_	_	_	_	_	gloss=said
+6	:	:	PUNCT	_	_	_	_	_
+7	«	«	PUNCT	_	_	8	punct	_	PunctSide=Ini|PunctType=Quot
+8	Merrni	merrni	VERB	_	_	0	root	_	gloss=Take|VerbForm=Imp
+9	zemër	zemër	NOUN	_	_	_	_	_	gloss=heart
+10	!	!	PUNCT	_	_	_	_	_
+11	Jam	jam	AUX	_	_	8	dobj	_	gloss=am
+12	unë	unë	PRON	_	_	_	_	_	gloss=I
+13	.	.	PUNCT	_	_	_	_	_
+14	Mos	mos	PART	_	_	_	_	_	gloss=not
+15	kini	kini	VERB	_	_	_	_	_	gloss=have
+16	frikë	frikë	NOUN	_	_	_	_	_	gloss=fear
+17	!	!	PUNCT	_	_	_	_	_	gloss=buy
+18	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+19	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40020017
+# ref_id = Matthew 20:17
+# eng_text = As Jesus was going up to Jerusalem , he took the twelve disciples aside , and on the way he said to them ,
+# sqi_text = Kur po shkonte në Jerusalem , Jezui mori mënjanë dymbëdhjetë dishepujt dhe gjatë rrugës u tha :
+1	Kur	kur	SCONJ	_	_	_	_	_	gloss=When
+2	po	po	PART	_	_	16	ccomp	_	gloss=progressive marker
+3	shkonte	shkonte	VERB	_	_	_	_	_	gloss=was going
+4	në	në	ADP	_	_	_	_	_	gloss=to
+5	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+6	,	,	PUNCT	_	_	8	punct	_	PunctType=Comm
+7	Jezui	jezui	PROPN	_	_	2	nsubj	_	gloss=Jesus|Number=Sing
+8	mori	mori	VERB	_	_	0	root	_	gloss=took|Tense=Past|VerbForm=Fin
+9	mënjanë	mënjanë	ADV	_	_	8	advmod	_	gloss=aside
+10	dymbëdhjetë	dymbëdhjetë	NUM	_	_	11	nummod	_	gloss=twelve|NumType=Card
+11	dishepujt	dishepujt	NOUN	_	_	8	dobj	_	gloss=disciples|Number=Plur
+12	dhe	dhe	CCONJ	_	_	8	cc	_	gloss=and|ConjType=Cmp
+13	gjatë	gjatë	ADP	_	_	_	_	_	gloss=during
+14	rrugës	rrugës	NOUN	_	_	_	_	_	gloss=way
+15	u	u	PRON	_	_	2	prt	_	gloss=to them
+16	tha	tha	VERB	_	_	8	conj	_	gloss=told|Tense=Past|VerbForm=Fin
+17	:	:	PUNCT	_	_	_	_	_
+
+# sent_id = 40015034
+# ref_id = Matthew 15:34
+# eng_text = Jesus said to them , " How many loaves do you have ? " They said , " Seven , and a few small fish . "
+# sqi_text = Jezui i pyeti : « Sa bukë keni ? » . Ata iu përgjigjën : « Shtatë bukë dhe disa peshq të vegjël » .
+1	Jezui	jezui	PROPN	_	_	3	nsubj	_	gloss=Jesus|Number=Sing
+2	i	i	PRON	_	_	_	_	_	gloss=to them
+3	pyeti	pyeti	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	Sa	sa	DET	_	_	_	_	_	gloss=how many
+7	bukë	bukë	NOUN	_	_	_	dobj	_	gloss=bread|Number=Sing
+8	keni	keni	VERB	_	_	_	_	_	gloss=have
+9	?	?	PUNCT	_	_	_	_	_	gloss=top
+10	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+11	.	.	PUNCT	_	_	_	_	_
+12	Ata	ata	PRON	_	_	_	_	_	gloss=they
+13	iu	iu	PRON	_	_	_	_	_	gloss=to them
+14	përgjigjën	përgjigjën	VERB	_	_	_	dobj	_	gloss=answered
+15	:	:	PUNCT	_	_	_	_	_
+16	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+17	Shtatë	shtatë	NUM	_	_	_	_	_	gloss=seven
+18	bukë	bukë	NOUN	_	_	_	dobj	_	gloss=bread|Number=Sing
+19	dhe	dhe	CCONJ	_	_	14	cc	_	gloss=and|ConjType=Cmp
+20	disa	disa	DET	_	_	_	_	_	gloss=some
+21	peshq	peshq	NOUN	_	_	14	conj	_	gloss=fish|Number=Sing
+22	të	të	PART	_	_	_	_	_	gloss=be
+23	vegjël	vegjël	ADJ	_	_	21	amod	_	gloss=small|Degree=Pos
+24	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 40015001
+# ref_id = Matthew 15:1
+# eng_text = Then Pharisees and scribes come to Jesus from Jerusalem , saying ,
+# sqi_text = Farisenjtë dhe skribët erdhën te Jezui nga Jerusalemi dhe i thanë :
+1	Farisenjtë	farisenjtë	PROPN	_	_	_	nsubj	_	gloss=Pharisees|Number=Plur
+2	dhe	dhe	CCONJ	_	_	1	cc	_	gloss=and|ConjType=Cmp
+3	skribët	skribët	NOUN	_	_	1	conj	_	gloss=teachers|Number=Plur
+4	erdhën	erdhën	VERB	_	_	_	_	_	gloss=came
+5	te	te	ADP	_	_	_	_	_	gloss=to
+6	Jezui	jezui	PROPN	_	_	_	dobj	_	gloss=Jesus|Number=Sing
+7	nga	nga	ADP	_	_	_	prep	_	gloss=from
+8	Jerusalemi	jerusalemi	PROPN	_	_	7	pobj	_	gloss=Jerusalem|Number=Sing
+9	dhe	dhe	CCONJ	_	_	1	cc	_	gloss=and|ConjType=Cmp
+10	i	i	PRON	_	_	_	_	_	gloss=to him
+11	thanë	thanë	VERB	_	_	_	_	_	gloss=said
+12	:	:	PUNCT	_	_	_	_	_
+
+# sent_id = 41014034
+# ref_id = Mark 14:34
+# eng_text = He said to them , " My soul is exceedingly sorrowful , even to death . Stay here , and watch . "
+# sqi_text = Pastaj u tha : « Shpirti im është i trishtuar deri në vdekje . Qëndroni këtu dhe rrini zgjuar » .
+1	Pastaj	pastaj	ADV	_	_	_	_	_	gloss=then
+2	u	u	PRON	_	_	_	_	_	gloss=to them
+3	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	Shpirti	shpirti	NOUN	_	_	0	root	_	gloss=soul
+7	im	im	DET	_	_	_	_	_	gloss=my
+8	është	është	AUX	_	_	15	auxpass	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+9	i	i	PART	_	_	_	_	_	gloss=adjectival marker
+10	trishtuar	trishtuar	ADJ	_	_	_	pobj	_	gloss=sorrowful
+11	deri	deri	ADP	_	_	3	ccomp	_	gloss=until
+12	në	në	ADP	_	_	_	_	_	gloss=to
+13	vdekje	vdekje	NOUN	_	_	_	pobj	_	gloss=death|Number=Sing
+14	.	.	PUNCT	_	_	_	_	_
+15	Qëndroni	qëndroni	VERB	_	_	3	ccomp	_	gloss=stay|VerbForm=Fin
+16	këtu	këtu	ADV	_	_	18	advmod	_	gloss=here|PronType=Dem
+17	dhe	dhe	CCONJ	_	_	18	cc	_	gloss=and|ConjType=Cmp
+18	rrini	rrini	VERB	_	_	0	root	_	gloss=Stay|VerbForm=Fin
+19	zgjuar	zgjuar	ADJ	_	_	_	xcomp	_	gloss=awake
+20	»	»	PUNCT	_	_	18	punct	_	PunctSide=Fin|PunctType=Quot
+21	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41014022
+# ref_id = Mark 14:22
+# eng_text = As they were eating , Jesus took bread , and when he had blessed , he broke it , and gave to them , and said , " Take , eat . This is my body . "
+# sqi_text = Kur po hanin , mori bukën , tha lutjen e bekimit , e theu , ua dha atyre dhe tha : « Merrni , ky është trupi im » .
+1	Kur	kur	SCONJ	_	_	_	_	_	gloss=When
+2	po	po	PART	_	_	_	_	_	gloss=progressive marker
+3	hanin	hanin	VERB	_	_	5	advcl	_	gloss=eating|Aspect=Prog|Tense=Pres|VerbForm=Part
+4	,	,	PUNCT	_	_	23	punct	_	PunctType=Comm
+5	mori	mori	VERB	_	_	0	root	_	gloss=took|Tense=Past|VerbForm=Fin
+6	bukën	bukën	NOUN	_	_	5	dobj	_	gloss=bread|Number=Sing
+7	,	,	PUNCT	_	_	23	punct	_	PunctType=Comm
+8	tha	tha	VERB	_	_	_	_	_	gloss=said
+9	lutjen	lutjen	NOUN	_	_	_	_	_	gloss=prayer
+10	e	e	PRON	_	_	23	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+11	bekimit	bekimit	NOUN	_	_	5	conj	_	gloss=blessing
+12	,	,	PUNCT	_	_	23	punct	_	PunctType=Comm
+13	e	e	PRON	_	_	23	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+14	theu	theu	VERB	_	_	0	root	_	gloss=broke|Tense=Past|VerbForm=Fin
+15	,	,	PUNCT	_	_	23	punct	_	PunctType=Comm
+16	ua	ua	PRON	_	_	_	_	_	gloss=to them
+17	dha	dha	VERB	_	_	14	conj	_	gloss=gave|Tense=Past|VerbForm=Fin
+18	atyre	atyre	PRON	_	_	_	_	_	gloss=them
+19	dhe	dhe	CCONJ	_	_	14	cc	_	gloss=and|ConjType=Cmp
+20	tha	tha	VERB	_	_	_	_	_	gloss=said
+21	:	:	PUNCT	_	_	_	_	_
+22	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+23	Merrni	merrni	VERB	_	_	_	xcomp	_	gloss=Take|VerbForm=Fin
+24	,	,	PUNCT	_	_	23	punct	_	PunctType=Comm
+25	ky	ky	PRON	_	_	_	_	_	gloss=this
+26	është	është	AUX	_	_	23	advcl	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+27	trupi	trupi	NOUN	_	_	26	attr	_	gloss=body|Number=Sing
+28	im	im	DET	_	_	27	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+29	»	»	PUNCT	_	_	14	punct	_	PunctSide=Fin|PunctType=Quot
+30	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41015002
+# ref_id = Mark 15:2
+# eng_text = Pilate asked him , " Are you the King of the Jews ? " He answered , " So you say . "
+# sqi_text = Pilati e pyeti : « A je ti mbreti i judenjve ? » . Jezui iu përgjigj : « Ti vetë po e thua » .
+1	Pilati	pilati	PROPN	_	_	3	nsubj	_	gloss=Pilate|Number=Sing
+2	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+3	pyeti	pyeti	VERB	_	_	0	root	_	gloss=asked|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	17	punct	_	PunctSide=Ini|PunctType=Quot
+6	A	a	PART	_	_	_	_	_	gloss=yes (question particle)
+7	je	je	AUX	_	_	_	_	_	gloss=are
+8	ti	ti	PRON	_	_	_	_	_	gloss=you
+9	mbreti	mbreti	NOUN	_	_	_	attr	_	gloss=king|Number=Sing
+10	i	i	DET	_	_	_	_	_	gloss=the
+11	judenjve	judenjve	NOUN	_	_	_	_	_	gloss=Jews
+12	?	?	PUNCT	_	_	_	_	_	gloss=top
+13	»	»	PUNCT	_	_	17	punct	_	PunctSide=Fin|PunctType=Quot
+14	.	.	PUNCT	_	_	_	_	_
+15	Jezui	jezui	PROPN	_	_	17	nsubj	_	gloss=Jesus|Number=Sing
+16	iu	iu	PRON	_	_	_	_	_	gloss=to him
+17	përgjigj	përgjigj	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+18	:	:	PUNCT	_	_	_	_	_
+19	«	«	PUNCT	_	_	17	punct	_	PunctSide=Ini|PunctType=Quot
+20	Ti	ti	PRON	_	_	_	nsubj	_	gloss=You|Case=Nom|Person=2|PronType=Prs
+21	vetë	vetë	PRON	_	_	_	_	_	gloss=yourself
+22	po	po	PART	_	_	_	_	_	gloss=progressive marker
+23	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+24	thua	thua	VERB	_	_	_	_	_	gloss=say
+25	»	»	PUNCT	_	_	17	punct	_	PunctSide=Fin|PunctType=Quot
+26	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41012023
+# ref_id = Mark 12:23
+# eng_text = In the resurrection , when they rise , whose wife will she be of them ? For the seven had her as a wife . "
+# sqi_text = Pas ngjalljes , gruaja e kujt do të jetë ajo , meqenëse të shtatë e patën për grua ? » .
+1	Pas	pas	ADP	_	_	_	_	_	gloss=after
+2	ngjalljes	ngjalljes	NOUN	_	_	_	pobj	_	gloss=resurrection|Number=Sing
+3	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+4	gruaja	gruaja	NOUN	_	_	8	attr	_	gloss=wife|Number=Sing
+5	e	e	PRON	_	_	_	_	_	gloss=it
+6	kujt	kujt	DET	_	_	4	poss	_	gloss=whose|Poss=Yes
+7	do	do	AUX	_	_	8	aux	_	gloss=will|VerbForm=Fin
+8	të	të	PART	_	_	_	ccomp	_	gloss=be|VerbForm=Inf
+9	jetë	jetë	AUX	_	_	_	_	_	gloss=be
+10	ajo	ajo	PRON	_	_	8	nsubj	_	gloss=she|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	meqenëse	meqenëse	SCONJ	_	_	_	_	_	gloss=since
+13	të	të	DET	_	_	_	ccomp	_	gloss=the
+14	shtatë	shtatë	NUM	_	_	_	pobj	_	gloss=seven|NumType=Card
+15	e	e	PRON	_	_	_	_	_	gloss=her
+16	patën	patën	VERB	_	_	_	_	_	gloss=had
+17	për	për	ADP	_	_	_	_	_	gloss=as
+18	grua	grua	NOUN	_	_	_	_	_	gloss=wife
+19	?	?	PUNCT	_	_	_	_	_	gloss=top
+20	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+21	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 41011007
+# ref_id = Mark 11:7
+# eng_text = They brought the colt to Jesus , and threw their garments on him , and Jesus sat on him .
+# sqi_text = Pastaj e sollën kërriçin te Jezui , i hodhën përsipër rrobat e tyre dhe Jezui u ul mbi të .
+1	Pastaj	pastaj	ADV	_	_	_	_	_	gloss=then
+2	e	e	PRON	_	_	_	pobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+3	sollën	sollën	VERB	_	_	0	root	_	gloss=brought|Tense=Past|VerbForm=Fin
+4	kërriçin	kërriçin	NOUN	_	_	3	conj	_	gloss=colt
+5	te	te	ADP	_	_	_	_	_	gloss=to
+6	Jezui	jezui	PROPN	_	_	_	pobj	_	gloss=Jesus|Number=Sing
+7	,	,	PUNCT	_	_	3	punct	_	PunctType=Comm
+8	i	i	PRON	_	_	_	_	_	gloss=to him
+9	hodhën	hodhën	VERB	_	_	3	conj	_	gloss=threw|Tense=Past|VerbForm=Fin
+10	përsipër	përsipër	ADV	_	_	_	_	_	gloss=over
+11	rrobat	rrobat	NOUN	_	_	_	_	_	gloss=garments
+12	e	e	PRON	_	_	_	pobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+13	tyre	tyre	PRON	_	_	_	poss	_	gloss=their|Number=Plur|Person=3|Poss=Yes|PronType=Prs
+14	dhe	dhe	CCONJ	_	_	3	cc	_	gloss=and|ConjType=Cmp
+15	Jezui	jezui	PROPN	_	_	_	pobj	_	gloss=Jesus|Number=Sing
+16	u	u	PRON	_	_	_	_	_	gloss=reflexive clitic
+17	ul	ul	VERB	_	_	3	conj	_	gloss=sat|Tense=Past|VerbForm=Fin
+18	mbi	mbi	ADP	_	_	9	prep	_	gloss=over
+19	të	të	PRON	_	_	_	_	_	gloss=it
+20	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42020033
+# ref_id = Luke 20:33
+# eng_text = Therefore in the resurrection whose wife of them will she be ? For the seven had her as a wife . "
+# sqi_text = Pas ngjalljes , gruaja e kujt do të jetë ajo , meqenëse të shtatë e patën për grua ? » .
+1	Pas	pas	ADP	_	_	_	_	_	gloss=after
+2	ngjalljes	ngjalljes	NOUN	_	_	_	pobj	_	gloss=resurrection|Number=Sing
+3	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+4	gruaja	gruaja	NOUN	_	_	8	attr	_	gloss=wife|Number=Sing
+5	e	e	CCONJ	_	_	_	_	_	gloss=and
+6	kujt	kujt	DET	_	_	4	poss	_	gloss=whose|Poss=Yes
+7	do	do	AUX	_	_	8	aux	_	gloss=will|VerbForm=Fin
+8	të	të	PART	_	_	_	ccomp	_	gloss=be|VerbForm=Inf
+9	jetë	jetë	AUX	_	_	_	_	_	gloss=be
+10	ajo	ajo	PRON	_	_	8	nsubj	_	gloss=she|Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	meqenëse	meqenëse	SCONJ	_	_	_	pobj	_	gloss=since
+13	të	të	PART	_	_	_	ccomp	_	gloss=be|VerbForm=Inf
+14	shtatë	shtatë	NUM	_	_	_	pobj	_	gloss=seven|NumType=Card
+15	e	e	PRON	_	_	_	_	_	gloss=it
+16	patën	patën	VERB	_	_	_	_	_	gloss=had
+17	për	për	ADP	_	_	_	_	_	gloss=as
+18	grua	grua	NOUN	_	_	_	_	_	gloss=wife
+19	?	?	PUNCT	_	_	_	_	_	gloss=top
+20	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+21	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42022057
+# ref_id = Luke 22:57
+# eng_text = He denied Jesus , saying , " Woman , I don't know him . "
+# sqi_text = Por Pjetri e mohoi dhe tha : « Grua , unë nuk e njoh atë » .
+1	Por	por	CCONJ	_	_	14	cc	_	gloss=But|ConjType=Cmp
+2	Pjetri	pjetri	PROPN	_	_	14	nsubj	_	gloss=Peter|Number=Sing
+3	e	e	PRON	_	_	14	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+4	mohoi	mohoi	VERB	_	_	0	root	_	gloss=denied|Tense=Past|VerbForm=Fin
+5	dhe	dhe	CCONJ	_	_	_	_	_	gloss=and
+6	tha	tha	VERB	_	_	_	_	_	gloss=said
+7	:	:	PUNCT	_	_	_	_	_
+8	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+9	Grua	grua	NOUN	_	_	_	_	_	gloss=Woman
+10	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+11	unë	unë	PRON	_	_	_	_	_	gloss=I
+12	nuk	nuk	PART	_	_	_	_	_	gloss=not
+13	e	e	PRON	_	_	14	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+14	njoh	njoh	VERB	_	_	0	root	_	gloss=denied|Tense=Pres|VerbForm=Fin
+15	atë	atë	PRON	_	_	_	_	_	gloss=him
+16	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+17	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 42008021
+# ref_id = Luke 8:21
+# eng_text = But he answered them , " My mother and my brothers are these who hear the word of God , and do it . "
+# sqi_text = Por ai u tha : « Nëna ime dhe vëllezërit e mi janë ata që e dëgjojnë dhe e zbatojnë fjalën e Perëndisë » .
+1	Por	por	CCONJ	_	_	_	_	_	gloss=But
+2	ai	ai	PRON	_	_	_	_	_	gloss=he
+3	u	u	PRON	_	_	_	_	_	gloss=to them
+4	tha	tha	VERB	_	_	_	_	_	gloss=said
+5	:	:	PUNCT	_	_	_	_	_
+6	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+7	Nëna	nëna	NOUN	_	_	_	nsubj	_	gloss=mother|Number=Sing
+8	ime	ime	PRON	_	_	7	poss	_	gloss=My|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+9	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+10	vëllezërit	vëllezërit	NOUN	_	_	7	conj	_	gloss=brothers|Number=Plur
+11	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+12	mi	mi	DET	_	_	_	_	_	gloss=my
+13	janë	janë	AUX	_	_	_	_	_	gloss=are
+14	ata	ata	PRON	_	_	_	attr	_	gloss=those|Number=Plur|PronType=Dem
+15	që	që	PRON	_	_	_	nsubj	_	gloss=who
+16	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+17	dëgjojnë	dëgjojnë	VERB	_	_	_	_	_	gloss=hear
+18	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+19	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+20	zbatojnë	zbatojnë	VERB	_	_	_	_	_	gloss=do
+21	fjalën	fjalën	NOUN	_	_	_	dobj	_	gloss=word|Number=Sing
+22	e	e	PRON	_	_	_	dobj	_	gloss=it|Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs
+23	Perëndisë	perëndisë	NOUN	_	_	_	_	_	gloss=God
+24	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43005011
+# ref_id = John 5:11
+# eng_text = He answered them , " He who made me well , the same said to me , ' Take up your mat , and walk . ' "
+# sqi_text = Ai u përgjigj : « Ai që më shëroi më tha : merre shtrojën tënde dhe ec ! » .
+1	Ai	ai	PRON	_	_	_	_	_	gloss=He
+2	u	u	PRON	_	_	_	prt	_	gloss=to them
+3	përgjigj	përgjigj	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	3	punct	_	PunctSide=Ini|PunctType=Quot
+6	Ai	ai	PRON	_	_	_	_	_	gloss=He
+7	që	që	PRON	_	_	9	nsubj	_	gloss=who
+8	më	më	PRON	_	_	11	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+9	shëroi	shëroi	VERB	_	_	_	relcl	_	gloss=healed|Tense=Past|VerbForm=Fin
+10	më	më	PRON	_	_	11	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+11	tha	tha	VERB	_	_	3	ccomp	_	gloss=told|Tense=Past|VerbForm=Fin
+12	:	:	PUNCT	_	_	_	_	_
+13	merre	merre	VERB	_	_	_	_	_	gloss=take
+14	shtrojën	shtrojën	NOUN	_	_	_	_	_	gloss=mat
+15	tënde	tënde	DET	_	_	_	_	_	gloss=your
+16	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+17	ec	ec	VERB	_	_	_	conj	_	gloss=walk|VerbForm=Fin
+18	!	!	PUNCT	_	_	_	_	_	gloss=buy
+19	»	»	PUNCT	_	_	3	punct	_	PunctSide=Fin|PunctType=Quot
+20	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43006056
+# ref_id = John 6:56
+# eng_text = He who eats my flesh and drinks my blood lives in me , and I in him .
+# sqi_text = Kush ha mishin tim dhe pi gjakun tim mbetet në mua dhe unë në të .
+1	Kush	kush	PRON	_	_	_	_	_	gloss=Who
+2	ha	ha	VERB	_	_	_	relcl	_	gloss=eats|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+3	mishin	mishin	NOUN	_	_	2	dobj	_	gloss=flesh|Number=Sing
+4	tim	tim	DET	_	_	_	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+5	dhe	dhe	CCONJ	_	_	9	cc	_	gloss=and|ConjType=Cmp
+6	pi	pi	VERB	_	_	2	conj	_	gloss=drinks|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+7	gjakun	gjakun	NOUN	_	_	_	_	_	gloss=blood
+8	tim	tim	DET	_	_	_	poss	_	gloss=my|Number=Sing|Person=1|Poss=Yes|PronType=Prs
+9	mbetet	mbetet	VERB	_	_	0	root	_	gloss=remains|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+10	në	në	ADP	_	_	_	_	_	gloss=in
+11	mua	mua	PRON	_	_	_	pobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+12	dhe	dhe	CCONJ	_	_	9	cc	_	gloss=and|ConjType=Cmp
+13	unë	unë	PRON	_	_	_	_	_	gloss=I
+14	në	në	ADP	_	_	_	_	_	gloss=in
+15	të	të	PRON	_	_	_	_	_	gloss=him
+16	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 43011027
+# ref_id = John 11:27
+# eng_text = She said to him , " Yes , Lord . I have come to believe that you are the Christ , God's Son , he who comes into the world . "
+# sqi_text = Ajo i tha : « Po , Zot . Unë besoj se ti je Krishti , Biri i Perëndisë , që vjen në botë » .
+1	Ajo	ajo	PRON	_	_	_	_	_	gloss=She
+2	i	i	PRON	_	_	_	_	_	gloss=to him
+3	tha	tha	VERB	_	_	0	root	_	gloss=told|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	_	_
+5	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	Po	po	INTJ	_	_	3	intj	_	gloss=Yes
+7	,	,	PUNCT	_	_	17	punct	_	PunctType=Comm
+8	Zot	zot	PROPN	_	_	3	npadvmod	_	gloss=Lord|Number=Sing
+9	.	.	PUNCT	_	_	_	_	_
+10	Unë	unë	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+11	besoj	besoj	VERB	_	_	_	_	_	gloss=believe
+12	se	se	SCONJ	_	_	_	_	_	gloss=that
+13	ti	ti	PRON	_	_	_	_	_	gloss=you
+14	je	je	AUX	_	_	_	_	_	gloss=are
+15	Krishti	krishti	PROPN	_	_	_	attr	_	gloss=Messiah|Number=Sing
+16	,	,	PUNCT	_	_	17	punct	_	PunctType=Comm
+17	Biri	biri	PROPN	_	_	15	appos	_	gloss=Son|Number=Sing
+18	i	i	DET	_	_	_	_	_	gloss=genitive linker
+19	Perëndisë	perëndisë	NOUN	_	_	_	_	_	gloss=God
+20	,	,	PUNCT	_	_	17	punct	_	PunctType=Comm
+21	që	që	PRON	_	_	_	nsubj	_	gloss=who
+22	vjen	vjen	VERB	_	_	_	_	_	gloss=comes
+23	në	në	ADP	_	_	_	prep	_	gloss=into
+24	botë	botë	NOUN	_	_	23	pobj	_	gloss=world|Number=Sing
+25	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+26	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44022007
+# ref_id = Acts 22:7
+# eng_text = I fell to the ground , and heard a voice saying to me , ' Saul , Saul , why do you persecute me ? '
+# sqi_text = Unë rashë përtokë dhe dëgjova një zë që më tha : “ Saul , Saul , përse më përndjek ? ” .
+1	Unë	unë	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+2	rashë	rashë	VERB	_	_	_	_	_	gloss=fell
+3	përtokë	përtokë	ADV	_	_	_	_	_	gloss=to the ground
+4	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+5	dëgjova	dëgjova	VERB	_	_	_	conj	_	gloss=heard|Tense=Past|VerbForm=Fin
+6	një	një	DET	_	_	7	det	_	gloss=a|Definite=Ind|PronType=Art
+7	zë	zë	NOUN	_	_	5	dobj	_	gloss=voice|Number=Sing
+8	që	që	PRON	_	_	_	_	_	gloss=that
+9	më	më	PRON	_	_	19	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+10	tha	tha	VERB	_	_	_	_	_	gloss=said
+11	:	:	PUNCT	_	_	_	_	_
+12	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+13	Saul	saul	PROPN	_	_	19	npadvmod	_	gloss=Saul|Number=Sing
+14	,	,	PUNCT	_	_	19	punct	_	PunctType=Comm
+15	Saul	saul	PROPN	_	_	19	npadvmod	_	gloss=Saul|Number=Sing
+16	,	,	PUNCT	_	_	19	punct	_	PunctType=Comm
+17	përse	përse	SCONJ	_	_	19	advmod	_	gloss=why
+18	më	më	PRON	_	_	19	dobj	_	gloss=me|Case=Acc|Number=Sing|Person=1|PronType=Prs
+19	përndjek	përndjek	VERB	_	_	_	ccomp	_	gloss=persecuting|Aspect=Prog|Tense=Pres|VerbForm=Part
+20	?	?	PUNCT	_	_	_	_	_	gloss=top
+21	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+22	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44022027
+# ref_id = Acts 22:27
+# eng_text = The commanding officer came and asked him , " Tell me , are you a Roman ? " He said , " Yes . "
+# sqi_text = Komandanti erdhi dhe e pyeti Palin : « Më thuaj , a je romak ? » . Pali i tha : « Po » .
+1	Komandanti	komandanti	NOUN	_	_	_	_	_	gloss=commander
+2	erdhi	erdhi	VERB	_	_	_	_	_	gloss=came
+3	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+4	e	e	PRON	_	_	_	_	_	gloss=it
+5	pyeti	pyeti	VERB	_	_	_	conj	_	gloss=asked|Tense=Past|VerbForm=Fin
+6	Palin	palin	PROPN	_	_	_	nsubj	_	gloss=Paul|Number=Sing
+7	:	:	PUNCT	_	_	_	_	_
+8	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+9	Më	më	PRON	_	_	_	_	_	gloss=me
+10	thuaj	thuaj	VERB	_	_	5	xcomp	_	gloss=Tell|VerbForm=Inf
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	a	a	PART	_	_	_	_	_	gloss=question marker
+13	je	je	AUX	_	_	_	_	_	gloss=are
+14	romak	romak	NOUN	_	_	_	attr	_	gloss=Roman
+15	?	?	PUNCT	_	_	_	_	_	gloss=top
+16	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+17	.	.	PUNCT	_	_	_	_	_
+18	Pali	pali	PROPN	_	_	_	nsubj	_	gloss=Paul|Number=Sing
+19	i	i	PRON	_	_	_	_	_	gloss=to him
+20	tha	tha	VERB	_	_	_	_	_	gloss=said
+21	:	:	PUNCT	_	_	_	_	_
+22	«	«	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+23	Po	po	INTJ	_	_	_	intj	_	gloss=Yes
+24	»	»	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+25	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 45010009
+# ref_id = Romans 10:9
+# eng_text = that if you will confess with your mouth the Lord Jesus , and believe in your heart that God raised him from the dead , you will be saved .
+# sqi_text = Nëse rrëfen me gojë se Jezui është Zot dhe nëse beson me zemër se Perëndia e ngjalli atë prej të vdekurve , ti do të shpëtohesh .
+1	Nëse	nëse	SCONJ	_	_	_	mark	_	gloss=If
+2	rrëfen	rrëfen	VERB	_	_	_	_	_	gloss=confess
+3	me	me	ADP	_	_	_	prep	_	gloss=with
+4	gojë	gojë	NOUN	_	_	3	pobj	_	gloss=mouth|Number=Sing
+5	se	se	SCONJ	_	_	17	mark	_	gloss=that|PronType=Rel
+6	Jezui	jezui	PROPN	_	_	7	nsubj	_	gloss=Jesus|Number=Sing
+7	është	është	AUX	_	_	_	ccomp	_	gloss=is|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+8	Zot	zot	PROPN	_	_	7	attr	_	gloss=Lord|Number=Sing
+9	dhe	dhe	CCONJ	_	_	7	cc	_	gloss=and|ConjType=Cmp
+10	nëse	nëse	SCONJ	_	_	_	_	_	gloss=if
+11	beson	beson	VERB	_	_	_	_	_	gloss=believe
+12	me	me	ADP	_	_	_	prep	_	gloss=with
+13	zemër	zemër	NOUN	_	_	_	pobj	_	gloss=heart|Number=Sing
+14	se	se	SCONJ	_	_	17	mark	_	gloss=that|PronType=Rel
+15	Perëndia	perëndia	PROPN	_	_	17	nsubj	_	gloss=God|Number=Sing
+16	e	e	PRON	_	_	_	_	_	gloss=it
+17	ngjalli	ngjalli	VERB	_	_	_	ccomp	_	gloss=raised|Tense=Past|VerbForm=Fin
+18	atë	atë	PRON	_	_	_	_	_	gloss=him
+19	prej	prej	ADP	_	_	_	_	_	gloss=from
+20	të	të	DET	_	_	_	auxpass	_	gloss=the
+21	vdekurve	vdekurve	ADJ	_	_	_	pobj	_	gloss=dead|Degree=Pos
+22	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+23	ti	ti	PRON	_	_	_	_	_	gloss=you
+24	do	do	AUX	_	_	_	aux	_	gloss=will|VerbForm=Fin
+25	të	të	AUX	_	_	_	auxpass	_	gloss=be|VerbForm=Inf
+26	shpëtohesh	shpëtohesh	VERB	_	_	_	_	_	gloss=be saved
+27	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 48001017
+# ref_id = Galatians 1:17
+# eng_text = nor did I go up to Jerusalem to those who were apostles before me , but I went away into Arabia . Then I returned to Damascus .
+# sqi_text = dhe pa shkuar në Jerusalem tek ata që ishin apostuj para meje , shkova në Arabi dhe u ktheva përsëri në Damask .
+1	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+2	pa	pa	ADP	_	_	_	_	_	gloss=without
+3	shkuar	shkuar	VERB	_	_	_	_	_	gloss=going
+4	në	në	ADP	_	_	_	prep	_	gloss=into
+5	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+6	tek	tek	ADP	_	_	_	_	_	gloss=to
+7	ata	ata	PRON	_	_	_	pobj	_	gloss=those|Number=Plur|PronType=Dem
+8	që	që	PRON	_	_	_	nsubj	_	gloss=who
+9	ishin	ishin	AUX	_	_	_	_	_	gloss=were
+10	apostuj	apostuj	NOUN	_	_	_	attr	_	gloss=apostles|Number=Plur
+11	para	para	SCONJ	_	_	_	mark	_	gloss=before
+12	meje	meje	PRON	_	_	_	_	_	gloss=me
+13	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+14	shkova	shkova	VERB	_	_	_	_	_	gloss=I went
+15	në	në	ADP	_	_	_	prep	_	gloss=into
+16	Arabi	arabi	PROPN	_	_	_	_	_	gloss=Arabia
+17	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+18	u	u	PRON	_	_	_	prt	_	gloss=reflexive clitic
+19	ktheva	ktheva	VERB	_	_	_	_	_	gloss=returned
+20	përsëri	përsëri	ADV	_	_	_	_	_	gloss=again
+21	në	në	ADP	_	_	_	prep	_	gloss=into
+22	Damask	damask	PROPN	_	_	_	pobj	_	gloss=Damascus|Number=Sing
+23	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 62001002
+# ref_id = 1 John 1:2
+# eng_text = ( and the life was revealed , and we have seen , and testify , and declare to you the life , the eternal life , which was with the Father , and was revealed to us ) ;
+# sqi_text = Jeta u shfaq dhe ne e pamë . Prandaj dëshmojmë dhe ju shpallim jetën e amshuar , që ishte me Atin dhe na u shfaq neve .
+1	Jeta	jeta	NOUN	_	_	_	_	_	gloss=life
+2	u	u	PRON	_	_	_	_	_	gloss=itself
+3	shfaq	shfaq	VERB	_	_	_	conj	_	gloss=revealed|Aspect=Perf|Tense=Past|VerbForm=Part
+4	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+5	ne	ne	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+6	e	e	PRON	_	_	_	_	_	gloss=it
+7	pamë	pamë	VERB	_	_	_	conj	_	gloss=saw|Tense=Past
+8	.	.	PUNCT	_	_	_	_	_
+9	Prandaj	prandaj	ADV	_	_	_	_	_	gloss=Therefore
+10	dëshmojmë	dëshmojmë	VERB	_	_	_	_	_	gloss=testify
+11	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+12	ju	ju	PRON	_	_	_	pobj	_	gloss=you|Case=Acc|Person=2|PronType=Prs
+13	shpallim	shpallim	VERB	_	_	_	conj	_	gloss=revealed|Aspect=Perf|Tense=Past|VerbForm=Part
+14	jetën	jetën	NOUN	_	_	_	attr	_	gloss=life|Number=Sing
+15	e	e	DET	_	_	_	_	_	gloss=adjectival linker
+16	amshuar	amshuar	ADJ	_	_	14	amod	_	gloss=eternal|Degree=Pos
+17	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+18	që	që	PRON	_	_	_	nsubj	_	gloss=which
+19	ishte	ishte	AUX	_	_	_	_	_	gloss=was
+20	me	me	ADP	_	_	_	prep	_	gloss=with
+21	Atin	atin	PROPN	_	_	20	pobj	_	gloss=Father|Number=Sing
+22	dhe	dhe	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+23	na	na	PRON	_	_	_	pobj	_	gloss=us|Case=Acc|Number=Plur|Person=1|PronType=Prs
+24	u	u	PRON	_	_	_	_	_	gloss=to us
+25	shfaq	shfaq	VERB	_	_	_	conj	_	gloss=revealed|Aspect=Perf|Tense=Past|VerbForm=Part
+26	neve	neve	PRON	_	_	_	_	_	gloss=us
+27	.	.	PUNCT	_	_	_	_	_

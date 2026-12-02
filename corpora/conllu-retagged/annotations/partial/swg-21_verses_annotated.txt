@@ -1,0 +1,852 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: swg, Language: Swabian, Number of verses: 21
+## References: Bayley, C. C. (2026, November 1). Languages of Germany. Britannica. https://www.britannica.com/place/Germany/Languages ; Ethnologue. (n.d.). Swabian. https://www.ethnologue.com/language/swg/#materials ; Redakteur, M. H. (2021, July 29). 7 tips for learning (or rather partially understanding) Swabian. Secret Stuttgart. https://secretstuttgart.com/en/learn-schwabian/ ; Wikipedia contributors. (2026, April 18). Swabian German. Wikipedia. https://en.wikipedia.org/wiki/Swabian_German
+## Contributors: # Tricia Tan Yan Ting # 
+
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# swg_text = Nemad ka zwei Herre diene : entweda na ( er ) wird d eine hasse un d andere liebe , odr na ( er ) wird an däm eine hänge un d andere vuachte . Ihr kennt nit Gott diene un däm Mammon .
+1	Nemad	nemad	PRON	_	_	_	_	_	Gloss=him
+2	ka	ka	AUX	_	_	_	_	_	Gloss=can
+3	zwei	zwei	NUM	_	_	4	nummod	_	NumType=Card|Gloss=two
+4	Herre	herre	NOUN	_	_	5	dobj	_	Number=Plur|Gloss=masters
+5	diene	diene	VERB	_	_	0	root	_	VerbForm=Inf|Gloss=serve
+6	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+7	entweda	entweda	VERB	_	_	_	acomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=devoted
+8	na	na	PRON	_	_	_	_	_	Gloss=he
+9	(	(	PUNCT	_	_	_	_	_	Gloss=(
+10	er	er	PRON	_	_	_	_	_	Gloss=he
+11	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+12	wird	wird	AUX	_	_	_	aux	_	VerbForm=Fin|Gloss=will
+13	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+14	eine	eine	PRON	_	_	_	_	_	Gloss=one
+15	hasse	hasse	VERB	_	_	_	ccomp	_	VerbForm=Inf|Gloss=hate
+16	un	un	CCONJ	_	_	39	cc	_	ConjType=Cmp|Gloss=and
+17	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+18	andere	andere	PRON	_	_	_	_	_	Gloss=another
+19	liebe	liebe	VERB	_	_	_	_	_	Gloss=love
+20	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+21	odr	odr	CCONJ	_	_	_	_	_	Gloss=or
+22	na	na	PRON	_	_	_	_	_	Gloss=he
+23	(	(	PUNCT	_	_	_	_	_	Gloss=(
+24	er	er	PRON	_	_	_	_	_	Gloss=he
+25	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+26	wird	wird	AUX	_	_	_	aux	_	VerbForm=Fin|Gloss=will
+27	an	an	ADP	_	_	_	_	_	Gloss=to
+28	däm	däm	DET	_	_	_	_	_	Gloss=the
+29	eine	eine	PRON	_	_	_	_	_	Gloss=one
+30	hänge	hänge	VERB	_	_	_	conj	_	VerbForm=Inf|Gloss=despise
+31	un	un	CCONJ	_	_	39	cc	_	ConjType=Cmp|Gloss=and
+32	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+33	andere	andere	PRON	_	_	_	_	_	Gloss=another
+34	vuachte	vuachte	VERB	_	_	_	acomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=devoted
+35	.	.	PUNCT	_	_	40	punct	_	PunctType=Peri|Gloss=.
+36	Ihr	ihr	PRON	_	_	_	_	_	Gloss=you
+37	kennt	kennt	VERB	_	_	_	_	_	Gloss=can
+38	nit	nit	PART	_	_	_	_	_	Gloss=not
+39	Gott	gott	PROPN	_	_	40	dobj	_	Number=Sing|Gloss=God
+40	diene	diene	VERB	_	_	0	root	_	VerbForm=Inf|Gloss=serve
+41	un	un	CCONJ	_	_	39	cc	_	ConjType=Cmp|Gloss=and
+42	däm	däm	DET	_	_	_	_	_	Gloss=the
+43	Mammon	mammon	PROPN	_	_	_	acomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=Mammon
+44	.	.	PUNCT	_	_	40	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# swg_text = Was meinet ihr ? Wenn ä Mensch hundat Schof het un eins vu däne doet sich vuirre : losst er nit de nineninzig uf d Berge , goht hi un suecht des vuirrte ?
+1	Was	was	PRON	_	_	_	_	_	Gloss=what
+2	meinet	meinet	VERB	_	_	_	_	_	Gloss=mean
+3	ihr	ihr	PRON	_	_	_	_	_	Gloss=you
+4	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=?
+5	Wenn	wenn	SCONJ	_	_	_	_	_	Gloss=if
+6	ä	ä	DET	_	_	12	quantmod	_	Definite=Ind|PronType=Art|Gloss=the
+7	Mensch	mensch	NOUN	_	_	10	nsubj	_	Number=Sing|Gloss=human
+8	hundat	hundat	NUM	_	_	_	_	_	Gloss=hundred
+9	Schof	schof	NOUN	_	_	10	dobj	_	Number=Plur|Gloss=sheep
+10	het	het	AUX	_	_	_	advcl	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Gloss=has
+11	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+12	eins	eins	NUM	_	_	9	nummod	_	NumType=Card|Gloss=one
+13	vu	vu	ADP	_	_	_	_	_	Gloss=of
+14	däne	däne	DET	_	_	_	_	_	Gloss=them
+15	doet	doet	VERB	_	_	_	_	_	Gloss=doing
+16	sich	sich	PRON	_	_	_	_	_	Gloss=goes
+17	vuirre	vuirre	ADP	_	_	_	_	_	|Gloss=astray
+18	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+19	losst	losst	VERB	_	_	_	_	_	Gloss=leave
+20	er	er	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+21	nit	nit	PART	_	_	_	_	_	Gloss=not
+22	de	de	DET	_	_	_	_	_	Gloss=the
+23	nineninzig	nineninzig	NUM	_	_	_	_	_	Gloss=ninety-nine
+24	uf	uf	ADP	_	_	_	prep	_	Gloss=on
+25	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+26	Berge	berge	NOUN	_	_	_	_	_	|Gloss=mountain
+27	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+28	goht	goht	VERB	_	_	_	_	_	Gloss=went
+29	hi	hi	PRON	_	_	_	_	_	Gloss=there
+30	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+31	suecht	suecht	VERB	_	_	_	_	_	Gloss=seeks
+32	des	des	DET	_	_	_	_	_	Gloss=the
+33	vuirrte	vuirrte	NOUN	_	_	_	_	_	|Gloss=virtue
+34	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=?
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# swg_text = Un na ( er ) het gsait zue ihr : Was willsch dü ? Sie het zue nem gsait : Loß mini beidi Buebä hocke in dinem Rich eina zue dinere Rechte un d andere zue dinere Linke .
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	na	na	PRON	_	_	_	_	_	Gloss=he
+3	(	(	PUNCT	_	_	_	_	_	Gloss=(
+4	er	er	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+5	)	)	PUNCT	_	_	25	punct	_	PunctType=Comm|Gloss=)
+6	het	het	AUX	_	_	_	_	_	Gloss=has
+7	gsait	gsait	VERB	_	_	_	_	_	Gloss=told
+8	zue	zue	ADP	_	_	_	_	_	Gloss=to
+9	ihr	ihr	PRON	_	_	_	pobj	_	Case=Acc|Person=2|PronType=Prs|Gloss=you
+10	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+11	Was	was	PRON	_	_	_	attr	_	Gloss=what
+12	willsch	willsch	VERB	_	_	_	_	_	Gloss=want
+13	dü	dü	PRON	_	_	_	_	_	Gloss=you
+14	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=?
+15	Sie	sie	PRON	_	_	_	_	_	Gloss=she
+16	het	het	AUX	_	_	_	_	_	Gloss=has
+17	zue	zue	ADP	_	_	_	_	_	Gloss=to
+18	nem	nem	PRON	_	_	_	_	_	Gloss=him
+19	gsait	gsait	VERB	_	_	_	_	_	Gloss=told
+20	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+21	Loß	loß	VERB	_	_	_	_	_	Gloss=let
+22	mini	mini	DET	_	_	_	_	_	Gloss=my
+23	beidi	beidi	NUM	_	_	_	_	_	Gloss=both
+24	Buebä	buebä	NOUN	_	_	25	nsubj	_	Number=Plur|Gloss=sons
+25	hocke	hocke	VERB	_	_	_	ccomp	_	Tense=Pres|VerbForm=Fin|Gloss=sit
+26	in	in	ADP	_	_	_	_	_	Gloss=in
+27	dinem	dinem	DET	_	_	_	_	_	Gloss=your
+28	Rich	rich	PROPN	_	_	_	pobj	_	Number=Sing|Gloss=Kingdom
+29	eina	eina	PRON	_	_	25	npadvmod	_	NumType=Card|Gloss=one
+30	zue	zue	ADP	_	_	_	_	_	Gloss=to
+31	dinere	dinere	DET	_	_	_	_	_	Gloss=you
+32	Rechte	rechte	NOUN	_	_	_	_	_	Gloss=right
+33	un	un	CCONJ	_	_	29	cc	_	ConjType=Cmp|Gloss=and
+34	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+35	andere	andere	PRON	_	_	_	_	_	Gloss=another
+36	zue	zue	ADP	_	_	_	_	_	Gloss=to
+37	dinere	dinere	DET	_	_	_	_	_	Gloss=you
+38	Linke	linke	NOUN	_	_	_	_	_	Gloss=left
+39	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# swg_text = Ihr wißt , daß in zwei Däg Passa isch ; un dr Menschebue wird ibaantwortet wäre , daß sa ( er ) kriizigt wär .
+1	Ihr	ihr	PRON	_	_	_	_	_	Gloss=you
+2	wißt	wißt	VERB	_	_	_	_	_	Gloss=know
+3	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+4	daß	daß	DET	_	_	_	_	_	Gloss=that
+5	in	in	ADP	_	_	_	_	_	Gloss=in
+6	zwei	zwei	NUM	_	_	7	nummod	_	NumType=Card|Gloss=two
+7	Däg	däg	NOUN	_	_	_	pobj	_	Number=Plur|Gloss=days
+8	Passa	passa	PROPN	_	_	_	_	_	Gloss=Passover
+9	isch	isch	VERB	_	_	_	_	_	Gloss=is
+10	;	;	PUNCT	_	_	_	_	_	gloss=fiery
+11	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+12	dr	dr	DET	_	_	_	_	_	Gloss=the
+13	Menschebue	menschebue	PROPN	_	_	_	pobj	_	Number=Sing|Gloss=Man
+14	wird	wird	AUX	_	_	15	aux	_	VerbForm=Fin|Gloss=will
+15	ibaantwortet	ibaantwortet	VERB	_	_	_	conj	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=handed
+16	wäre	wäre	VERB	_	_	_	_	_	Gloss=were
+17	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+18	daß	daß	DET	_	_	_	_	_	Gloss=that
+19	sa	sa	PRON	_	_	_	_	_	Gloss=he
+20	(	(	PUNCT	_	_	_	_	_	Gloss=(
+21	er	er	PRON	_	_	_	_	_	Gloss=he
+22	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+23	kriizigt	kriizigt	VERB	_	_	15	advcl	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=crucified
+24	wär	wär	PRON	_	_	_	_	_	Gloss=who
+25	.	.	PUNCT	_	_	15	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# swg_text = un hän gsait : Er het gsait : Ich ka d Tempel Gottes abbreche un in dräi Däg ufbäue .
+1	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+2	hän	hän	VERB	_	_	_	_	_	Gloss=have
+3	gsait	gsait	VERB	_	_	_	_	_	Gloss=told
+4	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|Gloss=:
+5	Er	er	PRON	_	_	_	_	_	Gloss=he
+6	het	het	AUX	_	_	_	_	_	Gloss=has
+7	gsait	gsait	VERB	_	_	_	_	_	Gloss=told
+8	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot|Gloss=:
+9	Ich	ich	PRON	_	_	_	ccomp	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Gloss=I
+10	ka	ka	AUX	_	_	9	acomp	_	Degree=Pos|Gloss=can
+11	d	d	DET	_	_	12	det	_	Definite=Def|PronType=Art|Gloss=that
+12	Tempel	tempel	PROPN	_	_	_	dobj	_	gloss=Temple|Number=Sing
+13	Gottes	gottes	PROPN	_	_	_	_	_	Gloss=God
+14	abbreche	abbreche	VERB	_	_	_	_	_	|Gloss=destroy
+15	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+16	in	in	ADP	_	_	_	_	_	Gloss=in
+17	dräi	dräi	NUM	_	_	18	nummod	_	gloss=three|NumType=Card
+18	Däg	däg	NOUN	_	_	_	pobj	_	Number=Plur|Gloss=days
+19	ufbäue	ufbäue	VERB	_	_	_	_	_	|Gloss=build
+20	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# swg_text = Aba de elf Jinger gehn nohch Galiläa uf d Berg , wohi Jesus sie bschiede het .
+1	Aba	aba	CCONJ	_	_	_	_	_	Gloss=but
+2	de	de	DET	_	_	_	_	_	Gloss=the
+3	elf	elf	NUM	_	_	_	_	_	|Gloss=eleven
+4	Jinger	jinger	NOUN	_	_	_	nsubj	_	Number=Plur|Gloss=disciples
+5	gehn	gehn	VERB	_	_	_	_	_	Gloss=went
+6	nohch	nohch	VERB	_	_	_	_	_	Gloss=into
+7	Galiläa	galiläa	PROPN	_	_	_	pobj	_	gloss=Galilee|Number=Sing
+8	uf	uf	ADP	_	_	_	_	_	Gloss=on
+9	d	d	DET	_	_	10	det	_	Definite=Def|PronType=Art|Gloss=that
+10	Berg	berg	NOUN	_	_	_	pobj	_	gloss=mountain|Number=Sing
+11	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+12	wohi	wohi	ADV	_	_	_	_	_	Gloss=where
+13	Jesus	jesus	PROPN	_	_	_	_	_	Gloss=Jesus
+14	sie	sie	PRON	_	_	_	_	_	Gloss=she
+15	bschiede	bschiede	VERB	_	_	_	_	_	|Gloss=sent
+16	het	het	AUX	_	_	_	_	_	Gloss=has
+17	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# swg_text = Un s isch basiert , das sa am Sabbat durch d Ährefelda gloffe isch , un sini Jinger hän unterwägs agfange Ähre abzrisse .
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	s	s	PRON	_	_	_	_	_	Gloss=it
+3	isch	isch	VERB	_	_	_	_	_	Gloss=is
+4	basiert	basiert	VERB	_	_	_	_	_	Gloss=based
+5	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+6	das	das	DET	_	_	_	_	_	Gloss=that
+7	sa	sa	PRON	_	_	_	_	_	Gloss=he
+8	am	am	ADP	_	_	_	_	_	Gloss=on
+9	Sabbat	sabbat	PROPN	_	_	_	compound	_	gloss=Sabbath|Number=Sing
+10	durch	durch	ADP	_	_	_	prep	_	gloss=through
+11	d	d	DET	_	_	_	_	_	Gloss=that
+12	Ährefelda	ährefelda	PROPN	_	_	_	_	_	|Gloss=grain fields
+13	gloffe	gloffe	VERB	_	_	_	_	_	|Gloss=walked
+14	isch	isch	VERB	_	_	_	_	_	Gloss=is
+15	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+16	un	un	CCONJ	_	_	_	_	_	Gloss=and
+17	sini	sini	DET	_	_	_	_	_	Gloss=his
+18	Jinger	jinger	NOUN	_	_	_	nsubj	_	Number=Plur|Gloss=disciples
+19	hän	hän	VERB	_	_	_	_	_	Gloss=have
+20	unterwägs	unterwägs	ADV	_	_	_	_	_	|Gloss=on the go
+21	agfange	agfange	VERB	_	_	_	_	_	Gloss=start
+22	Ähre	ähre	NOUN	_	_	_	pobj	_	gloss=grain|Number=Sing
+23	abzrisse	abzrisse	NOUN	_	_	_	_	_	|Gloss=pluck
+24	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# swg_text = Un dr Schriftglehrte sait zue nem : Meischda , dü hesch wahrhaftig recht gschwätzt ! Gott isch nur eina , un isch kei andre üßa rem ;
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	dr	dr	DET	_	_	_	_	_	Gloss=the
+3	Schriftglehrte	schriftglehrte	NOUN	_	_	_	amod	_	Degree=Pos|Gloss=scribe
+4	sait	sait	VERB	_	_	_	ccomp	_	Tense=Past|VerbForm=Fin|Gloss=said
+5	zue	zue	ADP	_	_	_	_	_	Gloss=to
+6	nem	nem	PRON	_	_	_	_	_	Gloss=him
+7	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+8	Meischda	meischda	NOUN	_	_	4	npadvmod	_	gloss=Teacher|Number=Sing
+9	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+10	dü	dü	PRON	_	_	_	_	_	Gloss=you
+11	hesch	hesch	PRON	_	_	_	_	_	Gloss=he
+12	wahrhaftig	wahrhaftig	ADV	_	_	_	_	_	|Gloss=truly
+13	recht	recht	ADJ	_	_	_	_	_	Gloss=right
+14	gschwätzt	gschwätzt	VERB	_	_	_	_	_	Gloss=spoke
+15	!	!	PUNCT	_	_	_	_	_
+16	Gott	gott	PROPN	_	_	17	attr	_	Number=Sing|Gloss=God
+17	isch	isch	VERB	_	_	_	ccomp	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Gloss=is
+18	nur	nur	ADV	_	_	_	_	_	Gloss=only
+19	eina	eina	PRON	_	_	16	nummod	_	NumType=Card|Gloss=one
+20	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+21	un	un	CCONJ	_	_	16	cc	_	ConjType=Cmp|Gloss=and
+22	isch	isch	VERB	_	_	_	ccomp	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Gloss=is
+23	kei	kei	DET	_	_	_	_	_	Gloss=no
+24	andre	andre	NUM	_	_	_	_	_	Gloss=two
+25	üßa	üßa	VERB	_	_	0	root	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=spoken
+26	rem	rem	PRON	_	_	_	_	_	Gloss=them
+27	;	;	PUNCT	_	_	_	_	_	gloss=fiery
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# swg_text = Un na ( er ) kummt un findet sie we sie schlofe ( pfuse ) un sait zum Petrus : Simon , schlofsch dü ? kannsch dü nit , ei Schtund mit ma ( mir ) wache ?
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	na	na	PRON	_	_	_	_	_	Gloss=he
+3	(	(	PUNCT	_	_	_	_	_	Gloss=(
+4	er	er	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+5	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+6	kummt	kummt	VERB	_	_	_	_	_	Gloss=come
+7	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+8	findet	findet	VERB	_	_	_	conj	_	gloss=found|Tense=Past|VerbForm=Fin
+9	sie	sie	PRON	_	_	_	_	_	Gloss=she
+10	we	we	VERB	_	_	_	_	_	Gloss=were
+11	sie	sie	PRON	_	_	_	_	_	Gloss=she
+12	schlofe	schlofe	VERB	_	_	_	acomp	_	Degree=Pos|Gloss=sleep
+13	(	(	PUNCT	_	_	_	_	_	Gloss=(
+14	pfuse	pfuse	ADV	_	_	_	_	_	|Gloss=deep
+15	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+16	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+17	sait	sait	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|Gloss=said
+18	zum	zum	ADP	_	_	_	_	_	Gloss=to
+19	Petrus	petrus	PROPN	_	_	_	pobj	_	gloss=Peter|Number=Sing
+20	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+21	Simon	simon	PROPN	_	_	_	npadvmod	_	gloss=Simon|Number=Sing
+22	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+23	schlofsch	schlofsch	VERB	_	_	_	_	_	Gloss=sleeping
+24	dü	dü	PRON	_	_	_	_	_	Gloss=you
+25	?	?	PUNCT	_	_	37	punct	_	PunctType=Peri|Gloss=?
+26	kannsch	kannsch	VERB	_	_	_	_	_	|Gloss=can
+27	dü	dü	PRON	_	_	_	_	_	Gloss=you
+28	nit	nit	PART	_	_	_	_	_	Gloss=not
+29	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+30	ei	ei	DET	_	_	_	_	_	Gloss=one
+31	Schtund	schtund	NOUN	_	_	37	npadvmod	_	Number=Sing|Gloss=hour
+32	mit	mit	ADP	_	_	_	_	_	Gloss=with
+33	ma	ma	PRON	_	_	_	_	_	Gloss=me
+34	(	(	PUNCT	_	_	_	_	_	Gloss=(
+35	mir	mir	PRON	_	_	_	_	_	Gloss=me
+36	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+37	wache	wache	VERB	_	_	0	root	_	VerbForm=Inf|Gloss=awake
+38	?	?	PUNCT	_	_	37	punct	_	PunctType=Peri|Gloss=?
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# swg_text = un vierzig Däg lang vum Deufel vusuecht . Un na ( er ) het nigs gässe in däne Däg , un als sie ä End hän , het da ( er ) hunga ka .
+1	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+2	vierzig	vierzig	NUM	_	_	3	nummod	_	gloss=forty|NumType=Card
+3	Däg	däg	NOUN	_	_	_	pobj	_	Number=Plur|Gloss=days
+4	lang	lang	ADV	_	_	_	_	_	Gloss=long
+5	vum	vum	ADP	_	_	_	_	_	Gloss=from
+6	Deufel	deufel	NOUN	_	_	_	pobj	_	gloss=devil|Number=Sing
+7	vusuecht	vusuecht	VERB	_	_	_	_	_	Gloss=tempt
+8	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+9	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+10	na	na	PRON	_	_	_	_	_	Gloss=he
+11	(	(	PUNCT	_	_	_	_	_	Gloss=(
+12	er	er	PRON	_	_	_	nsubjpass	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+13	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+14	het	het	AUX	_	_	_	_	_	Gloss=has
+15	nigs	nigs	NOUN	_	_	_	_	_	Gloss=nothing
+16	gässe	gässe	VERB	_	_	_	_	_	|Gloss=eat
+17	in	in	ADP	_	_	_	_	_	Gloss=in
+18	däne	däne	DET	_	_	_	_	_	Gloss=them
+19	Däg	däg	NOUN	_	_	_	pobj	_	Number=Plur|Gloss=days
+20	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+21	un	un	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=and
+22	als	als	SCONJ	_	_	_	_	_	Gloss=as
+23	sie	sie	PRON	_	_	_	_	_	Gloss=she
+24	ä	ä	DET	_	_	_	_	_	Gloss=the
+25	End	end	NOUN	_	_	_	_	_	Gloss=end
+26	hän	hän	VERB	_	_	_	_	_	Gloss=have
+27	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+28	het	het	AUX	_	_	_	_	_	Gloss=has
+29	da	da	PRON	_	_	_	_	_	Gloss=he
+30	(	(	PUNCT	_	_	_	_	_	Gloss=(
+31	er	er	PRON	_	_	_	nsubjpass	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+32	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+33	hunga	hunga	ADJ	_	_	_	acomp	_	gloss=hungry|Degree=Pos
+34	ka	ka	AUX	_	_	_	_	_	Gloss=can
+35	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# swg_text = Kei Knecht ka zwei Herren diene ; entweda er wird d eine hasse un d andere liebe , odr er wird an däm eine hänge un d andere vuachte . Ihr kennt nit Gott diene un däm Mammon .
+1	Kei	kei	DET	_	_	_	_	_	|Gloss=no
+2	Knecht	knecht	NOUN	_	_	_	_	_	Gloss=servant
+3	ka	ka	AUX	_	_	_	_	_	Gloss=can
+4	zwei	zwei	NUM	_	_	_	nummod	_	NumType=Card|Gloss=two
+5	Herren	herren	NOUN	_	_	_	_	_	|Gloss=master
+6	diene	diene	VERB	_	_	0	root	_	VerbForm=Inf|Gloss=serve
+7	;	;	PUNCT	_	_	_	_	_	gloss=fiery
+8	entweda	entweda	VERB	_	_	_	acomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=devoted
+9	er	er	PRON	_	_	_	_	_	Gloss=he
+10	wird	wird	AUX	_	_	_	aux	_	VerbForm=Fin|Gloss=will
+11	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+12	eine	eine	PRON	_	_	_	_	_	Gloss=one
+13	hasse	hasse	VERB	_	_	_	ccomp	_	VerbForm=Inf|Gloss=hate
+14	un	un	CCONJ	_	_	34	cc	_	ConjType=Cmp|Gloss=and
+15	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+16	andere	andere	PRON	_	_	_	_	_	Gloss=another
+17	liebe	liebe	VERB	_	_	_	_	_	Gloss=love
+18	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+19	odr	odr	CCONJ	_	_	_	_	_	Gloss=or
+20	er	er	PRON	_	_	_	_	_	Gloss=he
+21	wird	wird	AUX	_	_	_	aux	_	VerbForm=Fin|Gloss=will
+22	an	an	ADP	_	_	_	_	_	Gloss=to
+23	däm	däm	DET	_	_	_	_	_	Gloss=the
+24	eine	eine	PRON	_	_	_	_	_	Gloss=one
+25	hänge	hänge	VERB	_	_	_	conj	_	VerbForm=Inf|Gloss=despise
+26	un	un	CCONJ	_	_	34	cc	_	ConjType=Cmp|Gloss=and
+27	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+28	andere	andere	PRON	_	_	_	_	_	Gloss=another
+29	vuachte	vuachte	VERB	_	_	_	acomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=devoted
+30	.	.	PUNCT	_	_	35	punct	_	PunctType=Peri|Gloss=.
+31	Ihr	ihr	PRON	_	_	_	_	_	Gloss=you
+32	kennt	kennt	VERB	_	_	_	_	_	Gloss=can
+33	nit	nit	PART	_	_	_	_	_	Gloss=not
+34	Gott	gott	PROPN	_	_	35	dobj	_	Number=Sing|Gloss=God
+35	diene	diene	VERB	_	_	0	root	_	VerbForm=Inf|Gloss=serve
+36	un	un	CCONJ	_	_	34	cc	_	ConjType=Cmp|Gloss=and
+37	däm	däm	DET	_	_	_	_	_	Gloss=the
+38	Mammon	mammon	PROPN	_	_	_	acomp	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=Mammon
+39	.	.	PUNCT	_	_	35	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# swg_text = Un dr eine , mit Name Kleopas , git zantwort un sait zue nem : Bisch dü dr einzige unda d Fremde in Jerusalem , der nit weiß , was in däne Däg dert gschähe isch ?
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	dr	dr	DET	_	_	_	_	_	Gloss=the
+3	eine	eine	PRON	_	_	_	_	_	Gloss=one
+4	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+5	mit	mit	ADP	_	_	_	_	_	Gloss=with
+6	Name	name	ADV	_	_	_	_	_	Gloss=named
+7	Kleopas	kleopas	PROPN	_	_	_	_	_	|Gloss=Cleopas
+8	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+9	git	git	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|Gloss=replied
+10	zantwort	zantwort	VERB	_	_	_	_	_	Gloss=lain
+11	un	un	CCONJ	_	_	_	_	_	Gloss=and
+12	sait	sait	VERB	_	_	_	_	_	Gloss=said
+13	zue	zue	ADP	_	_	_	_	_	Gloss=to
+14	nem	nem	PRON	_	_	_	_	_	Gloss=him
+15	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+16	Bisch	bisch	VERB	_	_	_	_	_	Gloss=are
+17	dü	dü	PRON	_	_	_	_	_	Gloss=you
+18	dr	dr	DET	_	_	_	_	_	Gloss=the
+19	einzige	einzige	ADJ	_	_	_	_	_	Gloss=only
+20	unda	unda	VERB	_	_	_	_	_	Gloss=among
+21	d	d	DET	_	_	33	det	_	Definite=Def|PronType=Art|Gloss=that
+22	Fremde	fremde	NOUN	_	_	_	_	_	Gloss=strangers
+23	in	in	ADP	_	_	_	_	_	Gloss=in
+24	Jerusalem	jerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+25	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+26	der	der	PRON	_	_	_	nsubj	_	gloss=who
+27	nit	nit	PART	_	_	_	_	_	Gloss=not
+28	weiß	weiß	VERB	_	_	_	_	_	Gloss=know
+29	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+30	was	was	PRON	_	_	_	_	_	Gloss=what
+31	in	in	ADP	_	_	_	_	_	Gloss=in
+32	däne	däne	DET	_	_	_	_	_	Gloss=them
+33	Däg	däg	NOUN	_	_	_	npadvmod	_	Number=Plur|Gloss=days
+34	dert	dert	DET	_	_	_	_	_	Gloss=that
+35	gschähe	gschähe	VERB	_	_	_	_	_	Gloss=happened
+36	isch	isch	VERB	_	_	_	_	_	Gloss=is
+37	?	?	PUNCT	_	_	_	_	_	|Gloss=?
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# swg_text = Er sait zue nene : Kumme un luege ! Sie kumme un sähn ’s un bliebe dän Dag bi nem . S war aba um di zehnti Schtund .
+1	Er	er	PRON	_	_	_	_	_	Gloss=he
+2	sait	sait	VERB	_	_	0	root	_	Tense=Past|VerbForm=Fin|Gloss=said
+3	zue	zue	ADP	_	_	_	_	_	Gloss=to
+4	nene	nene	PRON	_	_	_	_	_	Gloss=them
+5	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+6	Kumme	kumme	VERB	_	_	_	_	_	Gloss=come
+7	un	un	CCONJ	_	_	23	cc	_	ConjType=Cmp|Gloss=and
+8	luege	luege	VERB	_	_	_	_	_	Gloss=see
+9	!	!	PUNCT	_	_	_	_	_
+10	Sie	sie	PRON	_	_	_	_	_	Gloss=she
+11	kumme	kumme	VERB	_	_	_	_	_	Gloss=come
+12	un	un	CCONJ	_	_	23	cc	_	ConjType=Cmp|Gloss=and
+13	sähn	sähn	VERB	_	_	_	conj	_	gloss=see|VerbForm=Inf
+14	’s	’s	DET	_	_	_	_	_	Gloss=possessive
+15	un	un	CCONJ	_	_	23	cc	_	ConjType=Cmp|Gloss=and
+16	bliebe	bliebe	VERB	_	_	_	_	_	Gloss=stay
+17	dän	dän	DET	_	_	_	_	_	Gloss=that
+18	Dag	dag	NOUN	_	_	_	pobj	_	gloss=day|Number=Sing
+19	bi	bi	ADP	_	_	_	_	_	Gloss=with
+20	nem	nem	PRON	_	_	_	_	_	Gloss=him
+21	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+22	S	s	PRON	_	_	23	nsubj	_	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs|Gloss=it
+23	war	war	AUX	_	_	_	aux	_	gloss=was|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin
+24	aba	aba	CCONJ	_	_	_	_	_	Gloss=but
+25	um	um	ADP	_	_	_	_	_	Gloss=at
+26	di	di	DET	_	_	_	_	_	Gloss=the
+27	zehnti	zehnti	NUM	_	_	_	_	_	|Gloss=ten
+28	Schtund	schtund	NOUN	_	_	_	_	_	Gloss=hour
+29	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# swg_text = Denn eso het Gott d Welt gliebt ( leb ka ) , daß sa ( er ) si einzige Bue git , dmit alli , de a nen glaube , nit vulore wäre , sundern des ewige Läbä hän .
+1	Denn	denn	ADP	_	_	7	prep	_	gloss=For
+2	eso	eso	VERB	_	_	_	_	_	Gloss=ability
+3	het	het	AUX	_	_	_	_	_	Gloss=has
+4	Gott	gott	PROPN	_	_	7	nsubj	_	Number=Sing|Gloss=God
+5	d	d	DET	_	_	6	det	_	Definite=Def|PronType=Art|Gloss=that
+6	Welt	welt	NOUN	_	_	7	dobj	_	gloss=world|Number=Sing
+7	gliebt	gliebt	VERB	_	_	0	root	_	gloss=loved|Tense=Past|VerbForm=Fin
+8	(	(	PUNCT	_	_	_	_	_	Gloss=(
+9	leb	leb	VERB	_	_	_	_	_	Gloss=loves
+10	ka	ka	AUX	_	_	_	_	_	Gloss=can
+11	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+12	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+13	daß	daß	DET	_	_	_	mark	_	Gloss=that
+14	sa	sa	PRON	_	_	_	_	_	Gloss=he
+15	(	(	PUNCT	_	_	_	_	_	Gloss=(
+16	er	er	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+17	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+18	si	si	PRON	_	_	_	_	_	Gloss=it
+19	einzige	einzige	ADJ	_	_	_	_	_	Gloss=only
+20	Bue	bue	NOUN	_	_	_	_	_	Gloss=son
+21	git	git	VERB	_	_	_	_	_	Gloss=replied
+22	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+23	dmit	dmit	DET	_	_	_	_	_	Gloss=that
+24	alli	alli	DET	_	_	_	_	_	Gloss=all
+25	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+26	de	de	DET	_	_	_	_	_	Gloss=the
+27	a	a	ADP	_	_	_	_	_	Gloss=to
+28	nen	nen	NOUN	_	_	_	_	_	Gloss=him
+29	glaube	glaube	VERB	_	_	_	_	_	Gloss=believe
+30	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+31	nit	nit	PART	_	_	_	_	_	Gloss=not
+32	vulore	vulore	VERB	_	_	_	_	_	Gloss=lost
+33	wäre	wäre	VERB	_	_	_	_	_	Gloss=were
+34	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+35	sundern	sundern	SCONJ	_	_	_	_	_	Gloss=rather
+36	des	des	DET	_	_	_	_	_	Gloss=the
+37	ewige	ewige	ADJ	_	_	38	amod	_	gloss=eternal|Degree=Pos
+38	Läbä	läbä	VERB	_	_	39	dobj	_	Number=Sing|Gloss=live
+39	hän	hän	VERB	_	_	_	conj	_	VerbForm=Inf|Gloss=have
+40	.	.	PUNCT	_	_	7	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# swg_text = Do er etze ä Prophet war un gwißt het , daß nem Gott vuheiße het mit nem Eid , daß ä Nochkumme vu nem uf sinem Thron hocke soll ,
+1	Do	do	ADV	_	_	_	_	_	Gloss=now
+2	er	er	PRON	_	_	_	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+3	etze	etze	VERB	_	_	_	_	_	Gloss=is
+4	ä	ä	DET	_	_	5	det	_	Definite=Ind|PronType=Art|Gloss=the
+5	Prophet	prophet	NOUN	_	_	6	attr	_	gloss=prophet|Number=Sing
+6	war	war	AUX	_	_	0	root	_	gloss=was|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin
+7	un	un	CCONJ	_	_	6	cc	_	ConjType=Cmp|Gloss=and
+8	gwißt	gwißt	VERB	_	_	_	_	_	Gloss=knew
+9	het	het	AUX	_	_	_	_	_	Gloss=has
+10	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+11	daß	daß	DET	_	_	28	mark	_	Gloss=that
+12	nem	nem	PRON	_	_	_	_	_	Gloss=him
+13	Gott	gott	PROPN	_	_	14	nsubj	_	Number=Sing|Gloss=God
+14	vuheiße	vuheiße	VERB	_	_	_	ccomp	_	gloss=promised|Aspect=Perf|Tense=Past|VerbForm=Part
+15	het	het	AUX	_	_	_	_	_	Gloss=has
+16	mit	mit	ADP	_	_	_	_	_	Gloss=with
+17	nem	nem	PRON	_	_	_	_	_	Gloss=him
+18	Eid	eid	NOUN	_	_	_	pobj	_	gloss=oath|Number=Sing
+19	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+20	daß	daß	DET	_	_	28	mark	_	Gloss=that
+21	ä	ä	DET	_	_	5	det	_	Definite=Ind|PronType=Art|Gloss=the
+22	Nochkumme	nochkumme	NOUN	_	_	_	_	_	Gloss=descendent
+23	vu	vu	ADP	_	_	_	_	_	Gloss=of
+24	nem	nem	PRON	_	_	_	_	_	Gloss=him
+25	uf	uf	ADP	_	_	28	prep	_	Gloss=on
+26	sinem	sinem	PRON	_	_	_	_	_	Gloss=his
+27	Thron	thron	NOUN	_	_	25	pobj	_	gloss=throne|Number=Sing
+28	hocke	hocke	VERB	_	_	18	acl	_	VerbForm=Inf|Gloss=sit
+29	soll	soll	AUX	_	_	_	_	_	Gloss=should
+30	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# swg_text = Wel aba Lydda nooch bi Joppe isch , schickte de Jinger , als sie ghärt , hän daß Petrus dert war , zwei Männa zue nem un bitte nen : Säum ( tredel ) nit , zue uns ( us ) z kumme !
+1	Wel	wel	CCONJ	_	_	_	_	_	Gloss=as
+2	aba	aba	CCONJ	_	_	_	_	_	Gloss=but
+3	Lydda	lydda	PROPN	_	_	_	_	_	|Gloss=lydda
+4	nooch	nooch	ADP	_	_	_	_	_	Gloss=near
+5	bi	bi	ADP	_	_	_	_	_	Gloss=with
+6	Joppe	joppe	PROPN	_	_	_	_	_	Gloss=joppa
+7	isch	isch	VERB	_	_	_	_	_	Gloss=is
+8	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+9	schickte	schickte	VERB	_	_	_	_	_	Gloss=sent
+10	de	de	DET	_	_	_	_	_	Gloss=the
+11	Jinger	jinger	NOUN	_	_	_	_	_	Gloss=disciples
+12	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+13	als	als	SCONJ	_	_	_	_	_	Gloss=as
+14	sie	sie	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=3|PronType=Prs|Gloss=she
+15	ghärt	ghärt	VERB	_	_	_	ccomp	_	gloss=heard|Aspect=Perf|Tense=Past|VerbForm=Part
+16	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+17	hän	hän	VERB	_	_	_	_	_	Gloss=have
+18	daß	daß	DET	_	_	21	mark	_	Gloss=that
+19	Petrus	petrus	PROPN	_	_	21	nsubj	_	gloss=Peter|Number=Sing
+20	dert	dert	DET	_	_	_	_	_	Gloss=that
+21	war	war	AUX	_	_	15	ccomp	_	gloss=was|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin
+22	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+23	zwei	zwei	NUM	_	_	24	nummod	_	NumType=Card|Gloss=two
+24	Männa	männa	NOUN	_	_	_	dobj	_	gloss=men|Number=Plur
+25	zue	zue	ADP	_	_	_	_	_	Gloss=to
+26	nem	nem	PRON	_	_	_	_	_	Gloss=him
+27	un	un	CCONJ	_	_	_	_	_	Gloss=and
+28	bitte	bitte	VERB	_	_	_	_	_	Gloss=ask
+29	nen	nen	NOUN	_	_	_	_	_	Gloss=him
+30	:	:	PUNCT	_	_	_	_	_	|Gloss=:
+31	Säum	säum	VERB	_	_	_	_	_	|Gloss=hem
+32	(	(	PUNCT	_	_	_	_	_	Gloss=(
+33	tredel	tredel	NOUN	_	_	_	_	_	|Gloss=treadle
+34	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+35	nit	nit	PART	_	_	_	_	_	Gloss=not
+36	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+37	zue	zue	ADP	_	_	_	_	_	Gloss=to
+38	uns	uns	NOUN	_	_	_	_	_	Gloss=us
+39	(	(	PUNCT	_	_	_	_	_	Gloss=(
+40	us	us	PRON	_	_	_	_	_	Gloss=us
+41	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+42	z	z	DET	_	_	_	_	_	Gloss=the
+43	kumme	kumme	VERB	_	_	_	xcomp	_	VerbForm=Inf|Gloss=come
+44	!	!	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# swg_text = Un lueg , uf eimol sin dräi Männa vor rem Hus gschtande , in däm ma ( mir ) ware , vu Cäsarea zue ma ( mir ) gschickt .
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	lueg	lueg	VERB	_	_	_	_	_	Gloss=hold
+3	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+4	uf	uf	ADP	_	_	_	_	_	Gloss=on
+5	eimol	eimol	ADV	_	_	_	_	_	Gloss=once
+6	sin	sin	VERB	_	_	_	_	_	Gloss=are
+7	dräi	dräi	NUM	_	_	8	nummod	_	gloss=three|NumType=Card
+8	Männa	männa	NOUN	_	_	_	nsubj	_	gloss=men|Number=Plur
+9	vor	vor	ADV	_	_	_	_	_	Gloss=before
+10	rem	rem	PRON	_	_	_	_	_	Gloss=them
+11	Hus	hus	NOUN	_	_	_	pobj	_	gloss=house|Number=Sing
+12	gschtande	gschtande	VERB	_	_	_	_	_	Gloss=stand
+13	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+14	in	in	ADP	_	_	_	_	_	Gloss=in
+15	däm	däm	DET	_	_	_	_	_	Gloss=the
+16	ma	ma	PRON	_	_	_	_	_	Gloss=me
+17	(	(	PUNCT	_	_	_	_	_	Gloss=(
+18	mir	mir	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|Gloss=me
+19	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+20	ware	ware	VERB	_	_	_	_	_	Gloss=were
+21	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+22	vu	vu	ADP	_	_	_	_	_	Gloss=of
+23	Cäsarea	cäsarea	PROPN	_	_	_	pobj	_	gloss=Caesarea|Number=Sing
+24	zue	zue	ADP	_	_	_	_	_	Gloss=to
+25	ma	ma	PRON	_	_	_	_	_	Gloss=me
+26	(	(	PUNCT	_	_	_	_	_	Gloss=(
+27	mir	mir	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|Gloss=me
+28	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+29	gschickt	gschickt	VERB	_	_	8	relcl	_	Aspect=Perf|Tense=Past|VerbForm=Part|Gloss=sent
+30	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# swg_text = Eina aba reft des , dr andare des im Volk . Do er aba nigs Gwisses härä ka wägä dem Uflauf , het da ( er ) nen in d Burg fihre lo .
+1	Eina	eina	PRON	_	_	_	_	_	Gloss=one
+2	aba	aba	CCONJ	_	_	_	_	_	Gloss=but
+3	reft	reft	VERB	_	_	_	_	_	Gloss=called
+4	des	des	DET	_	_	_	_	_	Gloss=the
+5	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+6	dr	dr	DET	_	_	_	_	_	Gloss=the
+7	andare	andare	VERB	_	_	_	_	_	Gloss=becomes
+8	des	des	DET	_	_	_	_	_	Gloss=the
+9	im	im	VERB	_	_	_	_	_	Gloss=understand
+10	Volk	volk	NOUN	_	_	_	_	_	Gloss=people
+11	.	.	PUNCT	_	_	33	punct	_	PunctType=Peri|Gloss=.
+12	Do	do	ADV	_	_	_	_	_	Gloss=now
+13	er	er	PRON	_	_	33	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+14	aba	aba	CCONJ	_	_	_	_	_	Gloss=but
+15	nigs	nigs	NOUN	_	_	_	_	_	Gloss=nothing
+16	Gwisses	gwisses	VERB	_	_	_	_	_	|Gloss=certain
+17	härä	härä	VERB	_	_	_	_	_	Gloss=hear
+18	ka	ka	AUX	_	_	_	_	_	Gloss=can
+19	wägä	wägä	ADV	_	_	_	_	_	Gloss=since
+20	dem	dem	CCONJ	_	_	_	_	_	Gloss=because
+21	Uflauf	uflauf	NOUN	_	_	_	_	_	Gloss=arms
+22	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+23	het	het	AUX	_	_	_	_	_	Gloss=has
+24	da	da	PRON	_	_	_	_	_	Gloss=he
+25	(	(	PUNCT	_	_	_	_	_	Gloss=(
+26	er	er	PRON	_	_	33	nsubj	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Gloss=he
+27	)	)	PUNCT	_	_	33	punct	_	PunctType=Comm|Gloss=)
+28	nen	nen	NOUN	_	_	_	_	_	Gloss=him
+29	in	in	ADP	_	_	_	_	_	Gloss=in
+30	d	d	DET	_	_	_	det	_	Definite=Def|PronType=Art|Gloss=that
+31	Burg	burg	NOUN	_	_	_	_	_	|Gloss=castle
+32	fihre	fihre	VERB	_	_	_	_	_	Gloss=fire
+33	lo	lo	VERB	_	_	0	root	_	gloss=ordered|Tense=Past|VerbForm=Fin
+34	.	.	PUNCT	_	_	33	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# swg_text = Ich kenn ä Mensch in Chrischtus ; vor vierzehn Johr - isch scha ( er ) im Leib ( Ranze ) gsi ? i ( ich ) wiß ses nit ; odr isch scha ( er ) üßa däm Leib ( Ranze ) gsi ? i ( ich ) wiß ses au nit ; Gott wiß ses - , do wird sella vufrachtet ( wägbrocht ) bis in d dritte Himmel .
+1	Ich	ich	PRON	_	_	_	_	_	Gloss=I
+2	kenn	kenn	VERB	_	_	_	_	_	Gloss=swore
+3	ä	ä	DET	_	_	_	_	_	Gloss=the
+4	Mensch	mensch	NOUN	_	_	_	_	_	Gloss=human
+5	in	in	ADP	_	_	_	_	_	Gloss=in
+6	Chrischtus	chrischtus	PROPN	_	_	_	_	_	Gloss=Christ
+7	;	;	PUNCT	_	_	_	_	_	gloss=fiery
+8	vor	vor	ADV	_	_	_	_	_	Gloss=before
+9	vierzehn	vierzehn	NUM	_	_	10	nummod	_	gloss=fourteen|NumType=Card
+10	Johr	johr	NOUN	_	_	_	npadvmod	_	gloss=years|Number=Plur
+11	-	-	PUNCT	_	_	_	_	_
+12	isch	isch	VERB	_	_	_	_	_	Gloss=is
+13	scha	scha	VERB	_	_	_	_	_	Gloss=reject
+14	(	(	PUNCT	_	_	_	_	_	Gloss=(
+15	er	er	PRON	_	_	_	_	_	Gloss=he
+16	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+17	im	im	VERB	_	_	_	_	_	Gloss=understand
+18	Leib	leib	NOUN	_	_	_	pobj	_	gloss=body|Number=Sing
+19	(	(	PUNCT	_	_	_	_	_	Gloss=(
+20	Ranze	ranze	NOUN	_	_	_	pobj	_	gloss=body|Number=Sing
+21	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+22	gsi	gsi	NOUN	_	_	_	_	_	Gloss=morning
+23	?	?	PUNCT	_	_	_	_	_	|Gloss=?
+24	i	i	PRON	_	_	_	_	_	Gloss=I
+25	(	(	PUNCT	_	_	_	_	_	Gloss=(
+26	ich	ich	PRON	_	_	_	_	_	Gloss=I
+27	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+28	wiß	wiß	ADJ	_	_	_	_	_	Gloss=white
+29	ses	ses	VERB	_	_	_	_	_	Gloss=haven't
+30	nit	nit	PART	_	_	_	_	_	Gloss=not
+31	;	;	PUNCT	_	_	_	_	_	gloss=fiery
+32	odr	odr	CCONJ	_	_	_	cc	_	ConjType=Cmp|Gloss=or
+33	isch	isch	VERB	_	_	_	_	_	Gloss=is
+34	scha	scha	VERB	_	_	_	_	_	Gloss=reject
+35	(	(	PUNCT	_	_	_	_	_	Gloss=(
+36	er	er	PRON	_	_	_	_	_	Gloss=he
+37	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+38	üßa	üßa	VERB	_	_	_	_	_	Gloss=spoken
+39	däm	däm	DET	_	_	_	_	_	Gloss=the
+40	Leib	leib	NOUN	_	_	_	pobj	_	gloss=body|Number=Sing
+41	(	(	PUNCT	_	_	_	_	_	Gloss=(
+42	Ranze	ranze	NOUN	_	_	_	pobj	_	gloss=body|Number=Sing
+43	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+44	gsi	gsi	NOUN	_	_	_	_	_	Gloss=morning
+45	?	?	PUNCT	_	_	_	_	_	|Gloss=?
+46	i	i	PRON	_	_	_	_	_	Gloss=I
+47	(	(	PUNCT	_	_	_	_	_	Gloss=(
+48	ich	ich	PRON	_	_	_	_	_	Gloss=I
+49	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+50	wiß	wiß	ADJ	_	_	_	_	_	Gloss=white
+51	ses	ses	VERB	_	_	_	_	_	Gloss=haven't
+52	au	au	ADP	_	_	_	_	_	Gloss=on
+53	nit	nit	PART	_	_	_	_	_	Gloss=not
+54	;	;	PUNCT	_	_	_	_	_	gloss=fiery
+55	Gott	gott	PROPN	_	_	_	nsubj	_	Number=Sing|Gloss=God
+56	wiß	wiß	ADJ	_	_	_	_	_	Gloss=white
+57	ses	ses	VERB	_	_	_	_	_	Gloss=haven't
+58	-	-	PUNCT	_	_	_	_	_
+59	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+60	do	do	ADV	_	_	_	_	_	Gloss=now
+61	wird	wird	AUX	_	_	_	_	_	Gloss=will
+62	sella	sella	AUX	_	_	_	_	_	Gloss=be
+63	vufrachtet	vufrachtet	VERB	_	_	0	root	_	gloss=caught|Aspect=Perf|Tense=Past|VerbForm=Part
+64	(	(	PUNCT	_	_	_	_	_	Gloss=(
+65	wägbrocht	wägbrocht	VERB	_	_	0	root	_	gloss=caught|Aspect=Perf|Tense=Past|VerbForm=Part
+66	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+67	bis	bis	ADP	_	_	_	_	_	Gloss=until
+68	in	in	ADP	_	_	_	_	_	Gloss=in
+69	d	d	DET	_	_	71	det	_	Definite=Def|PronType=Art|Gloss=that
+70	dritte	dritte	ADJ	_	_	71	amod	_	gloss=third|Degree=Pos
+71	Himmel	himmel	PROPN	_	_	_	pobj	_	gloss=heaven|Number=Sing
+72	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# swg_text = Dorum isch ku d Liebi Gottes unda uns ( us ) , daß Gott si einzige Bue gschickt het in d Welt , dmit ma ( mir ) durch nen läbä solle .
+1	Dorum	dorum	ADP	_	_	_	_	_	|Gloss=by
+2	isch	isch	VERB	_	_	_	_	_	Gloss=is
+3	ku	ku	VERB	_	_	_	_	_	Gloss=was
+4	d	d	DET	_	_	22	det	_	Definite=Def|PronType=Art|Gloss=that
+5	Liebi	liebi	NOUN	_	_	_	_	_	Gloss=love
+6	Gottes	gottes	PROPN	_	_	_	_	_	Gloss=God
+7	unda	unda	VERB	_	_	_	_	_	Gloss=among
+8	uns	uns	NOUN	_	_	_	dobj	_	Case=Acc|Number=Plur|Person=1|PronType=Prs|Gloss=us
+9	(	(	PUNCT	_	_	_	_	_	Gloss=(
+10	us	us	PRON	_	_	_	dobj	_	Case=Acc|Number=Plur|Person=1|PronType=Prs|Gloss=us
+11	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+12	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+13	daß	daß	DET	_	_	_	mark	_	Gloss=that
+14	Gott	gott	PROPN	_	_	_	nsubj	_	Number=Sing|Gloss=God
+15	si	si	PRON	_	_	_	_	_	Gloss=it
+16	einzige	einzige	ADJ	_	_	_	_	_	Gloss=only
+17	Bue	bue	NOUN	_	_	_	_	_	Gloss=son
+18	gschickt	gschickt	VERB	_	_	_	_	_	Gloss=sent
+19	het	het	AUX	_	_	_	_	_	Gloss=has
+20	in	in	ADP	_	_	_	prep	_	Gloss=in
+21	d	d	DET	_	_	22	det	_	Definite=Def|PronType=Art|Gloss=that
+22	Welt	welt	NOUN	_	_	20	pobj	_	gloss=world|Number=Sing
+23	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+24	dmit	dmit	DET	_	_	_	_	_	Gloss=that
+25	ma	ma	PRON	_	_	_	_	_	Gloss=me
+26	(	(	PUNCT	_	_	_	_	_	Gloss=(
+27	mir	mir	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|Gloss=me
+28	)	)	PUNCT	_	_	_	_	_	|Gloss=)
+29	durch	durch	ADP	_	_	_	prep	_	gloss=through
+30	nen	nen	NOUN	_	_	_	_	_	Gloss=him
+31	läbä	läbä	VERB	_	_	_	_	_	Gloss=live
+32	solle	solle	AUX	_	_	_	_	_	Gloss=should
+33	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# swg_text = Un etze bitt i ( ich ) dich , Herrin - i ( ich ) schrib da kei neies Gebot , sundern des , was ma ( mir ) gha hän vu Afang a - , daß ma ( mir ) uns ( us ) undrenander leb hän .
+1	Un	un	CCONJ	_	_	_	_	_	Gloss=and
+2	etze	etze	VERB	_	_	_	_	_	Gloss=is
+3	bitt	bitt	VERB	_	_	_	_	_	Gloss=ask
+4	i	i	PRON	_	_	_	_	_	Gloss=I
+5	(	(	PUNCT	_	_	_	_	_	Gloss=(
+6	ich	ich	PRON	_	_	_	_	_	Gloss=I
+7	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+8	dich	dich	PRON	_	_	_	_	_	Gloss=yourself
+9	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+10	Herrin	herrin	VERB	_	_	0	root	_	gloss=writing|Aspect=Prog|Tense=Pres|VerbForm=Part
+11	-	-	PUNCT	_	_	_	_	_
+12	i	i	PRON	_	_	_	_	_	Gloss=I
+13	(	(	PUNCT	_	_	_	_	_	Gloss=(
+14	ich	ich	PRON	_	_	_	_	_	Gloss=I
+15	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+16	schrib	schrib	VERB	_	_	0	root	_	gloss=writing|Aspect=Prog|Tense=Pres|VerbForm=Part
+17	da	da	PRON	_	_	_	_	_	Gloss=he
+18	kei	kei	DET	_	_	_	_	_	Gloss=no
+19	neies	neies	NOUN	_	_	_	attr	_	gloss=commandment|Number=Sing
+20	Gebot	gebot	NOUN	_	_	_	attr	_	gloss=commandment|Number=Sing
+21	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+22	sundern	sundern	SCONJ	_	_	_	_	_	Gloss=rather
+23	des	des	DET	_	_	_	_	_	Gloss=the
+24	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+25	was	was	PRON	_	_	_	_	_	Gloss=what
+26	ma	ma	PRON	_	_	_	_	_	Gloss=me
+27	(	(	PUNCT	_	_	_	_	_	Gloss=(
+28	mir	mir	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|Gloss=me
+29	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+30	gha	gha	VERB	_	_	_	_	_	Gloss=go
+31	hän	hän	VERB	_	_	_	aux	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Gloss=have
+32	vu	vu	ADP	_	_	_	_	_	Gloss=of
+33	Afang	afang	NOUN	_	_	_	pobj	_	gloss=beginning|Number=Sing
+34	a	a	ADP	_	_	_	_	_	Gloss=to
+35	-	-	PUNCT	_	_	_	_	_
+36	,	,	PUNCT	_	_	_	_	_	|Gloss=,
+37	daß	daß	DET	_	_	_	mark	_	Gloss=that
+38	ma	ma	PRON	_	_	_	_	_	Gloss=me
+39	(	(	PUNCT	_	_	_	_	_	Gloss=(
+40	mir	mir	PRON	_	_	_	nsubj	_	Case=Nom|Number=Plur|Person=1|PronType=Prs|Gloss=me
+41	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+42	uns	uns	NOUN	_	_	_	_	_	Gloss=us
+43	(	(	PUNCT	_	_	_	_	_	Gloss=(
+44	us	us	PRON	_	_	_	_	_	Gloss=us
+45	)	)	PUNCT	_	_	_	punct	_	PunctType=Comm|Gloss=)
+46	undrenander	undrenander	PRON	_	_	_	_	_	|Gloss=one another
+47	leb	leb	VERB	_	_	_	_	_	Gloss=loves
+48	hän	hän	VERB	_	_	_	aux	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Gloss=have
+49	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri|Gloss=.
+

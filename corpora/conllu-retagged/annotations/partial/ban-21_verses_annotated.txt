@@ -1,0 +1,919 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: ban, Language: Balinese, Number of verses: 21
+## References: Arka, I. W. (2003). Balinese morphosyntax: A lexical-functional approach. Pacific Linguistics. ; Ethnologue. (n.d.). Bali. https://www.ethnologue.com/language/ban/ ; Kardana, I. N., & Satyawati, M. S. (2014). Morphosyntax of Balinese reciprocal constructions. ; Pramartha, C., Iswara, I. B. A. I., & Mogi, I. K. A. (2020). Digital humanities: Community participation in the Balinese language digital dictionary. Jurnal Sistem Informasi, 16(2), 18–30. ; Prilyasinta, N. W., & Purnawan, I. K. (2026). Revitalising Indigenous language: Students’ attitudes and parental involvement in Balinese language learning. Journal of Multilingual and Multicultural Development, 47(9), 5683–5699. https://doi.org/10.1080/01434632.2025.2566375 ; Shibatani, M., & Artawa, K. (2007). The middle voice in Balinese. In Proceedings of the Seventh International Symposium on Malay/Indonesian Linguistics. ; Ward, J. (1973). Phonology, morphophonemics and the dimensions of variation in spoken Balinese [Doctoral dissertation, Cornell University]. ; Yanti. (2022). Balinese phonological interference in English pronunciation by Denpasar people.
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# ban_text = " Tusing ada anak nyidayang magusti dadua . Ia tuara bakal nyidayang patuh subaktinne . Ia bakal geting teken ane adiri , nanging ane adiri bakal tresnaina . Ia bakal bakti pesan teken ane adiri , nanging ane lenan tusing bakal runguanga . Cening tusing nyidayang acepokan ngaula teken Ida Sang Hyang Widi Wasa muah teken kasugihan .
+1	"	"	PUNCT	_	_	_	_	_	_
+2	Tusing	tusing	PART	_	_	_	_	_	gloss=not
+3	ada	ada	VERB	_	_	_	_	_	gloss=exist
+4	anak	anak	NOUN	_	_	_	_	_	gloss=person
+5	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+6	magusti	magusti	VERB	_	_	_	_	_	gloss=serve
+7	dadua	dadua	NUM	_	_	_	_	_	gloss=two
+8	.	.	PUNCT	_	_	_	_	_	_
+9	Ia	ia	PRON	_	_	_	_	_	gloss=he
+10	tuara	tuara	PART	_	_	_	_	_	gloss=not
+11	bakal	bakal	AUX	_	_	_	_	_	gloss=will
+12	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+13	patuh	patuh	ADJ	_	_	_	_	_	gloss=equal
+14	subaktinne	subaktinne	VERB	_	_	_	_	_	gloss=serve
+15	.	.	PUNCT	_	_	_	_	_	_
+16	Ia	ia	PRON	_	_	_	_	_	gloss=he
+17	bakal	bakal	AUX	_	_	_	_	_	gloss=will
+18	geting	geting	VERB	_	_	_	_	_	gloss=hate
+19	teken	teken	ADP	_	_	_	_	_	gloss=to
+20	ane	ane	PRON	_	_	_	_	_	gloss=one
+21	adiri	adiri	NUM	_	_	_	_	_	gloss=one
+22	,	,	PUNCT	_	_	_	_	_	_
+23	nanging	nanging	CCONJ	_	_	_	_	_	gloss=but
+24	ane	ane	PRON	_	_	_	_	_	gloss=one
+25	adiri	adiri	NUM	_	_	_	_	_	gloss=one
+26	bakal	bakal	AUX	_	_	_	_	_	gloss=will
+27	tresnaina	tresnaina	VERB	_	_	_	_	_	gloss=love
+28	.	.	PUNCT	_	_	_	_	_	_
+29	Ia	ia	PRON	_	_	_	_	_	gloss=he
+30	bakal	bakal	AUX	_	_	_	_	_	gloss=will
+31	bakti	bakti	ADJ	_	_	_	_	_	gloss=devoted
+32	pesan	pesan	ADV	_	_	_	_	_	gloss=very
+33	teken	teken	ADP	_	_	_	_	_	gloss=to
+34	ane	ane	PRON	_	_	_	_	_	gloss=one
+35	adiri	adiri	NUM	_	_	_	_	_	gloss=one
+36	,	,	PUNCT	_	_	_	_	_	_
+37	nanging	nanging	CCONJ	_	_	_	_	_	gloss=but
+38	ane	ane	PRON	_	_	_	_	_	gloss=one
+39	lenan	lenan	ADJ	_	_	_	_	_	gloss=other
+40	tusing	tusing	PART	_	_	_	_	_	gloss=not
+41	bakal	bakal	AUX	_	_	_	_	_	gloss=will
+42	runguanga	runguanga	VERB	_	_	_	_	_	gloss=heed
+43	.	.	PUNCT	_	_	_	_	_	_
+44	Cening	cening	PRON	_	_	_	_	_	gloss=you
+45	tusing	tusing	PART	_	_	_	_	_	gloss=not
+46	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+47	acepokan	acepokan	ADV	_	_	_	_	_	gloss=simultaneously
+48	ngaula	ngaula	VERB	_	_	_	_	_	gloss=serve
+49	teken	teken	ADP	_	_	_	_	_	gloss=to
+50	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+51	Sang	sang	DET	_	_	_	_	_	gloss=HON
+52	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+53	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+54	Wasa	wasa	PROPN	_	_	_	dobj	_	gloss=God|Number=Sing
+55	muah	muah	CCONJ	_	_	_	_	_	gloss=and
+56	teken	teken	ADP	_	_	_	_	_	gloss=to
+57	kasugihan	kasugihan	NOUN	_	_	_	_	_	gloss=wealth
+58	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# ban_text = Yen ada anak ngelah biri-biri satus , laut ilang aukud , kenken yen manut pepineh ceninge ? Anake ane ngelahang biri-birine ento lakar ngalahin biri-birine ane sangang dasa sia ento ngamah padang di bukite , tur ia ngalih biri-birine ane ilang ento .
+1	Yen	yen	SCONJ	_	_	_	_	_	gloss=if
+2	ada	ada	VERB	_	_	_	_	_	gloss=exist
+3	anak	anak	NOUN	_	_	_	_	_	gloss=person
+4	ngelah	ngelah	VERB	_	_	_	_	_	gloss=have
+5	biri-biri	biri-biri	NOUN	_	_	_	dobj	_	gloss=sheep|Number=Plur
+6	satus	satus	NUM	_	_	21	nummod	_	gloss=hundred|NumType=Card
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+8	laut	laut	ADV	_	_	_	_	_	gloss=then
+9	ilang	ilang	VERB	_	_	_	relcl	_	gloss=lost|Aspect=Perf|Tense=Past|VerbForm=Part
+10	aukud	aukud	NUM	_	_	_	_	_	gloss=one
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	kenken	kenken	ADV	_	_	_	_	_	gloss=how
+13	yen	yen	SCONJ	_	_	_	_	_	gloss=if
+14	manut	manut	ADP	_	_	_	_	_	gloss=according to
+15	pepineh	pepineh	NOUN	_	_	_	_	_	gloss=thought
+16	ceninge	ceninge	PRON	_	_	_	_	_	gloss=your
+17	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+18	Anake	anake	NOUN	_	_	_	_	_	gloss=person
+19	ane	ane	PRON	_	_	_	_	_	gloss=who
+20	ngelahang	ngelahang	VERB	_	_	_	_	_	gloss=own
+21	biri-birine	biri-birine	NOUN	_	_	_	dobj	_	gloss=sheep|Number=Plur
+22	ento	ento	DET	_	_	_	_	_	gloss=those
+23	lakar	lakar	AUX	_	_	_	_	_	gloss=will
+24	ngalahin	ngalahin	VERB	_	_	_	_	_	gloss=leave
+25	biri-birine	biri-birine	NOUN	_	_	_	dobj	_	gloss=sheep|Number=Plur
+26	ane	ane	PRON	_	_	_	_	_	gloss=that
+27	sangang	sangang	NUM	_	_	_	_	_	gloss=nine
+28	dasa	dasa	NUM	_	_	_	_	_	gloss=ten
+29	sia	sia	NUM	_	_	_	_	_	gloss=nine
+30	ento	ento	DET	_	_	_	_	_	gloss=those
+31	ngamah	ngamah	VERB	_	_	_	_	_	gloss=eat
+32	padang	padang	NOUN	_	_	_	_	_	gloss=grass
+33	di	di	ADP	_	_	_	_	_	gloss=in
+34	bukite	bukite	NOUN	_	_	_	_	_	gloss=mountainside
+35	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+36	tur	tur	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+37	ia	ia	PRON	_	_	_	_	_	gloss=he
+38	ngalih	ngalih	VERB	_	_	_	advcl	_	gloss=search|VerbForm=Inf
+39	biri-birine	biri-birine	NOUN	_	_	_	dobj	_	gloss=sheep|Number=Plur
+40	ane	ane	PRON	_	_	_	_	_	gloss=that
+41	ilang	ilang	VERB	_	_	_	relcl	_	gloss=lost|Aspect=Perf|Tense=Past|VerbForm=Part
+42	ento	ento	DET	_	_	_	_	_	gloss=that
+43	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# ban_text = Pangandikan Ida Hyang Yesus : " Meme , napi wenten buat ? " Atur danene : " Yen Guru sampun jumeneng nata , icenja pianak titiange kekalih puniki mangda dados pangabih ring kiwa tengen singasanan Palungguh Guru . "
+1	Pangandikan	pangandikan	VERB	_	_	_	_	_	gloss=said
+2	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+3	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+4	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+5	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	"	"	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+7	Meme	meme	NOUN	_	_	_	nsubj	_	gloss=request|Number=Sing
+8	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+9	napi	napi	PRON	_	_	_	_	_	gloss=What
+10	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+11	buat	buat	NOUN	_	_	_	_	_	gloss=need
+12	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+13	"	"	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+14	Atur	atur	NOUN	_	_	_	_	_	gloss=speech
+15	danene	danene	PRON	_	_	_	_	_	gloss=his
+16	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+17	"	"	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+18	Yen	yen	SCONJ	_	_	_	_	_	gloss=if
+19	Guru	guru	NOUN	_	_	_	_	_	gloss=Teacher
+20	sampun	sampun	AUX	_	_	_	_	_	gloss=already
+21	jumeneng	jumeneng	VERB	_	_	_	_	_	gloss=become
+22	nata	nata	NOUN	_	_	_	nsubj	_	gloss=king|Number=Sing
+23	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+24	icenja	icenja	VERB	_	_	_	_	_	gloss=grant
+25	pianak	pianak	NOUN	_	_	_	_	_	gloss=son
+26	titiange	titiange	INTJ	_	_	_	intj	_	gloss=please
+27	kekalih	kekalih	NUM	_	_	_	nummod	_	gloss=two|NumType=Card
+28	puniki	puniki	DET	_	_	_	_	_	gloss=these
+29	mangda	mangda	SCONJ	_	_	_	_	_	gloss=so_that
+30	dados	dados	VERB	_	_	_	_	_	gloss=become
+31	pangabih	pangabih	NOUN	_	_	_	_	_  gloss=attendant	_
+32	ring	ring	ADP	_	_	_	prep	_	gloss=to
+33	kiwa	kiwa	NOUN	_	_	_	pobj	_	gloss=places|Number=Plur
+34	tengen	tengen	NOUN	_	_	_	pobj	_	gloss=right|Number=Sing
+35	singasanan	singasanan	NOUN	_	_	_	_	_	gloss=thrones
+36	Palungguh	palungguh	PRON	_	_	_	_	_	gloss=your
+37	Guru	guru	NOUN	_	_	_	_	_	gloss=Teacher
+38	.	.	PUNCT	_	_	_	_	_	_
+39	"	"	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# ban_text = " Cening ajak makejang suba pada nawang , mungguing buin puan Rerainan Paskah . Kala ento Sang Putraning Manusa Utusan Ida Sang Hyang Widi Wasa lakar kaserahang buat kasalib . "
+1	"	"	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+2	Cening	cening	PRON	_	_	_	_	_	gloss=you
+3	ajak	ajak	ADP	_	_	_	_	_	gloss=with
+4	makejang	makejang	ADV	_	_	_	_	_	gloss=all
+5	suba	suba	ADV	_	_	_	_	_	gloss=already
+6	pada	pada	ADV	_	_	_	_	_	gloss=all
+7	nawang	nawang	VERB	_	_	_	_	_	gloss=know
+8	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+9	mungguing	mungguing	SCONJ	_	_	_	mark	_	gloss=that
+10	buin	buin	ADV	_	_	_	_	_	gloss=again
+11	puan	puan	ADV	_	_	_	_	_	gloss=two days from now
+12	Rerainan	rerainan	PROPN	_	_	_	nsubj	_	gloss=Passover|Number=Sing
+13	Paskah	paskah	PROPN	_	_	_	nsubj	_	gloss=Passover|Number=Sing
+14	.	.	PUNCT	_	_	_	_	_	_
+15	Kala	kala	NOUN	_	_	_	_	_	gloss=time
+16	ento	ento	DET	_	_	_	_	_	gloss=that
+17	Sang	sang	DET	_	_	_	_	_	gloss=HON
+18	Putraning	putraning	PROPN	_	_	_	pobj	_	gloss=Man|Number=Sing
+19	Manusa	manusa	PROPN	_	_	_	pobj	_	gloss=Man|Number=Sing
+20	Utusan	utusan	NOUN	_	_	_	_	_	gloss=messenger
+21	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+22	Sang	sang	DET	_	_	_	_	_	gloss=HON
+23	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+24	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+25	Wasa	wasa	PROPN	_	_	_	_	_	gloss=God
+26	lakar	lakar	AUX	_	_	_	_	_	gloss=will
+27	kaserahang	kaserahang	VERB	_	_	_	advcl	_	gloss=crucified|Aspect=Perf|Tense=Past|VerbForm=Part
+28	buat	buat	SCONJ	_	_	_	_	_	gloss=to
+29	kasalib	kasalib	VERB	_	_	_	advcl	_	gloss=crucified|Aspect=Perf|Tense=Past|VerbForm=Part
+30	.	.	PUNCT	_	_	_	_	_	_
+31	"	"	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# ban_text = saha matur sapuniki : " Jadmane puniki naenin mapajar sapuniki : ' Tiang nyidayang nguugang Perhyangan Agunge , tur ngwangun buin sajeroning makatelun . ' "
+1	saha	saha	CCONJ	_	_	_	_	_	gloss=and
+2	matur	matur	VERB	_	_	_	_	_	gloss=said
+3	sapuniki	sapuniki	VERB	_	_	_	ccomp	_	gloss=said|Tense=Past|VerbForm=Fin
+4	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+5	"	"	PUNCT	_	_	0	root	_	PunctSide=Fin|PunctType=Quot
+6	Jadmane	jadmane	NOUN	_	_	_	_	_	gloss=man
+7	puniki	puniki	DET	_	_	_	_	_	gloss=this
+8	naenin	naenin	ADV	_	_	_	_	_	gloss=ever
+9	mapajar	mapajar	VERB	_	_	_	_	_	gloss=speak
+10	sapuniki	sapuniki	VERB	_	_	_	ccomp	_	gloss=said|Tense=Past|VerbForm=Fin
+11	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+12	'	'	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+13	Tiang	tiang	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+14	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+15	nguugang	nguugang	VERB	_	_	_	_	_	gloss=destroy
+16	Perhyangan	perhyangan	PROPN	_	_	_	dobj	_	gloss=Temple|Number=Sing
+17	Agunge	agunge	ADJ	_	_	_	_	_	gloss=great
+18	,	,	PUNCT	_	_	10	punct	_	PunctType=Comm
+19	tur	tur	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+20	ngwangun	ngwangun	VERB	_	_	_	_	_	gloss=build
+21	buin	buin	ADV	_	_	_	_	_	gloss=again
+22	sajeroning	sajeroning	ADP	_	_	_	_	_	gloss=within
+23	makatelun	makatelun	NUM	_	_	_	nummod	_	gloss=three|NumType=Card
+24	.	.	PUNCT	_	_	_	_	_	_
+25	'	'	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+26	"	"	PUNCT	_	_	0	root	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# ban_text = Irika parasisian Idane solas diri raris mamargi ka wewengkon Galilea , ngungsi bukit sane sampun kapangandikayang antuk Ida Hyang Yesus .
+1	Irika	irika	ADV	_	_	_	_	_	gloss=there
+2	parasisian	parasisian	NOUN	_	_	_	nsubj	_	gloss=disciples|Number=Plur
+3	Idane	idane	PRON	_	_	_	_	_	gloss=his
+4	solas	solas	NUM	_	_	_	_	_	gloss=eleven
+5	diri	diri	NOUN	_	_	_	_	_	gloss=person
+6	raris	raris	ADV	_	_	_	advmod	_	gloss=Then|PronType=Dem
+7	mamargi	mamargi	VERB	_	_	_	_	_	gloss=go
+8	ka	ka	ADP	_	_	_	_	_	gloss=into
+9	wewengkon	wewengkon	PROPN	_	_	19	pobj	_	gloss=Galilee|Number=Sing
+10	Galilea	galilea	PROPN	_	_	19	pobj	_	gloss=Galilee|Number=Sing
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	ngungsi	ngungsi	VERB	_	_	_	_	_	gloss=head_towards
+13	bukit	bukit	NOUN	_	_	_	_	_	gloss=mountain
+14	sane	sane	PRON	_	_	_	_	_	gloss=that
+15	sampun	sampun	AUX	_	_	_	aux	_	gloss=had|Tense=Past|VerbForm=Fin
+16	kapangandikayang	kapangandikayang	VERB	_	_	_	_	_	gloss=instructed
+17	antuk	antuk	ADP	_	_	_	_	_	gloss=by
+18	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+19	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+20	Yesus	yesus	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+21	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# ban_text = Nuju rahina Sabat , Ida Hyang Yesus mamargi ring pategalan gandume . Sinambi mamargi parasisian Idane ngetus-ngetus gandum .
+1	Nuju	nuju	ADP	_	_	_	_	_	gloss=during
+2	rahina	rahina	NOUN	_	_	_	_	_	gloss=day
+3	Sabat	sabat	PROPN	_	_	_	compound	_	gloss=Sabbath|Number=Sing
+4	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+5	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+6	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+7	Yesus	yesus	PROPN	_	_	8	nsubj	_	gloss=Jesus|Number=Sing
+8	mamargi	mamargi	VERB	_	_	_	advcl	_	gloss=walking|Aspect=Prog|Tense=Pres|VerbForm=Part
+9	ring	ring	ADP	_	_	_	_	_	gloss=in
+10	pategalan	pategalan	NOUN	_	_	_	_	_	gloss=field
+11	gandume	gandume	NOUN	_	_	_	pobj	_	gloss=grain|Number=Sing
+12	.	.	PUNCT	_	_	_	_	_	_
+13	Sinambi	sinambi	SCONJ	_	_	_	_	_	gloss=while
+14	mamargi	mamargi	VERB	_	_	_	advcl	_	gloss=walking|Aspect=Prog|Tense=Pres|VerbForm=Part
+15	parasisian	parasisian	NOUN	_	_	_	nsubj	_	gloss=disciples|Number=Plur
+16	Idane	idane	PRON	_	_	15	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+17	ngetus-ngetus	ngetus-ngetus	VERB	_	_	_	_	_	gloss=pluck
+18	gandum	gandum	NOUN	_	_	_	_	_	gloss=grain
+19	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# ban_text = Dane raris matur : " Inggih Guru , patut pisan kadi pangandikan Gurune ! Ida Sang Hyang Widi Wasa mula wantah maraga tunggal tur tan wenten Widi siosan malih !
+1	Dane	dane	PRON	_	_	_	_	_	gloss=he
+2	raris	raris	ADV	_	_	_	_	_	gloss=then
+3	matur	matur	VERB	_	_	_	_	_	gloss=said
+4	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+5	"	"	PUNCT	_	_	_	_	_	_
+6	Inggih	inggih	INTJ	_	_	_	_	_	gloss=yes
+7	Guru	guru	NOUN	_	_	_	npadvmod	_	gloss=Teacher|Number=Sing
+8	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+9	patut	patut	ADJ	_	_	_	_	_	gloss=correct
+10	pisan	pisan	ADV	_	_	_	_	_	gloss=very
+11	kadi	kadi	ADP	_	_	_	_	_	gloss=as
+12	pangandikan	pangandikan	NOUN	_	_	_	_	_	gloss=words
+13	Gurune	gurune	NOUN	_	_	_	_	_	gloss=teacher
+14	!	!	PUNCT	_	_	_	_	_	_
+15	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+16	Sang	sang	DET	_	_	_	_	_	gloss=HON
+17	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+18	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+19	Wasa	wasa	PROPN	_	_	_	attr	_	gloss=God|Number=Sing
+20	mula	mula	ADV	_	_	_	_	_	gloss=truly
+21	wantah	wantah	ADV	_	_	_	_	_	gloss=only
+22	maraga	maraga	AUX	_	_	_	_	_	gloss=be
+23	tunggal	tunggal	NUM	_	_	19	nummod	_	gloss=one|NumType=Card
+24	tur	tur	CCONJ	_	_	19	cc	_	gloss=and|ConjType=Cmp
+25	tan	tan	PART	_	_	_	_	_	gloss=not
+26	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+27	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+28	siosan	siosan	ADJ	_	_	_	_	_	gloss=other
+29	malih	malih	ADV	_	_	_	_	_	gloss=anymore
+30	!	!	PUNCT	_	_	_	_	_	_
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# ban_text = Ida raris mawali ka genah sisiane tetiga punika , cingakin Ida dane sami pada sirep . Pangandikan Idane ring Dane Petrus : " Simon , apake cening suba pada pules ? Singke cening nyidayang magadang bantas ajam ? "
+1	Ida	ida	PRON	_	_	_	_	_	gloss=he
+2	raris	raris	ADV	_	_	3	advmod	_	gloss=Then|PronType=Dem
+3	mawali	mawali	VERB	_	_	0	root	_	gloss=returned|Tense=Past|VerbForm=Fin
+4	ka	ka	ADP	_	_	_	_	_	gloss=into
+5	genah	genah	NOUN	_	_	_	_	_	gloss=place
+6	sisiane	sisiane	NOUN	_	_	_	_	_	gloss=disciples
+7	tetiga	tetiga	NUM	_	_	_	_	_	gloss=three
+8	punika	punika	DET	_	_	_	_	_	gloss=that
+9	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+10	cingakin	cingakin	VERB	_	_	_	_	_	gloss=see
+11	Ida	ida	PRON	_	_	_	_	_	gloss=he
+12	dane	dane	PRON	_	_	3	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+13	sami	sami	DET	_	_	_	_	_	gloss=all
+14	pada	pada	ADV	_	_	_	_	_	gloss=all
+15	sirep	sirep	ADJ	_	_	_	acomp	_	gloss=asleep|Degree=Pos
+16	.	.	PUNCT	_	_	_	_	_	_
+17	Pangandikan	pangandikan	NOUN	_	_	_	_	_	gloss=words
+18	Idane	idane	PRON	_	_	_	_	_	gloss=his
+19	ring	ring	ADP	_	_	_	prep	_	gloss=to
+20	Dane	dane	PROPN	_	_	_	_	_	gloss=HON
+21	Petrus	petrus	PROPN	_	_	19	pobj	_	gloss=Peter|Number=Sing
+22	:	:	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+23	"	"	PUNCT	_	_	_	_	_	_
+24	Simon	simon	PROPN	_	_	_	npadvmod	_	gloss=Simon|Number=Sing
+25	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+26	apake	apake	PART	_	_	_	_	_	gloss=Q
+27	cening	cening	PRON	_	_	_	_	_	gloss=you
+28	suba	suba	ADV	_	_	_	_	_	gloss=already
+29	pada	pada	ADV	_	_	_	_	_	gloss=all
+30	pules	pules	VERB	_	_	_	_	_	gloss=sleep
+31	?	?	PUNCT	_	_	35	punct	_	PunctType=Peri
+32	Singke	singke	PART	_	_	_	_	_	gloss=not
+33	cening	cening	PRON	_	_	_	_	_	gloss=you
+34	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+35	magadang	magadang	VERB	_	_	0	root	_	gloss=watch|VerbForm=Inf
+36	bantas	bantas	unk	_	_	_	_	_	_
+37	ajam	ajam	unk	_	_	_	_	_	_
+38	?	?	PUNCT	_	_	35	punct	_	PunctType=Peri
+39	"	"	PUNCT	_	_	_	_	_	_
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# ban_text = Irika Ida kagoda antuk Ratun Setane petang dasa rahina suenipun . Salamin Ida Hyang Yesus irika , Ida tan ngrayunang napi-napi . Punika awinanipun sasampun tutug petang dasa rahina Ida marasa lue .
+1	Irika	irika	ADV	_	_	_	_	_	gloss=there
+2	Ida	ida	PRON	_	_	_	_	_	gloss=he
+3	kagoda	kagoda	VERB	_	_	_	_	_	gloss=tempted
+4	antuk	antuk	ADP_	_	_	_	_	gloss=by
+5	Ratun	ratun	NOUN	_	_	_	_	_	gloss=king
+6	Setane	setane	PROPN	_	_	_	_	_	gloss=Satan|Number=Sing
+7	petang	petang	NUM	_	_	9	nummod	_	gloss=forty|NumType=Card
+8	dasa	dasa	NUM	_	_	_	_	_	gloss=ten
+9	rahina	rahina	NOUN	_	_	14	pobj	_	gloss=days|Number=Plur
+10	suenipun	suenipun	NOUN	_	_	_	_	_	gloss=duration
+11	.	.	PUNCT	_	_	_	_	_	_
+12	Salamin	salamin	SCONJ	_	_	_	_	_	gloss=while
+13	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+14	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+15	Yesus	yesus	PROPN	_	_	_	nsubj	_	gloss=Jesus|Number=Sing
+16	irika	irika	ADV	_	_	_	_	_	gloss=there
+17	,	,	PUNCT	_	_	_	_	_	_
+18	Ida	ida	PRON	_	_	_	_	_	gloss=he
+19	tan	tan	PART	_	_	_	_	_	gloss=not
+20	ngrayunang	ngrayunang	VERB	_	_	_	_	_	gloss=eat
+21	napi-napi	napi-napi	PRON	_	_	_	_	_	gloss=anything
+22	.	.	PUNCT	_	_	_	_	_	_
+23	Punika	punika	PRON	_	_	_	_	_	gloss=this
+24	awinanipun	awinanipun	NOUN	_	_	_	_	_	gloss=reason
+25	sasampun	sasampun	SCONJ	_	_	_	_	_	gloss=after
+26	tutug	tutug	VERB	_	_	_	_	_	gloss=finish
+27	petang	petang	NUM	_	_	29	nummod	_	gloss=forty|NumType=Card
+28	dasa	dasa	NUM	_	_	_	_	_	gloss=ten
+29	rahina	rahina	NOUN	_	_	14	pobj	_	gloss=days|Number=Plur
+30	Ida	ida	PRON	_	_	_	_	_	gloss=he
+31	marasa	marasa	VERB	_	_	_	_	_	gloss=feel
+32	lue	lue	ADJ	_	_	_	_	_	gloss=hungry
+33	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# ban_text = Tusing ada parekan ane nyidayang mamarekan tekening gusti dadua . Yening keto , sinah ia lakar geting teken ane aukud tur nresnain ane lenan . Wiadin ia lakar satia teken ane aukud , tur ane lenan tusing runguanga . Cening tusing nyidayang subakti teken Ida Sang Hyang Widi Wasa muah salulut teken kasugihan di gumine ene . "
+1	Tusing	tusing	PART	_	_	_	_	_	gloss=not
+2	ada	ada	VERB	_	_	_	_	_	gloss=exist
+3	parekan	parekan	NOUN	_	_	_	_	_	gloss=servant
+4	ane	ane	PRON	_	_	_	_	_	gloss=who
+5	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+6	mamarekan	mamarekan	VERB	_	_	0	root	_	gloss=serve|VerbForm=Inf
+7	tekening	tekening	VERB	_	_	0	root	_	gloss=serve|VerbForm=Inf
+8	gusti	gusti	NOUN	_	_	_	_	_	gloss=master
+9	dadua	dadua	NUM	_	_	_	_	_	gloss=two
+10	.	.	PUNCT	_	_	_	_	_	_
+11	Yening	yening	SCONJ	_	_	_	_	_	gloss=if
+12	keto	keto	ADV	_	_	_	_	_	gloss=so
+13	,	,	PUNCT	_	_	_	_	_	_
+14	sinah	sinah	ADV	_	_	_	_	_	gloss=surely
+15	ia	ia	PRON	_	_	_	_	_	gloss=he
+16	lakar	lakar	AUX	_	_	_	_	_	gloss=will
+17	geting	geting	VERB	_	_	_	_	_	gloss=hate
+18	teken	teken	ADP	_	_	_	_	_	gloss=to
+19	ane	ane	PRON	_	_	_	_	_	gloss=one
+20	aukud	aukud	NUM	_	_	_	_	_	gloss=one
+21	tur	tur	CCONJ	_	_	49	cc	_	gloss=and|ConjType=Cmp
+22	nresnain	nresnain	VERB	_	_	_	_	_	gloss=love
+23	ane	ane	PRON	_	_	_	_	_	gloss=one
+24	lenan	lenan	ADJ	_	_	_	_	_	gloss=other
+25	.	.	PUNCT	_	_	_	_	_	_
+26	Wiadin	wiadin	CCONJ	_	_	_	_	_	gloss=or
+27	ia	ia	PRON	_	_	_	_	_	gloss=he
+28	lakar	lakar	AUX	_	_	_	_	_	gloss=will
+29	satia	satia	ADJ	_	_	_	_	_	gloss=faithful
+30	teken	teken	ADP	_	_	_	_	_	gloss=to
+31	ane	ane	PRON	_	_	_	_	_	gloss=one
+32	aukud	aukud	NUM	_	_	_	_	_	gloss=one
+33	,	,	PUNCT	_	_	_	_	_	_
+34	tur	tur	CCONJ	_	_	49	cc	_	gloss=and|ConjType=Cmp
+35	ane	ane	PRON	_	_	_	_	_	gloss=one
+36	lenan	lenan	ADJ	_	_	_	_	_	gloss=other
+37	tusing	tusing	PART	_	_	_	_	_	gloss=not
+38	runguanga	runguanga	VERB	_	_	_	_	_	gloss=despise
+39	.	.	PUNCT	_	_	_	_	_	_
+40	Cening	cening	PRON	_	_	_	_	_	gloss=you
+41	tusing	tusing	PART	_	_	_	_	_	gloss=not
+42	nyidayang	nyidayang	AUX	_	_	_	_	_	gloss=can
+43	subakti	subakti	VERB	_	_	_	conj	_	gloss=serve|VerbForm=Inf
+44	teken	teken	ADP	_	_	_	_	_	gloss=to
+45	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+46	Sang	sang	DET	_	_	_	_	_	gloss=HON
+47	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+48	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+49	Wasa	wasa	PROPN	_	_	7	dobj	_	gloss=God|Number=Sing
+50	muah	muah	CCONJ	_	_	_	_	_	gloss=and
+51	salulut	salulut	VERB	_	_	_	_	_	gloss=be_attached
+52	teken	teken	ADP	_	_	_	_	_	gloss=to
+53	kasugihan	kasugihan	NOUN	_	_	_	_	_	gloss=wealth
+54	di	di	ADP	_	_	_	_	_	gloss=in
+55	gumine	gumine	NOUN	_	_	_	_	_	gloss=world
+56	ene	ene	DET	_	_	_	_	_	gloss=this
+57	.	.	PUNCT	_	_	_	_	_	_
+58	"	"	PUNCT	_	_	7	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# ban_text = Sinalih tunggal saking pantaran sang kalih , sane mawasta Kleopas , masaur sapuniki : " Punapi wantah Jerone kewantenke Anak pendonan sane wenten ring kota Yerusalem , sane tan uning ring paindikane sane wau-wau puniki ? "
+1	Sinalih	sinalih	PRON	_	_	_	_	_	gloss=one_of_them
+2	tunggal	tunggal	NUM	_	_	12	nsubj	_	gloss=one|NumType=Card
+3	saking	saking	ADP	_	_	_	_	_	gloss=from
+4	pantaran	pantaran	NOUN	_	_	_	_	_	gloss=among
+5	sang	sang	DET	_	_	_	_	_	gloss=HON
+6	kalih	kalih	NUM	_	_	_	_	_	gloss=two|NumType=Card
+7	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+8	sane	sane	PRON	_	_	_	nsubj	_	gloss=who
+9	mawasta	mawasta	VERB	_	_	_	_	_	gloss=be_named
+10	Kleopas	kleopas	PROPN	_	_	_	_	_	gloss=Cleopas|Number=Sing
+11	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+12	masaur	masaur	VERB	_	_	0	root	_	gloss=replied|Tense=Past|VerbForm=Fin
+13	sapuniki	sapuniki	ADV	_	_	_	_	_	gloss=as_follows
+14	:	:	PUNCT	_	_	12	punct	_	PunctSide=Ini|PunctType=Quot
+15	"	"	PUNCT	_	_	12	punct	_	PunctSide=Fin|PunctType=Quot
+16	Punapi	punapi	PRON	_	_	_	_	_	gloss=what
+17	wantah	wantah	ADV	_	_	_	_	_	gloss=only
+18	Jerone	jerone	PRON	_	_	_	_	_	gloss=you|Person=2|PronType=Prs
+19	kewantenke	kewantenke	ADJ	_	_	_	_	_	gloss=alone
+20	Anak	anak	NOUN	_	_	_	_	_	gloss=person
+21	pendonan	pendonan	NOUN	_	_	_	_	_	gloss=visitor
+22	sane	sane	PRON	_	_	_	nsubj	_	gloss=who
+23	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+24	ring	ring	ADP	_	_	_	_	_	gloss=in
+25	kota	kota	NOUN	_	_	_	_	_	gloss=city
+26	Yerusalem	yerusalem	PROPN	_	_	_	pobj	_	gloss=Jerusalem|Number=Sing
+27	,	,	PUNCT	_	_	12	punct	_	PunctType=Comm
+28	sane	sane	PRON	_	_	_	nsubj	_	gloss=who
+29	tan	tan	PART	_	_	_	_	_	gloss=not
+30	uning	uning	VERB	_	_	_	_	_	gloss=know
+31	ring	ring	ADP	_	_	_	_	_	gloss=about
+32	paindikane	paindikane	NOUN	_	_	_	pobj	_	gloss=things|Number=Plur
+33	sane	sane	PRON	_	_	_	nsubj	_	gloss=who
+34	wau-wau	wau-wau	ADV	_	_	_	_	_	gloss=recently
+35	puniki	puniki	DET	_	_	_	_	_	gloss=these
+36	?	?	PUNCT	_	_	_	_	_	_
+37	"	"	PUNCT	_	_	12	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# ban_text = Ida Hyang Yesus raris ngandika : " Maija delokin ! " Dane raris ngiringang Ida tur panggihin dane genah Idane . Ring rahinane punika sang kalih ngiring Ida irika . ( Daweg punika sawatara wenten jam pat nyoreang . )
+1	Ida	ida	PRON	_	_	_	_	_  gloss=he	_
+2	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+3	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+4	raris	raris	ADV	_	_	_	_	_	gloss=Then
+5	ngandika	ngandika	VERB	_	_	0	root	_	gloss=said|Tense=Past|VerbForm=Fin
+6	:	:	PUNCT	_	_	8	punct	_	PunctSide=Ini|PunctType=Quot
+7	"	"	PUNCT	_	_	5	punct	_	PunctSide=Fin|PunctType=Quot
+8	Maija	maija	VERB	_	_	5	ccomp	_	gloss=Come|VerbForm=Inf
+9	delokin	delokin	VERB	_	_	_	_	_	gloss=see
+10	!	!	PUNCT	_	_	_	_	_	_
+11	"	"	PUNCT	_	_	5	punct	_	PunctSide=Fin|PunctType=Quot
+12	Dane	dane	PRON	_	_	_	_	_	gloss=they
+13	raris	raris	ADV	_	_	_	_	_	gloss=Then
+14	ngiringang	ngiringang	VERB	_	_	_	_	_	gloss=followed
+15	Ida	ida	PRON	_	_	_	_	_	_
+16	tur	tur	CCONJ	_	_	24	cc	_	gloss=and|ConjType=Cmp
+17	panggihin	panggihin	VERB	_	_	_	_	_	gloss=find
+18	dane	dane	PRON	_	_	_	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+19	genah	genah	NOUN	_	_	_	pobj	_	gloss=place|Number=Sing
+20	Idane	idane	PRON	_	_	_	_	_	gloss=his
+21	.	.	PUNCT	_	_	_	_	_	_
+22	Ring	ring	ADP	_	_	_	_	_	gloss=on
+23	rahinane	rahinane	NOUN	_	_	_	_	_	gloss=day
+24	punika	punika	DET	_	_	_	_	_	gloss=that
+25	sang	sang	DET	_	_	_	_	_	gloss=the
+26	kalih	kalih	NUM	_	_	_	_	_	gloss=two
+27	ngiring	ngiring	VERB	_	_	_	_	_	gloss=followed
+28	Ida	ida	PRON	_	_	_	_	_  gloss=him	_
+29	irika	irika	ADV	_	_	_	_	_	gloss=there
+30	.	.	PUNCT	_	_	_	_	_	_
+31	(	(	PUNCT	_	_	_	_	_	_
+32	Daweg	daweg	ADV	_	_	_	_	_	gloss=Meanwhile
+33	punika	punika	DET	_	_	_	_	_	gloss=that
+34	sawatara	sawatara	ADV	_	_	_	_	_	gloss=approximately
+35	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+36	jam	jam	NOUN	_	_	_	_	_	gloss=hour
+37	pat	pat	NUM	_	_	_	_	_	gloss=four
+38	nyoreang	nyoreang	ADV	_	_	_	_	_  gloss=afternoon	_
+39	.	.	PUNCT	_	_	_	_	_	_
+40	)	)	PUNCT	_	_	_	_	_	_
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# ban_text = Santukan kadi asapunika ageng sih pasuecan Ida Sang Hyang Widi Wasa marep ring jagate , jantos Ida maicayang Putran Idane sane tunggal , mangda asing-asing anak sane pracaya ring Ida , sampunang katiben pati , nanging molih urip langgeng .
+1	Santukan	santukan	ADP	_	_	_	prep	_	gloss=For
+2	kadi	kadi	ADP	_	_	_	_	_	gloss=as
+3	asapunika	asapunika	ADV	_	_	_	_	_	gloss=so
+4	ageng	ageng	ADJ	_	_	_	_	_	gloss=great
+5	sih	sih	NOUN	_	_	_	_	_	gloss=love
+6	pasuecan	pasuecan	NOUN	_	_	_	_	_	gloss=grace
+7	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+8	Sang	sang	DET	_	_	_	_	_	gloss=HON
+9	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+10	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+11	Wasa	wasa	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+12	marep	marep	VERB	_	_	_	_	_	gloss=directed_towards
+13	ring	ring	ADP	_	_	_	_	_	gloss=towards
+14	jagate	jagate	NOUN	_	_	_	dobj	_	gloss=world|Number=Sing
+15	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+16	jantos	jantos	SCONJ	_	_	_	_	_	gloss=so_that
+17	Ida	ida	PRON	_	_	_	_	_	gloss=he
+18	maicayang	maicayang	VERB	_	_	_	_	_	gloss=gave
+19	Putran	putran	PROPN	_	_	22	appos	_	gloss=Son|Number=Sing
+20	Idane	idane	PRON	_	_	22	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+21	sane	sane	PRON	_	_	_	nsubj	_	gloss=who
+22	tunggal	tunggal	NUM	_	_	_	dobj	_	gloss=one|NumType=Card
+23	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+24	mangda	mangda	SCONJ	_	_	_	_	_	gloss=so_that
+25	asing-asing	asing-asing	DET	_	_	_	_	_	gloss=every
+26	anak	anak	NOUN	_	_	_	_	_	gloss=someone
+27	sane	sane	PRON	_	_	_	nsubj	_	gloss=who
+28	pracaya	pracaya	VERB	_	_	_	_	_	gloss=believe
+29	ring	ring	ADP	_	_	_	_	_	gloss=in
+30	Ida	ida	PRON	_	_	_	_	_	gloss=him
+31	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+32	sampunang	sampunang	PART	_	_	_	_	_	gloss=not
+33	katiben	katiben	VERB	_	_	_	_	_	gloss=be_afflicted_with
+34	pati	pati	NOUN	_	_	_	_	_	gloss=death
+35	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+36	nanging	nanging	CCONJ	_	_	_	cc	_	gloss=but|ConjType=Cmp
+37	molih	molih	VERB	_	_	_	_	_	gloss=receive
+38	urip	urip	NOUN	_	_	_	dobj	_	gloss=life|Number=Sing
+39	langgeng	langgeng	ADJ	_	_	38	amod	_	gloss=eternal|Degree=Pos
+40	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# ban_text = Ida punika maraga Nabi , tur Ida uning ring janjin Ida Sang Hyang Widi Wasa sane karauhang ring ragan idane kadi asapuniki : Mungguing Ida Sang Hyang Widi Wasa sampun masumpah , mungguing saking katurunan Ida Sang Prabu Daud sane jagi kadegang nyeneng prabu , sakadi ida ngraga .
+1	Ida	ida	PRON	_	_	_	_	_	gloss=he
+2	punika	punika	DET	_	_	_	_	_	gloss=that
+3	maraga	maraga	VERB	_	_	_	_	_	gloss=be
+4	Nabi	nabi	NOUN	_	_	_	_	_	gloss=prophet
+5	,	,	PUNCT	_	_	2	punct	_	PunctType=Comm
+6	tur	tur	CCONJ	_	_	2	cc	_	gloss=and|ConjType=Cmp
+7	Ida	ida	PRON	_	_	_	_	_	gloss=he
+8	uning	uning	VERB	_	_	_	_	_	gloss=know
+9	ring	ring	ADP	_	_	_	_	_	gloss=about
+10	janjin	janjin	NOUN	_	_	_	_	_	gloss=promise
+11	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+12	Sang	sang	DET	_	_	_	_	_	gloss=HON
+13	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+14	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+15	Wasa	wasa	PROPN	_	_	24	nsubj	_	gloss=God|Number=Sing
+16	sane	sane	PRON	_	_	_	_	_	gloss=that
+17	karauhang	karauhang	VERB	_	_	_	_	_	gloss=brought
+18	ring	ring	ADP	_	_	_	_	_	gloss=to
+19	ragan	ragan	NOUN	_	_	_	_	_	gloss=self
+20	idane	idane	PRON	_	_	_	_	_	gloss=you
+21	kadi	kadi	ADP	_	_	_	_	_	gloss=as
+22	asapuniki	asapuniki	ADV	_	_	_	_	_	gloss=as_follows
+23	:	:	PUNCT	_	_	_	_	_	_
+24	Mungguing	mungguing	SCONJ	_	_	_	_	_	gloss=that
+25	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+26	Sang	sang	DET	_	_	_	_	_	gloss=HON
+27	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+28	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+29	Wasa	wasa	PROPN	_	_	24	nsubj	_	gloss=God|Number=Sing
+30	sampun	sampun	AUX	_	_	24	aux	_	gloss=had|Tense=Past|VerbForm=Fin
+31	masumpah	masumpah	NOUN	_	_	_	pobj	_	gloss=oath|Number=Sing
+32	,	,	PUNCT	_	_	2	punct	_	PunctType=Comm
+33	mungguing	mungguing	SCONJ	_	_	_	mark	_	gloss=that
+34	saking	saking	ADP	_	_	_	_	_	gloss=from
+35	katurunan	katurunan	NOUN	_	_	_	_	_	gloss=lineage
+36	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+37	Sang	sang	DET	_	_	_	_	_	gloss=HON
+38	Prabu	prabu	NOUN	_	_	_	_	_	gloss=king
+39	Daud	daud	PROPN	_	_	_	poss	_	gloss=David|Number=Sing
+40	sane	sane	PRON	_	_	_	_	_	gloss=who
+41	jagi	jagi	AUX	_	_	_	_	_	gloss=will
+42	kadegang	kadegang	VERB	_	_	_	_	_	gloss=appointed
+43	nyeneng	nyeneng	VERB	_	_	_	_	_	gloss=reign
+44	prabu	prabu	NOUN	_	_	_	_	_	gloss=king
+45	,	,	PUNCT	_	_	2	punct	_	PunctType=Comm
+46	sakadi	sakadi	SCONJ	_	_	_	_	_	gloss=as
+47	ida	ida	PRON	_	_	_	_	_	gloss=he
+48	ngraga	ngraga	ADJ	_	_	_	amod	_	gloss=own|Degree=Pos
+49	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# ban_text = Kota Yope punika tan doh saking kota Lida . Punika awinannya duk parasisian Ida Hyang Yesus sane wenten ring kota Yope miragi indik Dane Petrus wenten ring kota Lida , ipun raris ngutus anak kekalih , buat nguningayang ring Dane Petrus , asapuniki : " Gelisangja ngrauhin titiang . "
+1	Kota	kota	NOUN	_	_	_	_	_	gloss=city
+2	Yope	yope	PROPN	_	_	_	_	_	gloss=Joppa
+3	punika	punika	DET	_	_	_	_	_	gloss=that
+4	tan	tan	PART	_	_	_	_	_	gloss=not
+5	doh	doh	ADJ	_	_	_	_	_	gloss=far
+6	saking	saking	ADP	_	_	_	_	_	gloss=from
+7	kota	kota	NOUN	_	_	_	_	_	gloss=city
+8	Lida	lida	PROPN	_	_	_	_	_	gloss=Lydda
+9	.	.	PUNCT	_	_	_	_	_	_
+10	Punika	punika	PRON	_	_	_	_	_	gloss=that
+11	awinannya	awinannya	ADV	_	_	_	_	_	gloss=therefore
+12	duk	duk	SCONJ	_	_	_	_	_	gloss=when
+13	parasisian	parasisian	NOUN	_	_	_	_	_	gloss=disciples
+14	Ida	ida	PRON	_	_	_	_	_  gloss=honorific	_
+15	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+16	Yesus	yesus	PROPN	_	_	_	_	_	gloss=Jesus
+17	sane	sane	PRON	_	_	_	_	_	gloss=who
+18	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+19	ring	ring	ADP	_	_	_	aux	_	gloss=in
+20	kota	kota	NOUN	_	_	_	_	_	gloss=city
+21	Yope	yope	PROPN	_	_	_	_	_	gloss=Joppa
+22	miragi	miragi	VERB	_	_	33	ccomp	_	gloss=heard|Aspect=Perf|Tense=Past|VerbForm=Part
+23	indik	indik	ADP	_	_	_	_	_	gloss=about
+24	Dane	dane	PRON	_	_	_	_	_	gloss=honorific
+25	Petrus	petrus	PROPN	_	_	3	nsubj	_	gloss=Peter|Number=Sing
+26	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+27	ring	ring	ADP	_	_	_	aux	_	gloss=in
+28	kota	kota	NOUN	_	_	_	_	_	gloss=city
+29	Lida	lida	PROPN	_	_	_	_	_	gloss=Lydda
+30	,	,	PUNCT	_	_	33	punct	_	PunctType=Comm
+31	ipun	ipun	PRON	_	_	_	_	_	gloss=they
+32	raris	raris	ADV	_	_	_	_	_	gloss=Then
+33	ngutus	ngutus	VERB	_	_	0	root	_	gloss=sent|Tense=Past|VerbForm=Fin
+34	anak	anak	NOUN	_	_	_	_	_	gloss=someone
+35	kekalih	kekalih	NUM	_	_	_	nummod	_	gloss=two|NumType=Card
+36	,	,	PUNCT	_	_	33	punct	_	PunctType=Comm
+37	buat	buat	SCONJ	_	_	_	_	_	gloss=to
+38	nguningayang	nguningayang	VERB	_	_	_	_	_	gloss=inform
+39	ring	ring	ADP	_	_	_	aux	_	gloss=to
+40	Dane	dane	PRON	_	_	_	_	_	gloss=honorific
+41	Petrus	petrus	PROPN	_	_	3	nsubj	_	gloss=Peter|Number=Sing
+42	,	,	PUNCT	_	_	33	punct	_	PunctType=Comm
+43	asapuniki	asapuniki	ADV	_	_	_	_	_	gloss=as_follows
+44	:	:	PUNCT	_	_	33	punct	_	PunctSide=Ini|PunctType=Quot
+45	"	"	PUNCT	_	_	33	punct	_	PunctSide=Fin|PunctType=Quot
+46	Gelisangja	gelisangja	VERB	_	_	_	_	_   gloss=hurry	_
+47	ngrauhin	ngrauhin	VERB	_	_	_	_	_	gloss=visit
+48	titiang	titiang	PRON	_	_	_	_	_	gloss=me
+49	.	.	PUNCT	_	_	_	_	_	_
+50	"	"	PUNCT	_	_	33	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# ban_text = Duk punika ugi wenten anak sareng tetiga , inggih punika utusan saking kota Kaisarea , rauh ring genah tiange madunungan .
+1	Duk	duk	ADV	_	_	_	_	_	gloss=at_that_time
+2	punika	punika	DET	_	_	_	_	_	gloss=that
+3	ugi	ugi	ADV	_	_	_	_	_	gloss=also
+4	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+5	anak	anak	NOUN	_	_	_	_	_	gloss=someone
+6	sareng	sareng	ADV	_	_	_	_	_	gloss=together
+7	tetiga	tetiga	NUM	_	_	_	_	_	gloss=three
+8	,	,	PUNCT	_	_	_	_	_	_
+9	inggih	inggih	ADV	_	_	_	_	_	gloss=namely
+10	punika	punika	PRON	_	_	_	_	_	gloss=that
+11	utusan	utusan	NOUN	_	_	_	_	_	gloss=messenger
+12	saking	saking	ADP	_	_	_	prep	_	gloss=from
+13	kota	kota	NOUN	_	_	_	_	_	gloss=city
+14	Kaisarea	kaisarea	PROPN	_	_	12	pobj	_	gloss=Caesarea|Number=Sing
+15	,	,	PUNCT	_	_	_	_	_	_
+16	rauh	rauh	VERB	_	_	0	root	_	gloss=arrived|Tense=Past|VerbForm=Fin
+17	ring	ring	ADP	_	_	_	_	_	gloss=at
+18	genah	genah	NOUN	_	_	_	_	_	gloss=place
+19	tiange	tiange	PRON	_	_	_	_	_	gloss=I
+20	madunungan	madunungan	VERB	_	_	_	_	_	gloss=reside
+21	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# ban_text = Ring pantaran anake akeh punika wenten sane ngelur sapuniki , wenten sane sapunika . Kadi asapunika ageng iure , ngantos sang komandan nenten mrasidayang tatas uning napi sujatinipun sane sampun mamargi irika . Punika awinanipun dane raris mrentahang pasukan danene mangda ngajak Dane Paulus ngranjing ka markas .
+1	Ring	ring	ADP	_	_	_	_	_	gloss=among
+2	pantaran	pantaran	NOUN	_	_	_	_	_	gloss=midst
+3	anake	anake	NOUN	_	_	_	_	_	gloss=people
+4	akeh	akeh	ADJ	_	_	_	_	_	gloss=many
+5	punika	punika	DET	_	_	_	_	_	gloss=that
+6	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+7	sane	sane	PRON	_	_	_	_	_	gloss=some
+8	ngelur	ngelur	VERB	_	_	_	_	_	gloss=shout
+9	sapuniki	sapuniki	ADV	_	_	_	_	_	gloss=as_follows
+10	,	,	PUNCT	_	_	38	punct	_	PunctType=Comm
+11	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+12	sane	sane	PRON	_	_	_	_	_	gloss=who
+13	sapunika	sapunika	ADV	_	_	_	_	_	gloss=like_that
+14	.	.	PUNCT	_	_	_	_	_	_
+15	Kadi	kadi	ADP	_	_	_	_	_	gloss=like
+16	asapunika	asapunika	ADV	_	_	_	_	_	gloss=so
+17	ageng	ageng	ADJ	_	_	_	_	_	gloss=great
+18	iure	iure	NOUN	_	_	_	_	_	gloss=noise
+19	,	,	PUNCT	_	_	38	punct	_	PunctType=Comm
+20	ngantos	ngantos	SCONJ	_	_	_	_	_	gloss=until
+21	sang	sang	DET	_	_	_	_	_	gloss=HON
+22	komandan	komandan	NOUN	_	_	_	_	_	gloss=commander
+23	nenten	nenten	PART	_	_	_	_	_	gloss=not
+24	mrasidayang	mrasidayang	VERB	_	_	_	_	_	gloss=able
+25	tatas	tatas	ADV	_	_	_	_	_	gloss=clearly
+26	uning	uning	VERB	_	_	_	_	_	gloss=know
+27	napi	napi	PRON	_	_	_	_	_	gloss=What
+28	sujatinipun	sujatinipun	NOUN	_	_	_	_	_	gloss=truth
+29	sane	sane	PRON	_	_	_	_	_	gloss=that
+30	sampun	sampun	AUX	_	_	_	_	_	gloss=had
+31	mamargi	mamargi	VERB	_	_	_	_	_	gloss=walking
+32	irika	irika	ADV	_	_	_	_	_	gloss=there
+33	.	.	PUNCT	_	_	_	_	_	_
+34	Punika	punika	PRON	_	_	_	_	_	gloss=that
+35	awinanipun	awinanipun	ADV	_	_	_	_	_	gloss=Therefore
+36	dane	dane	PRON	_	_	38	nsubj	_	gloss=he|Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs
+37	raris	raris	ADV	_	_	_	_	_	gloss=Then
+38	mrentahang	mrentahang	VERB	_	_	0	root	_	gloss=ordered|Tense=Past|VerbForm=Fin
+39	pasukan	pasukan	NOUN	_	_	_	_	_   gloss=troops	_
+40	danene	danene	PRON	_	_	_	_	_	gloss=his
+41	mangda	mangda	SCONJ	_	_	_	_	_	gloss=so_that
+42	ngajak	ngajak	VERB	_	_	_	_	_	gloss=take
+43	Dane	dane	PRON	_	_	_	_	_	gloss=HON
+44	Paulus	paulus	PROPN	_	_	_	nsubjpass	_	gloss=Paul|Number=Sing
+45	ngranjing	ngranjing	VERB	_	_	_	_	_	gloss=entering
+46	ka	ka	ADP	_	_	_	_	_	gloss=into
+47	markas	markas	NOUN	_	_	_	_	_	gloss=barracks
+48	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# ban_text = Tiang uning satunggiling anak Kristen , daweg patbelas warsa sane sampun langkung , tan pararapan ipun jeg kabakta ka suarga sane pinih duur ( tiang tan pedas uning punapike punika paindikan sane nyekala , punapike punika satunggiling sipta jati , wantah Ida Sang Hyang Widi Wasa sane wikan ) .
+1	Tiang	tiang	PRON	_	_	_	nsubj	_	gloss=I|Case=Nom|Number=Sing|Person=1|PronType=Prs
+2	uning	uning	VERB	_	_	_	_	_	gloss=know
+3	satunggiling	satunggiling	DET	_	_	_	_	_	gloss=a_certain
+4	anak	anak	NOUN	_	_	_	_	_	gloss=person
+5	Kristen	kristen	ADJ	_	_	_	_	_	gloss=Christian
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+7	daweg	daweg	NOUN	_	_	_	_	_	gloss=time
+8	patbelas	patbelas	NUM	_	_	_	nummod	_	gloss=fourteen|NumType=Card
+9	warsa	warsa	NOUN	_	_	_	_	_	gloss=year
+10	sane	sane	PRON	_	_	_	_	_	gloss=that
+11	sampun	sampun	AUX	_	_	12	aux	_	gloss=already
+12	langkung	langkung	VERB	_	_	_	_	_	gloss=elapsed
+13	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+14	tan	tan	PART	_	_	_	_	_	gloss=not
+15	pararapan	pararapan	unk	_	_	_	_	_	gloss=greeted
+16	ipun	ipun	PRON	_	_	_	_	_	gloss=they
+17	jeg	jeg	ADV	_	_	_	_	_	gloss=simply
+18	kabakta	kabakta	VERB	_	_	_	_	_	gloss=was_taken
+19	ka	ka	ADP	_	_	_	_	_	gloss=into
+20	suarga	suarga	PROPN	_	_	_	pobj	_	gloss=heaven|Number=Sing
+21	sane	sane	PRON	_	_	_	_	_	gloss=that
+22	pinih	pinih	ADV	_	_	_	_	_	gloss=most
+23	duur	duur	ADJ	_	_	_	_	_	gloss=high
+24	(	(	PUNCT	_	_	_	_	_	_
+25	tiang	tiang	PRON	_	_	_	_	_	gloss=I
+26	tan	tan	PART	_	_	_	_	_	gloss=not
+27	pedas	pedas	ADV	_	_	_	_	_	gloss=certainly
+28	uning	uning	VERB	_	_	_	_	_	gloss=know
+29	punapike	punapike	SCONJ	_	_	_	_	_	gloss=whether
+30	punika	punika	PRON	_	_	_	_	_	gloss=that
+31	paindikan	paindikan	NOUN	_	_	_	_	_	gloss=matter
+32	sane	sane	PRON	_	_	_	_	_	gloss=that
+33	nyekala	nyekala	ADJ	_	_	_	_	_	gloss=real
+34	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+35	punapike	punapike	SCONJ	_	_	_	_	_	gloss=whether
+36	punika	punika	PRON	_	_	_	_	_	gloss=that
+37	satunggiling	satunggiling	DET	_	_	_	_	_	gloss=a
+38	sipta	sipta	NOUN	_	_	_	_	_	gloss=vision
+39	jati	jati	ADJ	_	_	_	_	_	gloss=real
+40	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+41	wantah	wantah	ADV	_	_	_	_	_	gloss=only
+42	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+43	Sang	sang	DET	_	_	_	_	_	gloss=HON
+44	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+45	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+46	Wasa	wasa	PROPN	_	_	48	nsubj	_	gloss=God|Number=Sing
+47	sane	sane	PRON	_	_	_	_	_	gloss=who
+48	wikan	wikan	VERB	_	_	0	root	_	gloss=knows|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin
+49	)	)	PUNCT	_	_	_	_	_	_
+50	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# ban_text = Ida Sang Hyang Widi Wasa sampun nyinahang tresna asih Idane ring iraga , kadi asapuniki : Ida sampun ngutus Putran Idane sane Tunggal ka jagate , mangdane iraga prasida muponin urip malantaran Ida .
+1	Ida	ida	PRON	_	_	_	_	_	gloss=HON
+2	Sang	sang	DET	_	_	_	_	_	gloss=HON
+3	Hyang	hyang	PROPN	_	_	_	_	_	gloss=HON
+4	Widi	widi	PROPN	_	_	_	_	_	gloss=God
+5	Wasa	wasa	PROPN	_	_	_	nsubj	_	gloss=God|Number=Sing
+6	sampun	sampun	AUX	_	_	7	aux	_	gloss=already
+7	nyinahang	nyinahang	VERB	_	_	_	_	_	gloss=show
+8	tresna	tresna	NOUN	_	_	_	_	_	gloss=love
+9	asih	asih	VERB	_	_	_	ccomp	_	gloss=loved|Tense=Past|VerbForm=Fin
+10	Idane	idane	PRON	_	_	_	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+11	ring	ring	ADP	_	_	_	_	_	gloss=to
+12	iraga	iraga	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+13	,	,	PUNCT	_	_	_	_	_	_
+14	kadi	kadi	ADP	_	_	_	_	_	gloss=as
+15	asapuniki	asapuniki	ADV	_	_	_	_	_	gloss=as_follows
+16	:	:	PUNCT	_	_	_	_	_	_
+17	Ida	ida	PRON	_	_	_	_	_	gloss=he
+18	sampun	sampun	AUX	_	_	19	aux	_	gloss=already
+19	ngutus	ngutus	VERB	_	_	_	_	_	gloss=send
+20	Putran	putran	PROPN	_	_	_	conj	_	gloss=Son|Number=Sing
+21	Idane	idane	PRON	_	_	_	poss	_	gloss=his|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+22	sane	sane	PRON	_	_	_	_	_	gloss=who
+23	Tunggal	tunggal	ADJ	_	_	_	_	_	gloss=only
+24	ka	ka	ADP	_	_	_	prep	_	gloss=into
+25	jagate	jagate	NOUN	_	_	24	pobj	_	gloss=world|Number=Sing
+26	,	,	PUNCT	_	_	_	_	_	_
+27	mangdane	mangdane	AUX	_	_	_	aux	_	gloss=might|VerbForm=Fin
+28	iraga	iraga	PRON	_	_	_	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+29	prasida	prasida	AUX	_	_	_	_	_	gloss=can
+30	muponin	muponin	ADJ	_	_	31	amod	_	gloss=eternal|Degree=Pos
+31	urip	urip	NOUN	_	_	_	dobj	_	gloss=life|Number=Sing
+32	malantaran	malantaran	SCONJ	_	_	_	mark	_	gloss=that
+33	Ida	ida	PRON	_	_	_	_	_	gloss=him
+34	.	.	PUNCT	_	_	_	_	_	_
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# ban_text = Duaning punika tiang nunas ring semeton , duh Sang Ibu , ngiringja iraga sareng sami pada saling tresnain ring pantaran iragane . Puniki boyaja pituduh anyar sane suratang tiang ring semeton , nanging pituduh sane sampun wenten ring pantaran iragane saking pangawit .
+1	Duaning	duaning	SCONJ	_	_	_	_	_	gloss=because
+2	punika	punika	PRON	_	_	_	_	_	gloss=that
+3	tiang	tiang	PRON	_	_	_	_	_	gloss=I
+4	nunas	nunas	VERB	_	_	_	_	_	gloss=beg
+5	ring	ring	ADP	_	_	_	aux	_	gloss=to
+6	semeton	semeton	NOUN	_	_	_	_	_	gloss=brothers_and_sisters
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+8	duh	duh	INTJ	_	_	_	_	_	gloss=oh
+9	Sang	sang	DET	_	_	_	_	_	gloss=HON
+10	Ibu	ibu	NOUN	_	_	_	_	_	gloss=mother
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	ngiringja	ngiringja	VERB	_	_	_	_	_	gloss=let
+13	iraga	iraga	PRON	_	_	36	nsubj	_	gloss=we|Case=Nom|Number=Plur|Person=1|PronType=Prs
+14	sareng	sareng	ADV	_	_	_	_	_	gloss=together
+15	sami	sami	DET	_	_	_	_	_	gloss=all
+16	pada	pada	ADV	_	_	_	_	_	gloss=all
+17	saling	saling	PRON	_	_	_	_	_	gloss=each
+18	tresnain	tresnain	VERB	_	_	0	root	_	gloss=writing|Aspect=Prog|Tense=Pres|VerbForm=Part
+19	ring	ring	ADP	_	_	_	aux	_	gloss=among
+20	pantaran	pantaran	NOUN	_	_	_	_	_	gloss=midst
+21	iragane	iragane	PRON	_	_	_	_	_	gloss=us
+22	.	.	PUNCT	_	_	_	_	_	_
+23	Puniki	puniki	PRON	_	_	_	_	_	gloss=this
+24	boyaja	boyaja	PART	_	_	_	_	_	gloss=not
+25	pituduh	pituduh	NOUN	_	_	_	attr	_	gloss=commandment|Number=Sing
+26	anyar	anyar	ADJ	_	_	25	amod	_	gloss=new|Degree=Pos
+27	sane	sane	PRON	_	_	_	_	_	gloss=who
+28	suratang	suratang	NOUN	_	_	_	attr	_	gloss=commandment|Number=Sing
+29	tiang	tiang	PRON	_	_	_	_	_	gloss=I
+30	ring	ring	ADP	_	_	_	aux	_	gloss=to
+31	semeton	semeton	NOUN	_	_	_	_	_	gloss=brothers_and_sisters
+32	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+33	nanging	nanging	CCONJ	_	_	_	cc	_	gloss=but|ConjType=Cmp
+34	pituduh	pituduh	NOUN	_	_	_	attr	_	gloss=commandment|Number=Sing
+35	sane	sane	PRON	_	_	_	_	_	gloss=who
+36	sampun	sampun	AUX	_	_	37	aux	_	gloss=already
+37	wenten	wenten	VERB	_	_	_	_	_	gloss=exist
+38	ring	ring	ADP	_	_	_	aux	_	gloss=among
+39	pantaran	pantaran	NOUN	_	_	_	_	_	gloss=midst
+40	iragane	iragane	PRON	_	_	_	_	_	gloss=us
+41	saking	saking	ADP	_	_	36	prep	_	gloss=from
+42	pangawit	pangawit	NOUN	_	_	_	_	_	gloss=beginning
+43	.	.	PUNCT	_	_	_	_	_	_
+

@@ -1,0 +1,669 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: khk, Language: Halh Mongolian, Number of verses: 21
+## References: Bolorsoft. (n.d.). Bolor Toli [Online multilingual dictionary]. Retrieved October 17, 2026, from https://www.bolorsoft.com/dictionary/
+## Contributors: # Karen Law # 
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# khk_text = Hen ch hoyor ezend uilchilj chadahgui . Ter negiig ni uzen yadaj , nogoog ni hairlah bolno . Esvel negees ni zuurch , nogoog ni zevuutsne . Ta nar Burhan bolood ed bayalagt hoyouland ni zereg uilchilj chadahgui .
+# text = Hen ch hoyor ezend uilchilj chadahgui . Ter negiig ni uzen yadaj , nogoog ni hairlah bolno . Esvel negees ni zuurch , nogoog ni zevuutsne . Ta nar Burhan bolood ed bayalagt hoyouland ni zereg uilchilj chadahgui .
+1	Hen	hen	PRON	PRON	Case=Nom|PronType=Int	_	_	_	gloss=who
+2	ch	ch	PART	PART	_	_	_	_	gloss=even
+3	hoyor	hoyor	NUM	NUM	NumType=Card	_	_	_	gloss=two
+4	ezend	ezen	NOUN	NOUN	Case=Dat	_	_	_	gloss=master-DAT
+5	uilchilj	uilchileh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=serve-CVB.IPFV
+6	chadahgui	chadah	AUX	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=can-PTCP.FUT-NEG
+7	.	.	PUNCT	PUNCT	_	_	_	_	_
+8	Ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+9	negiig	neg	NUM	NUM	Case=Acc|NumType=Card	_	_	_	gloss=one-ACC
+10	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+11	uzen	uzeh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=see-CVB.MOD
+12	yadaj	yadah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=be.unable-CVB.IPFV
+13	,	,	PUNCT	PUNCT	_	_	_	_	_
+14	nogoog	nogoo	PRON	PRON	Case=Acc|PronType=Ind	_	_	_	gloss=other-ACC
+15	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+16	hairlah	hairlah	VERB	PTCP	Tense=Fut|VerbForm=Part	_	_	_	gloss=love-PTCP.FUT
+17	bolno	boloh	AUX	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=become-NPST
+18	.	.	PUNCT	PUNCT	_	_	_	_	_
+19	Esvel	esvel	CCONJ	CCONJ	_	_	_	_	gloss=or
+20	negees	neg	NUM	NUM	Case=Abl|NumType=Card	_	_	_	gloss=one-ABL
+21	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+22	zuurch	zuurah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=hold.to-CVB.IPFV
+23	,	,	PUNCT	PUNCT	_	_	_	_	_
+24	nogoog	nogoo	PRON	PRON	Case=Acc|PronType=Ind	_	_	_	gloss=other-ACC
+25	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+26	zevuutsne	zevuutseh	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=despise-NPST
+27	.	.	PUNCT	PUNCT	_	_	_	_	_
+28	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+29	nar	nar	PART	PL	Number=Plur	_	_	_	gloss=PL
+30	Burhan	burhan	PROPN	PROPN	Case=Nom	_	_	_	gloss=God
+31	bolood	bolood	CCONJ	CCONJ	_	_	_	_	gloss=and
+32	ed	ed	NOUN	NOUN	Case=Nom	_	_	_	gloss=goods
+33	bayalagt	bayalag	NOUN	NOUN	Case=Dat	_	_	_	gloss=wealth-DAT
+34	hoyouland	hoyuulaa	NUM	NUM	Case=Dat|NumType=Sets	_	_	_	gloss=both-DAT
+35	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+36	zereg	zereg	ADV	ADV	_	_	_	_	gloss=simultaneously
+37	uilchilj	uilchileh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=serve-CVB.IPFV
+38	chadahgui	chadah	AUX	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=can-PTCP.FUT-NEG
+39	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# khk_text = Ta nar yuu gej bodoj baina ve ? Herev hen negen hun zuun honitoi baital , tednees neg ni toorvol , ter yeren yeson honio uuland orhichihood toorson negiig haihaar yavahgui gej uu ?
+# text = Ta nar yuu gej bodoj baina ve ? Herev hen negen hun zuun honitoi baital , tednees neg ni toorvol , ter yeren yeson honio uuland orhichihood toorson negiig haihaar yavahgui gej uu ?
+1	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+2	nar	nar	PART	PL	Number=Plur	_	_	_	gloss=PL
+3	yuu	yuu	PRON	PRON	Case=Nom|PronType=Int	_	_	_	gloss=what
+4	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+5	bodoj	bodoh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=think-CVB.IPFV
+6	baina	baih	AUX	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=be-NPST
+7	ve	ve	PART	Q	PartType=Int	_	_	_	gloss=Q.WH
+8	?	?	PUNCT	PUNCT	_	_	_	_	_
+9	Herev	herev	SCONJ	SCONJ	_	_	_	_	gloss=if
+10	hen	hen	PRON	PRON	Case=Nom|PronType=Ind	_	_	_	gloss=someone
+11	negen	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+12	hun	hun	NOUN	NOUN	Case=Nom	_	_	_	gloss=person
+13	zuun	zuun	NUM	NUM	NumType=Card	_	_	_	gloss=hundred
+14	honitoi	honi	NOUN	NOUN	Case=Com	_	_	_	gloss=sheep-COM
+15	baital	baih	VERB	CVB	VerbForm=Conv	_	_	_	gloss=be-CVB.WHILE
+16	,	,	PUNCT	PUNCT	_	_	_	_	_
+17	tednees	ted	PRON	PRON	Case=Abl|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL-ABL
+18	neg	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+19	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+20	toorvol	toorah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=stray-CVB.COND
+21	,	,	PUNCT	PUNCT	_	_	_	_	_
+22	ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+23	yeren	yer	NUM	NUM	NumType=Card	_	_	_	gloss=ninety
+24	yeson	yes	NUM	NUM	NumType=Card	_	_	_	gloss=nine
+25	honio	honi	NOUN	NOUN	Case=Acc|Reflex=Yes	_	_	_	gloss=sheep-ACC.RFL
+26	uuland	uul	NOUN	NOUN	Case=Dat	_	_	_	gloss=mountain-DAT
+27	orhichihood	orhih	VERB	CVB	Aspect=Perf|VerbForm=Conv	_	_	_	gloss=leave-COMPL-CVB.ANT
+28	toorson	toorah	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=stray-PTCP.PST
+29	negiig	neg	NUM	NUM	Case=Acc|NumType=Card	_	_	_	gloss=one-ACC
+30	haihaar	haih	VERB	PTCP	Case=Ins|Tense=Fut|VerbForm=Part	_	_	_	gloss=search-PTCP.FUT-INS
+31	yavahgui	yavah	VERB	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=go-PTCP.FUT-NEG
+32	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+33	uu	uu	PART	Q	PartType=Int	_	_	_	gloss=Q
+34	?	?	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# khk_text = Yesus tuund — Ta yuu husee ve ? gehed ter — Ta Ooriinhoo haanchlald hoyor huugiin mini negiig ni Ooriinhoo baruun tald , nogoog ni zuun taldaa suu gej tushaagaach gev .
+# text = Yesus tuund — Ta yuu husee ve ? gehed ter — Ta Ooriinhoo haanchlald hoyor huugiin mini negiig ni Ooriinhoo baruun tald , nogoog ni zuun taldaa suu gej tushaagaach gev .
+1	Yesus	yesus	PROPN	PROPN	Case=Nom	_	_	_	gloss=Jesus
+2	tuund	ter	PRON	PRON	Case=Dat|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-DAT
+3	—	—	PUNCT	PUNCT	_	_	_	_	_
+4	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+5	yuu	yuu	PRON	PRON	Case=Nom|PronType=Int	_	_	_	gloss=what
+6	husee	huseh	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=want-PST
+7	ve	ve	PART	Q	PartType=Int	_	_	_	gloss=Q.WH
+8	?	?	PUNCT	PUNCT	_	_	_	_	_
+9	gehed	geh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=say-CVB.WHEN
+10	ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+11	—	—	PUNCT	PUNCT	_	_	_	_	_
+12	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+13	Ooriinhoo	oor	PRON	PRON	Case=Gen|PronType=Prs|Reflex=Yes	_	_	_	gloss=self-GEN-RFL
+14	haanchlald	haanchlal	NOUN	NOUN	Case=Dat	_	_	_	gloss=kingdom-DAT
+15	hoyor	hoyor	NUM	NUM	NumType=Card	_	_	_	gloss=two
+16	huugiin	huu	NOUN	NOUN	Case=Gen	_	_	_	gloss=son-GEN
+17	mini	mini	PART	POSS	Number[psor]=Sing|Person[psor]=1|Poss=Yes	_	_	_	gloss=1SG.POSS
+18	negiig	neg	NUM	NUM	Case=Acc|NumType=Card	_	_	_	gloss=one-ACC
+19	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+20	Ooriinhoo	oor	PRON	PRON	Case=Gen|PronType=Prs|Reflex=Yes	_	_	_	gloss=self-GEN-RFL
+21	baruun	baruun	ADJ	ADJ	_	_	_	_	gloss=right
+22	tald	tal	NOUN	NOUN	Case=Dat	_	_	_	gloss=side-DAT
+23	,	,	PUNCT	PUNCT	_	_	_	_	_
+24	nogoog	nogoo	PRON	PRON	Case=Acc|PronType=Ind	_	_	_	gloss=other-ACC
+25	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+26	zuun	zuun	ADJ	ADJ	_	_	_	_	gloss=left
+27	taldaa	tal	NOUN	NOUN	Case=Dat|Reflex=Yes	_	_	_	gloss=side-DAT-RFL
+28	suu	suuh	VERB	VFIN	Mood=Imp|VerbForm=Fin	_	_	_	gloss=sit.IMP
+29	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+30	tushaagaach	tushaah	VERB	VFIN	Mood=Imp|Polite=Form|VerbForm=Fin	_	_	_	gloss=order-IMP.POL
+31	gev	geh	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=say-PST
+32	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# khk_text = Hoyor honogiin daraa Deeguur Ongoroh bayar bolohyg ta nar medne . Hunii Huu tsovdluulahaar tushaagdana gelee .
+# text = Hoyor honogiin daraa Deeguur Ongoroh bayar bolohyg ta nar medne . Hunii Huu tsovdluulahaar tushaagdana gelee .
+1	Hoyor	hoyor	NUM	NUM	NumType=Card	_	_	_	gloss=two
+2	honogiin	honog	NOUN	NOUN	Case=Gen	_	_	_	gloss=day-GEN
+3	daraa	daraa	ADP	POSTP	_	_	_	_	gloss=after
+4	Deeguur	deeguur	PROPN	PROPN	_	_	_	_	gloss=over
+5	Ongoroh	ongoroh	PROPN	PROPN	_	_	_	_	gloss=pass
+6	bayar	bayar	NOUN	NOUN	Case=Nom	_	_	_	gloss=festival
+7	bolohyg	boloh	VERB	PTCP	Case=Acc|Tense=Fut|VerbForm=Part	_	_	_	gloss=become-PTCP.FUT-ACC
+8	ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+9	nar	nar	PART	PL	Number=Plur	_	_	_	gloss=PL
+10	medne	medeh	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=know-NPST
+11	.	.	PUNCT	PUNCT	_	_	_	_	_
+12	Hunii	hun	NOUN	NOUN	Case=Gen	_	_	_	gloss=person-GEN
+13	Huu	huu	NOUN	NOUN	Case=Nom	_	_	_	gloss=son
+14	tsovdluulahaar	tsovdluulah	VERB	PTCP	Case=Ins|Tense=Fut|VerbForm=Part|Voice=Cau	_	_	_	gloss=nail-CAUS-PTCP.FUT-INS
+15	tushaagdana	tushaah	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	_	_	_	gloss=hand.over-PASS-NPST
+16	gelee	geh	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=say-PST
+17	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# khk_text = Ene hun " Bi Burhany sumiig ustgaad , gurav honogiin dotor dahin barij chadna " gej helj baisan gev .
+# text = Ene hun " Bi Burhany sumiig ustgaad , gurav honogiin dotor dahin barij chadna " gej helj baisan gev .
+1	Ene	ene	DET	DET	PronType=Dem	_	_	_	gloss=this
+2	hun	hun	NOUN	NOUN	Case=Nom	_	_	_	gloss=person
+3	"	"	PUNCT	PUNCT	_	_	_	_	_
+4	Bi	bi	PRON	PRON	Case=Nom|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG
+5	Burhany	burhan	PROPN	PROPN	Case=Gen	_	_	_	gloss=God-GEN
+6	sumiig	sum	NOUN	NOUN	Case=Acc	_	_	_	gloss=temple-ACC
+7	ustgaad	ustgah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=destroy-CVB.ANT
+8	,	,	PUNCT	PUNCT	_	_	_	_	_
+9	gurav	gurav	NUM	NUM	NumType=Card	_	_	_	gloss=three
+10	honogiin	honog	NOUN	NOUN	Case=Gen	_	_	_	gloss=day-GEN
+11	dotor	dotor	ADP	POSTP	_	_	_	_	gloss=inside
+12	dahin	dahin	ADV	ADV	_	_	_	_	gloss=again
+13	barij	barih	VERB	CVB	VerbForm=Conv	_	_	_	gloss=build-CVB.IPFV
+14	chadna	chadah	AUX	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=can-NPST
+15	"	"	PUNCT	PUNCT	_	_	_	_	_
+16	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+17	helj	heleh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+18	baisan	baih	AUX	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=be-PTCP.PST
+19	gev	geh	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=say-PST
+20	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# khk_text = Harin arvan negen shavi ni Galilyn zug , Yesusiin tovloson uul uruu yavav .
+# text = Harin arvan negen shavi ni Galilyn zug , Yesusiin tovloson uul uruu yavav .
+1	Harin	harin	CCONJ	CCONJ	_	_	_	_	gloss=but
+2	arvan	arav	NUM	NUM	NumType=Card	_	_	_	gloss=ten
+3	negen	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+4	shavi	shavi	NOUN	NOUN	Case=Nom	_	_	_	gloss=disciple
+5	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+6	Galilyn	galil	PROPN	PROPN	Case=Gen	_	_	_	gloss=Galilee-GEN
+7	zug	zug	ADP	POSTP	_	_	_	_	gloss=towards
+8	,	,	PUNCT	PUNCT	_	_	_	_	_
+9	Yesusiin	yesus	PROPN	PROPN	Case=Gen	_	_	_	gloss=Jesus-GEN
+10	tovloson	tovloh	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=appoint-PTCP.PST
+11	uul	uul	NOUN	NOUN	Case=Nom	_	_	_	gloss=mountain
+12	uruu	ruu	ADP	POSTP	_	_	_	_	gloss=towards
+13	yavav	yavah	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=go-PST
+14	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# khk_text = Tereer Amraltyn odor tarian talbain dunduur dairan ongorch bailaa . Shavi nar ni zamdaa tarian turuug shuvtran yavj baiv .
+# text = Tereer Amraltyn odor tarian talbain dunduur dairan ongorch bailaa . Shavi nar ni zamdaa tarian turuug shuvtran yavj baiv .
+1	Tereer	ter	PRON	PRON	Case=Ins|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-INS
+2	Amraltyn	amralt	NOUN	NOUN	Case=Gen	_	_	_	gloss=rest-GEN
+3	odor	odor	NOUN	NOUN	Case=Nom	_	_	_	gloss=day
+4	tarian	tarian	NOUN	NOUN	_	_	_	_	gloss=grain
+5	talbain	talbai	NOUN	NOUN	Case=Gen	_	_	_	gloss=field-GEN
+6	dunduur	dunduur	ADP	POSTP	_	_	_	_	gloss=through.middle
+7	dairan	dairah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=pass.by-CVB.MOD
+8	ongorch	ongoroh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=pass-CVB.IPFV
+9	bailaa	baih	AUX	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=be-PST
+10	.	.	PUNCT	PUNCT	_	_	_	_	_
+11	Shavi	shavi	NOUN	NOUN	Case=Nom	_	_	_	gloss=disciple
+12	nar	nar	PART	PL	Number=Plur	_	_	_	gloss=PL
+13	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+14	zamdaa	zam	NOUN	NOUN	Case=Dat|Reflex=Yes	_	_	_	gloss=road-DAT-RFL
+15	tarian	tarian	NOUN	NOUN	_	_	_	_	gloss=grain
+16	turuug	turuu	NOUN	NOUN	Case=Acc	_	_	_	gloss=ear.of.grain-ACC
+17	shuvtran	shuvtrah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=strip-CVB.MOD
+18	yavj	yavah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=go-CVB.IPFV
+19	baiv	baih	AUX	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=be-PST
+20	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# khk_text = Huuliin bagsh Tuund — Tiim ee , Bagsh aa , Ter bol Gants bogood Tuunees oor negen baihgui gej Ta uneneer aildlaa .
+# text = Huuliin bagsh Tuund — Tiim ee , Bagsh aa , Ter bol Gants bogood Tuunees oor negen baihgui gej Ta uneneer aildlaa .
+1	Huuliin	huuli	NOUN	NOUN	Case=Gen	_	_	_	gloss=law-GEN
+2	bagsh	bagsh	NOUN	NOUN	Case=Nom	_	_	_	gloss=teacher
+3	Tuund	ter	PRON	PRON	Case=Dat|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-DAT
+4	—	—	PUNCT	PUNCT	_	_	_	_	_
+5	Tiim	tiim	INTJ	INTJ	_	_	_	_	gloss=yes
+6	ee	ee	PART	PART	_	_	_	_	gloss=EMPH
+7	,	,	PUNCT	PUNCT	_	_	_	_	_
+8	Bagsh	bagsh	NOUN	NOUN	Case=Nom	_	_	_	gloss=teacher
+9	aa	aa	PART	PART	_	_	_	_	gloss=VOC
+10	,	,	PUNCT	PUNCT	_	_	_	_	_
+11	Ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+12	bol	bol	PART	PART	_	_	_	_	gloss=TOP
+13	Gants	gants	ADJ	ADJ	_	_	_	_	gloss=only
+14	bogood	bogood	CCONJ	CCONJ	_	_	_	_	gloss=and
+15	Tuunees	ter	PRON	PRON	Case=Abl|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-ABL
+16	oor	oor	ADJ	ADJ	_	_	_	_	gloss=other
+17	negen	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+18	baihgui	baih	VERB	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=be-PTCP.FUT-NEG
+19	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+20	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+21	uneneer	uneneer	ADV	ADV	_	_	_	_	gloss=truthfully
+22	aildlaa	aildah	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=say.HON-PST
+23	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# khk_text = Yesus irj , tednii untaj baihyg haraad , Pyetrt — Simon , chi untaj baina uu ? Gantshan tsag seruun baij chi chadsangui yuu ?
+# text = Yesus irj , tednii untaj baihyg haraad , Pyetrt — Simon , chi untaj baina uu ? Gantshan tsag seruun baij chi chadsangui yuu ?
+1	Yesus	yesus	PROPN	PROPN	Case=Nom	_	_	_	gloss=Jesus
+2	irj	ireh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=come-CVB.IPFV
+3	,	,	PUNCT	PUNCT	_	_	_	_	_
+4	tednii	ted	PRON	PRON	Case=Gen|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL-GEN
+5	untaj	untah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=sleep-CVB.IPFV
+6	baihyg	baih	AUX	PTCP	Case=Acc|Tense=Fut|VerbForm=Part	_	_	_	gloss=be-PTCP.FUT-ACC
+7	haraad	harah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=see-CVB.ANT
+8	,	,	PUNCT	PUNCT	_	_	_	_	_
+9	Pyetrt	pyetr	PROPN	PROPN	Case=Dat	_	_	_	gloss=Peter-DAT
+10	—	—	PUNCT	PUNCT	_	_	_	_	_
+11	Simon	simon	PROPN	PROPN	Case=Nom	_	_	_	gloss=Simon
+12	,	,	PUNCT	PUNCT	_	_	_	_	_
+13	chi	chi	PRON	PRON	Case=Nom|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG
+14	untaj	untah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=sleep-CVB.IPFV
+15	baina	baih	AUX	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=be-NPST
+16	uu	uu	PART	Q	PartType=Int	_	_	_	gloss=Q
+17	?	?	PUNCT	PUNCT	_	_	_	_	_
+18	Gantshan	gantshan	ADJ	ADJ	_	_	_	_	gloss=only.one
+19	tsag	tsag	NOUN	NOUN	Case=Nom	_	_	_	gloss=hour
+20	seruun	seruun	ADJ	ADJ	_	_	_	_	gloss=awake
+21	baij	baih	AUX	CVB	VerbForm=Conv	_	_	_	gloss=be-CVB.IPFV
+22	chi	chi	PRON	PRON	Case=Nom|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=2SG
+23	chadsangui	chadah	AUX	PTCP	Polarity=Neg|Tense=Past|VerbForm=Part	_	_	_	gloss=can-PTCP.PST-NEG
+24	yuu	yuu	PART	Q	PartType=Int	_	_	_	gloss=Q
+25	?	?	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# khk_text = dochin odriin tursh diavold sorigdjee . Ter uyeiin tursh Ter yuu ch ideegui uchir tedgeer odruudiig duussany daraa ihed olsjee .
+# text = dochin odriin tursh diavold sorigdjee . Ter uyeiin tursh Ter yuu ch ideegui uchir tedgeer odruudiig duussany daraa ihed olsjee .
+1	dochin	doch	NUM	NUM	NumType=Card	_	_	_	gloss=forty
+2	odriin	odor	NOUN	NOUN	Case=Gen	_	_	_	gloss=day-GEN
+3	tursh	tursh	ADP	POSTP	_	_	_	_	gloss=throughout
+4	diavold	diavol	NOUN	NOUN	Case=Dat	_	_	_	gloss=devil-DAT
+5	sorigdjee	sorih	VERB	VFIN	Evident=Nfh|Tense=Past|VerbForm=Fin|Voice=Pass	_	_	_	gloss=test-PASS-PST.EVID
+6	.	.	PUNCT	PUNCT	_	_	_	_	_
+7	Ter	ter	DET	DET	PronType=Dem	_	_	_	gloss=that
+8	uyeiin	uye	NOUN	NOUN	Case=Gen	_	_	_	gloss=time-GEN
+9	tursh	tursh	ADP	POSTP	_	_	_	_	gloss=throughout
+10	Ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+11	yuu	yuu	PRON	PRON	Case=Nom|PronType=Int	_	_	_	gloss=what
+12	ch	ch	PART	PART	_	_	_	_	gloss=even
+13	ideegui	ideh	VERB	PTCP	Polarity=Neg|Tense=Past|VerbForm=Part	_	_	_	gloss=eat-PTCP.PST-NEG
+14	uchir	uchir	SCONJ	SCONJ	_	_	_	_	gloss=because
+15	tedgeer	tedgeer	DET	DET	Number=Plur|PronType=Dem	_	_	_	gloss=those
+16	odruudiig	odor	NOUN	NOUN	Case=Acc|Number=Plur	_	_	_	gloss=day-PL-ACC
+17	duussany	duusah	VERB	PTCP	Case=Gen|Tense=Past|VerbForm=Part	_	_	_	gloss=finish-PTCP.PST-GEN
+18	daraa	daraa	ADP	POSTP	_	_	_	_	gloss=after
+19	ihed	ihed	ADV	ADV	_	_	_	_	gloss=greatly
+20	olsjee	olsoh	VERB	VFIN	Evident=Nfh|Tense=Past|VerbForm=Fin	_	_	_	gloss=be.hungry-PST.EVID
+21	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# khk_text = Hoyor ezend uilchildeg zarts baidaggui . Uchir ni ter negiig ni uzen yadaj , nogoog ni hairlana . Esvel negees ni zuurch , nogoog ni zevuutsdeg . Ta nar Burhand ba ed bayalagt zereg uilchilj chadahgui gev .
+# text = Hoyor ezend uilchildeg zarts baidaggui . Uchir ni ter negiig ni uzen yadaj , nogoog ni hairlana . Esvel negees ni zuurch , nogoog ni zevuutsdeg . Ta nar Burhand ba ed bayalagt zereg uilchilj chadahgui gev .
+1	Hoyor	hoyor	NUM	NUM	NumType=Card	_	_	_	gloss=two
+2	ezend	ezen	NOUN	NOUN	Case=Dat	_	_	_	gloss=master-DAT
+3	uilchildeg	uilchileh	VERB	PTCP	Aspect=Hab|VerbForm=Part	_	_	_	gloss=serve-PTCP.HAB
+4	zarts	zarts	NOUN	NOUN	Case=Nom	_	_	_	gloss=servant
+5	baidaggui	baih	VERB	PTCP	Aspect=Hab|Polarity=Neg|VerbForm=Part	_	_	_	gloss=be-PTCP.HAB-NEG
+6	.	.	PUNCT	PUNCT	_	_	_	_	_
+7	Uchir	uchir	NOUN	NOUN	Case=Nom	_	_	_	gloss=reason
+8	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+9	ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+10	negiig	neg	NUM	NUM	Case=Acc|NumType=Card	_	_	_	gloss=one-ACC
+11	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+12	uzen	uzeh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=see-CVB.MOD
+13	yadaj	yadah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=be.unable-CVB.IPFV
+14	,	,	PUNCT	PUNCT	_	_	_	_	_
+15	nogoog	nogoo	PRON	PRON	Case=Acc|PronType=Ind	_	_	_	gloss=other-ACC
+16	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+17	hairlana	hairlah	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=love-NPST
+18	.	.	PUNCT	PUNCT	_	_	_	_	_
+19	Esvel	esvel	CCONJ	CCONJ	_	_	_	_	gloss=or
+20	negees	neg	NUM	NUM	Case=Abl|NumType=Card	_	_	_	gloss=one-ABL
+21	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+22	zuurch	zuurah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=hold.to-CVB.IPFV
+23	,	,	PUNCT	PUNCT	_	_	_	_	_
+24	nogoog	nogoo	PRON	PRON	Case=Acc|PronType=Ind	_	_	_	gloss=other-ACC
+25	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+26	zevuutsdeg	zevuutseh	VERB	PTCP	Aspect=Hab|VerbForm=Part	_	_	_	gloss=despise-PTCP.HAB
+27	.	.	PUNCT	PUNCT	_	_	_	_	_
+28	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+29	nar	nar	PART	PL	Number=Plur	_	_	_	gloss=PL
+30	Burhand	burhan	PROPN	PROPN	Case=Dat	_	_	_	gloss=God-DAT
+31	ba	ba	CCONJ	CCONJ	_	_	_	_	gloss=and
+32	ed	ed	NOUN	NOUN	Case=Nom	_	_	_	gloss=goods
+33	bayalagt	bayalag	NOUN	NOUN	Case=Dat	_	_	_	gloss=wealth-DAT
+34	zereg	zereg	ADV	ADV	_	_	_	_	gloss=simultaneously
+35	uilchilj	uilchileh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=serve-CVB.IPFV
+36	chadahgui	chadah	AUX	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=can-PTCP.FUT-NEG
+37	gev	geh	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=say-PST
+38	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# khk_text = Tednii neg Klyeop gegch ni Tuund — Ene odruuded Iyerusalimd bolson yavdlyn tuhai Ta l gantsaaraa medelguigeer end ayalj yavaa hereg uu ? gehed
+# text = Tednii neg Klyeop gegch ni Tuund — Ene odruuded Iyerusalimd bolson yavdlyn tuhai Ta l gantsaaraa medelguigeer end ayalj yavaa hereg uu ? gehed
+1	Tednii	ted	PRON	PRON	Case=Gen|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL-GEN
+2	neg	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+3	Klyeop	klyeop	PROPN	PROPN	Case=Nom	_	_	_	gloss=Cleopas
+4	gegch	geh	VERB	PTCP	VerbForm=Part	_	_	_	gloss=say-PTCP.AGT
+5	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+6	Tuund	ter	PRON	PRON	Case=Dat|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-DAT
+7	—	—	PUNCT	PUNCT	_	_	_	_	_
+8	Ene	ene	DET	DET	PronType=Dem	_	_	_	gloss=this
+9	odruuded	odor	NOUN	NOUN	Case=Dat|Number=Plur	_	_	_	gloss=day-PL-DAT
+10	Iyerusalimd	iyerusalim	PROPN	PROPN	Case=Dat	_	_	_	gloss=Jerusalem-DAT
+11	bolson	boloh	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=happen-PTCP.PST
+12	yavdlyn	yavdal	NOUN	NOUN	Case=Gen	_	_	_	gloss=event-GEN
+13	tuhai	tuhai	ADP	POSTP	_	_	_	_	gloss=about
+14	Ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+15	l	l	PART	PART	_	_	_	_	gloss=only
+16	gantsaaraa	gantsaaraa	ADV	ADV	_	_	_	_	gloss=alone
+17	medelguigeer	medeh	VERB	VN	Case=Ins|Polarity=Neg|VerbForm=Vnoun	_	_	_	gloss=know-VN-NEG-INS
+18	end	end	ADV	ADV	PronType=Dem	_	_	_	gloss=here
+19	ayalj	ayalah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=travel-CVB.IPFV
+20	yavaa	yavah	VERB	PTCP	Aspect=Imp|VerbForm=Part	_	_	_	gloss=go-PTCP.IPFV
+21	hereg	hereg	NOUN	NOUN	Case=Nom	_	_	_	gloss=matter
+22	uu	uu	PART	Q	PartType=Int	_	_	_	gloss=Q
+23	?	?	PUNCT	PUNCT	_	_	_	_	_
+24	gehed	geh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=say-CVB.WHEN
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# khk_text = Yesus tedend — Ir , ta nar harna gej aildsand ted Tuunii buudallaj baigaa gazart ochij uzeed , ter odor Tuuntei hamt buudallav . Uchir ni tegehed oiroltsoogoor aravdugaar tsag bolj bailaa .
+# text = Yesus tedend — Ir , ta nar harna gej aildsand ted Tuunii buudallaj baigaa gazart ochij uzeed , ter odor Tuuntei hamt buudallav . Uchir ni tegehed oiroltsoogoor aravdugaar tsag bolj bailaa .
+1	Yesus	yesus	PROPN	PROPN	Case=Nom	_	_	_	gloss=Jesus
+2	tedend	ted	PRON	PRON	Case=Dat|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL-DAT
+3	—	—	PUNCT	PUNCT	_	_	_	_	_
+4	Ir	ireh	VERB	VFIN	Mood=Imp|VerbForm=Fin	_	_	_	gloss=come.IMP
+5	,	,	PUNCT	PUNCT	_	_	_	_	_
+6	ta	ta	PRON	PRON	Case=Nom|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON
+7	nar	nar	PART	PL	Number=Plur	_	_	_	gloss=PL
+8	harna	harah	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=see-NPST
+9	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+10	aildsand	aildah	VERB	PTCP	Case=Dat|Tense=Past|VerbForm=Part	_	_	_	gloss=say.HON-PTCP.PST-DAT
+11	ted	ted	PRON	PRON	Case=Nom|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=3PL
+12	Tuunii	ter	PRON	PRON	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-GEN
+13	buudallaj	buudallah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=lodge-CVB.IPFV
+14	baigaa	baih	AUX	PTCP	Aspect=Imp|VerbForm=Part	_	_	_	gloss=be-PTCP.IPFV
+15	gazart	gazar	NOUN	NOUN	Case=Dat	_	_	_	gloss=place-DAT
+16	ochij	ochih	VERB	CVB	VerbForm=Conv	_	_	_	gloss=go-CVB.IPFV
+17	uzeed	uzeh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=see-CVB.ANT
+18	,	,	PUNCT	PUNCT	_	_	_	_	_
+19	ter	ter	DET	DET	PronType=Dem	_	_	_	gloss=that
+20	odor	odor	NOUN	NOUN	Case=Nom	_	_	_	gloss=day
+21	Tuuntei	ter	PRON	PRON	Case=Com|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-COM
+22	hamt	hamt	ADP	POSTP	_	_	_	_	gloss=together.with
+23	buudallav	buudallah	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=lodge-PST
+24	.	.	PUNCT	PUNCT	_	_	_	_	_
+25	Uchir	uchir	NOUN	NOUN	Case=Nom	_	_	_	gloss=reason
+26	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+27	tegehed	tegeh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=do.so-CVB.WHEN
+28	oiroltsoogoor	oiroltsoogoor	ADV	ADV	_	_	_	_	gloss=approximately
+29	aravdugaar	arav	ADJ	ADJ	NumType=Ord	_	_	_	gloss=ten-ORD
+30	tsag	tsag	NOUN	NOUN	Case=Nom	_	_	_	gloss=hour
+31	bolj	boloh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=become-CVB.IPFV
+32	bailaa	baih	AUX	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=be-PST
+33	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# khk_text = Burhan yertontsiig uneheer hairlasan tul tsoryn gants Huugee ogson . Ingesneer Huud itgegch hen ch mohohgui , harin monh amitai boloh yum .
+# text = Burhan yertontsiig uneheer hairlasan tul tsoryn gants Huugee ogson . Ingesneer Huud itgegch hen ch mohohgui , harin monh amitai boloh yum .
+1	Burhan	burhan	PROPN	PROPN	Case=Nom	_	_	_	gloss=God
+2	yertontsiig	yertonts	NOUN	NOUN	Case=Acc	_	_	_	gloss=world-ACC
+3	uneheer	uneheer	ADV	ADV	_	_	_	_	gloss=truly
+4	hairlasan	hairlah	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=love-PTCP.PST
+5	tul	tul	SCONJ	SCONJ	_	_	_	_	gloss=because
+6	tsoryn	tsoryn	ADJ	ADJ	_	_	_	_	gloss=sole
+7	gants	gants	ADJ	ADJ	_	_	_	_	gloss=only
+8	Huugee	huu	NOUN	NOUN	Case=Acc|Reflex=Yes	_	_	_	gloss=son-ACC.RFL
+9	ogson	ogoh	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=give-PTCP.PST
+10	.	.	PUNCT	PUNCT	_	_	_	_	_
+11	Ingesneer	ingesneer	ADV	ADV	_	_	_	_	gloss=thereby
+12	Huud	huu	NOUN	NOUN	Case=Dat	_	_	_	gloss=son-DAT
+13	itgegch	itgeh	VERB	PTCP	VerbForm=Part	_	_	_	gloss=believe-PTCP.AGT
+14	hen	hen	PRON	PRON	Case=Nom|PronType=Int	_	_	_	gloss=who
+15	ch	ch	PART	PART	_	_	_	_	gloss=even
+16	mohohgui	mohoh	VERB	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=perish-PTCP.FUT-NEG
+17	,	,	PUNCT	PUNCT	_	_	_	_	_
+18	harin	harin	CCONJ	CCONJ	_	_	_	_	gloss=but
+19	monh	monh	ADJ	ADJ	_	_	_	_	gloss=eternal
+20	amitai	ami	NOUN	NOUN	Case=Com	_	_	_	gloss=life-COM
+21	boloh	boloh	VERB	PTCP	Tense=Fut|VerbForm=Part	_	_	_	gloss=become-PTCP.FUT
+22	yum	yum	PART	PART	_	_	_	_	gloss=PTL.ASSR
+23	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# khk_text = Ter esh uzuulegch baisan uchraas oort ni Burhan andgailsanchlan tuunii udmaas negiig ni tuunii haan shireend zalahyg medeed ,
+# text = Ter esh uzuulegch baisan uchraas oort ni Burhan andgailsanchlan tuunii udmaas negiig ni tuunii haan shireend zalahyg medeed ,
+1	Ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+2	esh	esh	NOUN	NOUN	Case=Nom	_	_	_	gloss=sign
+3	uzuulegch	uzuulegch	NOUN	NOUN	Case=Nom	_	_	_	gloss=show-CAUS-AGT
+4	baisan	baih	AUX	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=be-PTCP.PST
+5	uchraas	uchir	SCONJ	SCONJ	Case=Abl	_	_	_	gloss=reason-ABL
+6	oort	oor	PRON	PRON	Case=Dat|PronType=Prs|Reflex=Yes	_	_	_	gloss=self-DAT
+7	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+8	Burhan	burhan	PROPN	PROPN	Case=Nom	_	_	_	gloss=God
+9	andgailsanchlan	andgailah	VERB	PTCP	Case=Equ|Tense=Past|VerbForm=Part	_	_	_	gloss=swear-PTCP.PST-EQU
+10	tuunii	ter	PRON	PRON	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-GEN
+11	udmaas	udam	NOUN	NOUN	Case=Abl	_	_	_	gloss=lineage-ABL
+12	negiig	neg	NUM	NUM	Case=Acc|NumType=Card	_	_	_	gloss=one-ACC
+13	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+14	tuunii	ter	PRON	PRON	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-GEN
+15	haan	haan	NOUN	NOUN	Case=Nom	_	_	_	gloss=king
+16	shireend	shiree	NOUN	NOUN	Case=Dat	_	_	_	gloss=throne-DAT
+17	zalahyg	zalah	VERB	PTCP	Case=Acc|Tense=Fut|VerbForm=Part	_	_	_	gloss=seat.HON-PTCP.FUT-ACC
+18	medeed	medeh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=know-CVB.ANT
+19	,	,	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# khk_text = Pyetriig tend baigaag duulaad dagaddagchid Luddagaas Ioppa hurtel oirhon tul " Bidend uruu darui ireech " gej guilgan hoyor hun ilgeev .
+# text = Pyetriig tend baigaag duulaad dagaddagchid Luddagaas Ioppa hurtel oirhon tul " Bidend uruu darui ireech " gej guilgan hoyor hun ilgeev .
+1	Pyetriig	pyetr	PROPN	PROPN	Case=Acc	_	_	_	gloss=Peter-ACC
+2	tend	tend	ADV	ADV	PronType=Dem	_	_	_	gloss=there
+3	baigaag	baih	VERB	PTCP	Aspect=Imp|Case=Acc|VerbForm=Part	_	_	_	gloss=be-PTCP.IPFV-ACC
+4	duulaad	duulah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=hear-CVB.ANT
+5	dagaddagchid	dagaldagch	NOUN	NOUN	Number=Plur	_	_	_	gloss=follower-PL
+6	Luddagaas	ludda	PROPN	PROPN	Case=Abl	_	_	_	gloss=Lydda-ABL
+7	Ioppa	ioppa	PROPN	PROPN	Case=Nom	_	_	_	gloss=Joppa
+8	hurtel	hurtel	ADP	POSTP	_	_	_	_	gloss=until
+9	oirhon	oirhon	ADJ	ADJ	_	_	_	_	gloss=near
+10	tul	tul	SCONJ	SCONJ	_	_	_	_	gloss=because
+11	"	"	PUNCT	PUNCT	_	_	_	_	_
+12	Bidend	bid	PRON	PRON	Case=Dat|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL-DAT
+13	uruu	ruu	ADP	POSTP	_	_	_	_	gloss=towards
+14	darui	darui	ADV	ADV	_	_	_	_	gloss=immediately
+15	ireech	ireh	VERB	VFIN	Mood=Imp|Polite=Form|VerbForm=Fin	_	_	_	gloss=come-IMP.POL
+16	"	"	PUNCT	PUNCT	_	_	_	_	_
+17	gej	geh	SCONJ	QUOT	VerbForm=Conv	_	_	_	gloss=say-CVB.IPFV
+18	guilgan	guih	VERB	CVB	VerbForm=Conv	_	_	_	gloss=beg-CVB.MOD
+19	hoyor	hoyor	NUM	NUM	NumType=Card	_	_	_	gloss=two
+20	hun	hun	NOUN	NOUN	Case=Nom	_	_	_	gloss=person
+21	ilgeev	ilgeeh	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=send-PST
+22	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# khk_text = Getel ter uyed minii suuj baisan ailyn uudend gurvan hun irsen ni Kaisarias nad uruu ilgeegdsen humuus ajee .
+# text = Getel ter uyed minii suuj baisan ailyn uudend gurvan hun irsen ni Kaisarias nad uruu ilgeegdsen humuus ajee .
+1	Getel	getel	CCONJ	CCONJ	_	_	_	_	gloss=but.then
+2	ter	ter	DET	DET	PronType=Dem	_	_	_	gloss=that
+3	uyed	uye	NOUN	NOUN	Case=Dat	_	_	_	gloss=time-DAT
+4	minii	bi	PRON	PRON	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG-GEN
+5	suuj	suuh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=stay-CVB.IPFV
+6	baisan	baih	AUX	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=be-PTCP.PST
+7	ailyn	ail	NOUN	NOUN	Case=Gen	_	_	_	gloss=household-GEN
+8	uudend	uud	NOUN	NOUN	Case=Dat	_	_	_	gloss=doorway-DAT
+9	gurvan	gurav	NUM	NUM	NumType=Card	_	_	_	gloss=three
+10	hun	hun	NOUN	NOUN	Case=Nom	_	_	_	gloss=person
+11	irsen	ireh	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=come-PTCP.PST
+12	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+13	Kaisarias	kaisari	PROPN	PROPN	Case=Abl	_	_	_	gloss=Caesarea-ABL
+14	nad	bi	PRON	PRON	Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG.OBL
+15	uruu	ruu	ADP	POSTP	_	_	_	_	gloss=towards
+16	ilgeegdsen	ilgeeh	VERB	PTCP	Tense=Past|VerbForm=Part|Voice=Pass	_	_	_	gloss=send-PASS-PTCP.PST
+17	humuus	hun	NOUN	NOUN	Case=Nom|Number=Plur	_	_	_	gloss=person-PL
+18	ajee	a	AUX	VFIN	Evident=Nfh|Tense=Past|VerbForm=Fin	_	_	_	gloss=be-PST.EVID
+19	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# khk_text = Gevch tsuglasan olny dundaas zarim ni neg zuiliig hashhirch baihad zarim ni ondoo zuiliig hashhiraldahad chuhamdaa yuu bolsnyg shuugianaas olj medejchadaagui uchir ter tuuniig huarand avaachihyg tushaalaa .
+# text = Gevch tsuglasan olny dundaas zarim ni neg zuiliig hashhirch baihad zarim ni ondoo zuiliig hashhiraldahad chuhamdaa yuu bolsnyg shuugianaas olj medejchadaagui uchir ter tuuniig huarand avaachihyg tushaalaa .
+1	Gevch	gevch	CCONJ	CCONJ	_	_	_	_	gloss=but
+2	tsuglasan	tsuglah	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=gather-PTCP.PST
+3	olny	olon	NOUN	NOUN	Case=Gen	_	_	_	gloss=crowd-GEN
+4	dundaas	dund	ADP	POSTP	Case=Abl	_	_	_	gloss=middle-ABL
+5	zarim	zarim	PRON	PRON	PronType=Ind	_	_	_	gloss=some
+6	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+7	neg	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+8	zuiliig	zuil	NOUN	NOUN	Case=Acc	_	_	_	gloss=thing-ACC
+9	hashhirch	hashhirah	VERB	CVB	VerbForm=Conv	_	_	_	gloss=shout-CVB.IPFV
+10	baihad	baih	AUX	PTCP	Case=Dat|Tense=Fut|VerbForm=Part	_	_	_	gloss=be-PTCP.FUT-DAT
+11	zarim	zarim	PRON	PRON	PronType=Ind	_	_	_	gloss=some
+12	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+13	ondoo	ondoo	ADJ	ADJ	_	_	_	_	gloss=other
+14	zuiliig	zuil	NOUN	NOUN	Case=Acc	_	_	_	gloss=thing-ACC
+15	hashhiraldahad	hashhirah	VERB	PTCP	Case=Dat|Tense=Fut|VerbForm=Part|Voice=Rcp	_	_	_	gloss=shout-RECP-PTCP.FUT-DAT
+16	chuhamdaa	chuhamdaa	ADV	ADV	_	_	_	_	gloss=actually
+17	yuu	yuu	PRON	PRON	Case=Nom|PronType=Int	_	_	_	gloss=what
+18	bolsnyg	boloh	VERB	PTCP	Case=Acc|Tense=Past|VerbForm=Part	_	_	_	gloss=happen-PTCP.PST-ACC
+19	shuugianaas	shuugian	NOUN	NOUN	Case=Abl	_	_	_	gloss=noise-ABL
+20	olj	oloh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=find-CVB.IPFV
+21	medejchadaagui	medeh	VERB	PTCP	Polarity=Neg|Tense=Past|VerbForm=Part	_	_	_	gloss=know-CVB.IPFV.can-PTCP.PST-NEG
+22	uchir	uchir	SCONJ	SCONJ	_	_	_	_	gloss=because
+23	ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+24	tuuniig	ter	PRON	PRON	Case=Acc|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-ACC
+25	huarand	huaran	NOUN	NOUN	Case=Dat	_	_	_	gloss=barracks-DAT
+26	avaachihyg	avaachih	VERB	PTCP	Case=Acc|Tense=Fut|VerbForm=Part	_	_	_	gloss=take.away-PTCP.FUT-ACC
+27	tushaalaa	tushaah	VERB	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=order-PST
+28	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# khk_text = Bi Hrist dotorh negen huniig medne . Ter arvan dorvon jiliin omno gurav dahi tengert avaachigdsan yum . Biye dotroo yuu , esvel biyeiinhee gadna uu gedgiig ni bi medehgui , harin Burhan medne .
+# text = Bi Hrist dotorh negen huniig medne . Ter arvan dorvon jiliin omno gurav dahi tengert avaachigdsan yum . Biye dotroo yuu , esvel biyeiinhee gadna uu gedgiig ni bi medehgui , harin Burhan medne .
+1	Bi	bi	PRON	PRON	Case=Nom|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG
+2	Hrist	hrist	PROPN	PROPN	Case=Nom	_	_	_	gloss=Christ
+3	dotorh	dotorh	ADJ	ADJ	_	_	_	_	gloss=inside-ATTR
+4	negen	neg	NUM	NUM	NumType=Card	_	_	_	gloss=one
+5	huniig	hun	NOUN	NOUN	Case=Acc	_	_	_	gloss=person-ACC
+6	medne	medeh	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=know-NPST
+7	.	.	PUNCT	PUNCT	_	_	_	_	_
+8	Ter	ter	PRON	PRON	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG
+9	arvan	arav	NUM	NUM	NumType=Card	_	_	_	gloss=ten
+10	dorvon	dorov	NUM	NUM	NumType=Card	_	_	_	gloss=four
+11	jiliin	jil	NOUN	NOUN	Case=Gen	_	_	_	gloss=year-GEN
+12	omno	omno	ADP	POSTP	_	_	_	_	gloss=before
+13	gurav	gurav	NUM	NUM	NumType=Card	_	_	_	gloss=three
+14	dahi	dahi	PART	PART	_	_	_	_	gloss=ATTR.LOC
+15	tengert	tenger	NOUN	NOUN	Case=Dat	_	_	_	gloss=heaven-DAT
+16	avaachigdsan	avaachih	VERB	PTCP	Tense=Past|VerbForm=Part|Voice=Pass	_	_	_	gloss=take.away-PASS-PTCP.PST
+17	yum	yum	PART	PART	_	_	_	_	gloss=PTL.ASSR
+18	.	.	PUNCT	PUNCT	_	_	_	_	_
+19	Biye	biye	NOUN	NOUN	Case=Nom	_	_	_	gloss=body
+20	dotroo	dotor	ADP	POSTP	Reflex=Yes	_	_	_	gloss=inside-RFL
+21	yuu	yuu	PART	Q	PartType=Int	_	_	_	gloss=Q
+22	,	,	PUNCT	PUNCT	_	_	_	_	_
+23	esvel	esvel	CCONJ	CCONJ	_	_	_	_	gloss=or
+24	biyeiinhee	biye	NOUN	NOUN	Case=Gen|Reflex=Yes	_	_	_	gloss=body-GEN-RFL
+25	gadna	gadna	ADP	POSTP	_	_	_	_	gloss=outside
+26	uu	uu	PART	Q	PartType=Int	_	_	_	gloss=Q
+27	gedgiig	geh	SCONJ	QUOT	Aspect=Hab|Case=Acc|VerbForm=Part	_	_	_	gloss=say-PTCP.HAB-ACC
+28	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+29	bi	bi	PRON	PRON	Case=Nom|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG
+30	medehgui	medeh	VERB	PTCP	Polarity=Neg|Tense=Fut|VerbForm=Part	_	_	_	gloss=know-PTCP.FUT-NEG
+31	,	,	PUNCT	PUNCT	_	_	_	_	_
+32	harin	harin	CCONJ	CCONJ	_	_	_	_	gloss=but
+33	Burhan	burhan	PROPN	PROPN	Case=Nom	_	_	_	gloss=God
+34	medne	medeh	VERB	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=know-NPST
+35	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# khk_text = Burhan Ooriinhoo tsoryn gants Huug yertontsod ilgeesen ni Tuugeer damjuulan bidniig amid bailgahyn tudd yum . Uugeer Burhany hair bidend ilerhiilegdsen yum .
+# text = Burhan Ooriinhoo tsoryn gants Huug yertontsod ilgeesen ni Tuugeer damjuulan bidniig amid bailgahyn tudd yum . Uugeer Burhany hair bidend ilerhiilegdsen yum .
+1	Burhan	burhan	PROPN	PROPN	Case=Nom	_	_	_	gloss=God
+2	Ooriinhoo	oor	PRON	PRON	Case=Gen|PronType=Prs|Reflex=Yes	_	_	_	gloss=self-GEN-RFL
+3	tsoryn	tsoryn	ADJ	ADJ	_	_	_	_	gloss=sole
+4	gants	gants	ADJ	ADJ	_	_	_	_	gloss=only
+5	Huug	huu	NOUN	NOUN	Case=Acc	_	_	_	gloss=son-ACC
+6	yertontsod	yertonts	NOUN	NOUN	Case=Dat	_	_	_	gloss=world-DAT
+7	ilgeesen	ilgeeh	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=send-PTCP.PST
+8	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+9	Tuugeer	ter	PRON	PRON	Case=Ins|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=3SG-INS
+10	damjuulan	damjuulan	ADP	POSTP	_	_	_	_	gloss=through
+11	bidniig	bid	PRON	PRON	Case=Acc|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL-ACC
+12	amid	amid	ADJ	ADJ	_	_	_	_	gloss=alive
+13	bailgahyn	bailgah	VERB	PTCP	Case=Gen|Tense=Fut|VerbForm=Part|Voice=Cau	_	_	_	gloss=be-CAUS-PTCP.FUT-GEN
+14	tudd	tuld	ADP	POSTP	_	_	_	_	gloss=in.order.to
+15	yum	yum	PART	PART	_	_	_	_	gloss=PTL.ASSR
+16	.	.	PUNCT	PUNCT	_	_	_	_	_
+17	Uugeer	ene	PRON	PRON	Case=Ins|PronType=Dem	_	_	_	gloss=this-INS
+18	Burhany	burhan	PROPN	PROPN	Case=Gen	_	_	_	gloss=God-GEN
+19	hair	hair	NOUN	NOUN	Case=Nom	_	_	_	gloss=love
+20	bidend	bid	PRON	PRON	Case=Dat|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL-DAT
+21	ilerhiilegdsen	ilerhiileh	VERB	PTCP	Tense=Past|VerbForm=Part|Voice=Pass	_	_	_	gloss=express-PASS-PTCP.PST
+22	yum	yum	PART	PART	_	_	_	_	gloss=PTL.ASSR
+23	.	.	PUNCT	PUNCT	_	_	_	_	_
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# khk_text = Ezegtei , biye biyee hairlahyg edugee bi tanaas guij baina . Uuniig shine tushaal bolgon tand bichij baigaa bus , harin ehneesee ene ni bidend baisan bilee .
+# text = Ezegtei , biye biyee hairlahyg edugee bi tanaas guij baina . Uuniig shine tushaal bolgon tand bichij baigaa bus , harin ehneesee ene ni bidend baisan bilee .
+1	Ezegtei	ezegtei	NOUN	NOUN	Case=Nom	_	_	_	gloss=lady
+2	,	,	PUNCT	PUNCT	_	_	_	_	_
+3	biye	biye	PRON	PRON	Case=Nom|PronType=Rcp	_	_	_	gloss=body
+4	biyee	biye	PRON	PRON	Case=Acc|PronType=Rcp|Reflex=Yes	_	_	_	gloss=body-ACC.RFL
+5	hairlahyg	hairlah	VERB	PTCP	Case=Acc|Tense=Fut|VerbForm=Part	_	_	_	gloss=love-PTCP.FUT-ACC
+6	edugee	edugee	ADV	ADV	_	_	_	_	gloss=now
+7	bi	bi	PRON	PRON	Case=Nom|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=1SG
+8	tanaas	ta	PRON	PRON	Case=Abl|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON-ABL
+9	guij	guih	VERB	CVB	VerbForm=Conv	_	_	_	gloss=ask-CVB.IPFV
+10	baina	baih	AUX	VFIN	Mood=Ind|Tense=Pres|VerbForm=Fin	_	_	_	gloss=be-NPST
+11	.	.	PUNCT	PUNCT	_	_	_	_	_
+12	Uuniig	ene	PRON	PRON	Case=Acc|PronType=Dem	_	_	_	gloss=this-ACC
+13	shine	shine	ADJ	ADJ	_	_	_	_	gloss=new
+14	tushaal	tushaal	NOUN	NOUN	Case=Nom	_	_	_	gloss=commandment
+15	bolgon	bolgoh	VERB	CVB	VerbForm=Conv	_	_	_	gloss=make-CVB.MOD
+16	tand	ta	PRON	PRON	Case=Dat|Person=2|Polite=Form|PronType=Prs	_	_	_	gloss=2.HON-DAT
+17	bichij	bichih	VERB	CVB	VerbForm=Conv	_	_	_	gloss=write-CVB.IPFV
+18	baigaa	baih	AUX	PTCP	Aspect=Imp|VerbForm=Part	_	_	_	gloss=be-PTCP.IPFV
+19	bus	bus	PART	NEG	Polarity=Neg	_	_	_	gloss=NEG
+20	,	,	PUNCT	PUNCT	_	_	_	_	_
+21	harin	harin	CCONJ	CCONJ	_	_	_	_	gloss=but
+22	ehneesee	ehen	NOUN	NOUN	Case=Abl|Reflex=Yes	_	_	_	gloss=beginning-ABL-RFL
+23	ene	ene	PRON	PRON	Case=Nom|PronType=Dem	_	_	_	gloss=this
+24	ni	ni	PART	POSS	Person[psor]=3|Poss=Yes	_	_	_	gloss=3.POSS
+25	bidend	bid	PRON	PRON	Case=Dat|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=1PL-DAT
+26	baisan	baih	VERB	PTCP	Tense=Past|VerbForm=Part	_	_	_	gloss=be-PTCP.PST
+27	bilee	bi	AUX	VFIN	Mood=Ind|Tense=Past|VerbForm=Fin	_	_	_	gloss=be-PST.ASSR
+28	.	.	PUNCT	PUNCT	_	_	_	_	_
+

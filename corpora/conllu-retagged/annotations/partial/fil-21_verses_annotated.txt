@@ -1,0 +1,759 @@
+## The following text has been annotated for parts of speech by students at NTU Singapore as part of a class project in AY 2026-27.
+## Verses are extracted from the taggedPBC. Annotations have been developed with a combination of manual and automated approaches, with reference to existing literature and (where possible) native speakers.
+## ISO 639-3: fil, Language: Filipino, Number of verses: 21
+## References: Chen, V. (2025). “The syntax of Philippine-type alignment: Insights from case-marking.” Natural Language & Linguistic Theory, 43, 1839- 1898. https:/ /doi.org/10.1007 /s11049-025-09655- 7 ; Universal Dependencies. “Tagalog (tl)”. https:/ /universaldependencies.org/tl/ ; Tagalog.com. Filipino/Tagalog dictionary and language resources. https://www.tagalog.com/ ; Wiktionary. Filipino and Tagalog entries. https://en.wiktionary.org/ ; Wikipedia. Tagalog language. https:/ /en.wikipedia.org/wiki/Tagalog_language
+
+# sent_id = 40006024
+# ref_id = Matthew 6:24
+# eng_text = " No one can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You can't serve both God and Mammon .
+# fil_text = “ Walang aliping makakapaglingkod nang sabay sa dalawang panginoon , sapagkat kapopootan niya ang isa at iibigin ang ikalawa , paglilingkuran nang tapat ang isa at hahamakin ang ikalawa . Hindi kayo maaaring maglingkod nang sabay sa Diyos at sa kayamanan .
+1	“	“	PUNCT	_	_	34	punct	_	PunctSide=Ini|PunctType=Quot
+2	Walang	wala	DET	_	Polarity=Neg	_	_	_	gloss=no
+3	aliping	alipin	NOUN	_	Number=Sing	_	_	_	gloss=servant
+4	makakapaglingkod	lingkod	VERB	_	Aspect=Fut|Voice=Act	_	_	_	gloss=can serve
+5	nang	nang	ADV	_	_	_	_	_	gloss=adv
+6	sabay	sabay	ADV	_	_	_	_	_	gloss=together
+7	sa	sa	ADP	_	_	_	_	_	gloss=to
+8	dalawang	dalawa	NUM	_	NumType=Card	_	_	_	gloss=two
+9	panginoon	panginoon	NOUN	_	Number=Sing	_	_	_	gloss=master
+10	,	,	PUNCT	_	_	_	_	_
+11	sapagkat	sapagkat	SCONJ	_	_	_	_	_	gloss=because
+12	kapopootan	poot	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will hate
+13	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+14	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+15	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+16	at	at	CCONJ	_	_	38	cc	_	gloss=and|ConjType=Cmp
+17	iibigin	ibig	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will love
+18	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+19	ikalawa	ikalawa	NUM	_	NumType=Ord	_	_	_	gloss=second
+20	,	,	PUNCT	_	_	_	_	_
+21	paglilingkuran	lingkod	VERB	_	Aspect=Prosp|Voice=Loc	_	_	_	gloss=will serve
+22	nang	nang	ADV	_	_	_	_	_	gloss=adv
+23	tapat	tapat	ADJ	_	Degree=Pos	_	_	_	gloss=faithfully
+24	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+25	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+26	at	at	CCONJ	_	_	38	cc	_	gloss=and|ConjType=Cmp
+27	hahamakin	hamak	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will despise
+28	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+29	ikalawa	ikalawa	NUM	_	NumType=Ord	_	_	_	gloss=second
+30	.	.	PUNCT	_	_	34	punct	_	PunctType=Peri
+31	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+32	kayo	kayo	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+33	maaaring	maaari	AUX	_	_	_	_	_	gloss=can
+34	maglingkod	lingkod	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	gloss=serve
+35	nang	nang	ADV	_	_	_	_	_	gloss=adv
+36	sabay	sabay	ADV	_	_	_	_	_	gloss=together
+37	sa	sa	ADP	_	_	_	_	_	gloss=to
+38	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+39	at	at	CCONJ	_	_	38	cc	_	gloss=and|ConjType=Cmp
+40	sa	sa	ADP	_	_	_	_	_	gloss=to
+41	kayamanan	kayamanan	NOUN	_	Number=Sing	_	_	_	gloss=wealth
+42	.	.	PUNCT	_	_	34	punct	_	PunctType=Peri
+
+# sent_id = 40018012
+# ref_id = Matthew 18:12
+# eng_text = " What do you think ? If a man has one hundred sheep , and one of them goes astray , doesn't he leave the ninety-nine , go to the mountains , and seek that which has gone astray ?
+# fil_text = “ Ano sa akala ninyo ang gagawin ng isang taong may sandaang tupa kung nawala ang isa sa mga iyon ? Hindi ba niya iiwan ang siyamnapu't siyam sa bundok upang hanapin ang naligaw ?
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+2	Ano	ano	PRON	_	_	_	_	_	gloss=what
+3	sa	sa	ADP	_	_	_	_	_	gloss=in
+4	akala	akala	NOUN	_	Number=Sing	_	_	_	gloss=thought
+5	ninyo	ninyo	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+6	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+7	gagawin	gawang	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will be done
+8	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+9	isang	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+10	taong	tao	NOUN	_	Number=Sing	_	_	_	gloss=man
+11	may	may	VERB	_	_	_	_	_	gloss=has
+12	sandaang	sandaa	NUM	_	NumType=Card	_	_	_	gloss=hundred
+13	tupa	tupa	NOUN	_	Number=Plur	_	_	_	gloss=sheep
+14	kung	kung	SCONJ	_	_	_	_	_	gloss=if
+15	nawala	wala	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=got lost
+16	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+17	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+18	sa	sa	ADP	_	_	_	_	_	gloss=from
+19	mga	mga	DET	_	_	_	_	_	gloss=plural
+20	iyon	iyon	PRON	_	PronType=Dem	_	_	_	gloss=those
+21	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+22	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+23	ba	ba	PART	ENCLITIC	_	_	_	_	gloss=tr
+24	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+25	iiwan	iwan	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will leave
+26	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+27	siyamnapu't	siyamnapu	NUM	_	NumType=Card	_	_	_	gloss=ninety
+28	siyam	siyam	NUM	_	NumType=Card	_	_	_	gloss=nine
+29	sa	sa	ADP	_	_	_	_	_	gloss=in
+30	bundok	bundok	NOUN	_	Number=Sing	_	_	_	gloss=mountain
+31	upang	upang	SCONJ	_	_	_	_	_	gloss=in order to
+32	hanapin	hanap	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=search
+33	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+34	naligaw	ligaw	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=went astray
+35	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 40020021
+# ref_id = Matthew 20:21
+# eng_text = He said to her , " What do you want ? " She said to him , " Command that these , my two sons , may sit , one on your right hand , and one on your left hand , in your kingdom . "
+# fil_text = “ Ano ang gusto mo ? ” tanong ni Jesus . Sumagot siya , “ Kapag naghahari na po kayo , paupuin ninyo sa inyong tabi ang dalawa kong anak , isa sa kanan at isa sa kaliwa . ”
+1	“	“	PUNCT	_	_	12	punct	_	PunctSide=Ini|PunctType=Quot
+2	Ano	ano	PRON	_	_	_	_	_	gloss=what
+3	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+4	gusto	gusto	NOUN	_	Number=Sing	_	_	_	gloss=want
+5	mo	mo	PRON	_	Case=Gen|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=you
+6	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+7	”	”	PUNCT	_	_	12	punct	_	PunctSide=Fin|PunctType=Quot
+8	tanong	tanong	NOUN	_	Number=Sing	_	_	_	gloss=question
+9	ni	ni	ADP	_	Case=Gen	_	_	_	gloss=by
+10	Jesus	jesus	PROPN	_	Number=Sing	_	_	_	gloss=Jesus
+11	.	.	PUNCT	_	_	12	punct	_	PunctType=Peri
+12	Sumagot	sagot	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=answered
+13	siya	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=she
+14	,	,	PUNCT	_	_	38	punct	_	PunctType=Comm
+15	“	“	PUNCT	_	_	12	punct	_	PunctSide=Ini|PunctType=Quot
+16	Kapag	kapag	SCONJ	_	_	_	_	_	gloss=when
+17	naghahari	hari	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=reigning
+18	na	na	ADV	_	_	_	_	_	gloss=already
+19	po	po	PART	ENCLITIC	_	_	_	_	gloss=allowed
+20	kayo	kayo	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+21	,	,	PUNCT	_	_	38	punct	_	PunctType=Comm
+22	paupuin	upo	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=let sit
+23	ninyo	ninyo	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+24	sa	sa	ADP	_	_	_	_	_	gloss=at
+25	inyong	inyong	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=your
+26	tabi	tabi	NOUN	_	Number=Sing	_	_	_	gloss=side
+27	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+28	dalawa	dalawa	NUM	_	NumType=Card	_	_	_	gloss=two
+29	kong	ko	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=my
+30	anak	anak	NOUN	_	Number=Sing	_	_	_	gloss=child
+31	,	,	PUNCT	_	_	38	punct	_	PunctType=Comm
+32	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+33	sa	sa	ADP	_	_	_	_	_	gloss=at
+34	kanan	kanan	NOUN	_	Number=Sing	_	_	_	gloss=right
+35	at	at	CCONJ	_	_	36	cc	_	gloss=and|ConjType=Cmp
+36	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+37	sa	sa	ADP	_	_	_	_	_	gloss=at
+38	kaliwa	kaliwa	NOUN	_	Number=Sing	_	_	_	gloss=left
+39	.	.	PUNCT	_	_	12	punct	_	PunctType=Peri
+40	”	”	PUNCT	_	_	12	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026002
+# ref_id = Matthew 26:2
+# eng_text = " You know that after two days the Passover is coming , and the Son of Man will be delivered up to be crucified . "
+# fil_text = “ Gaya ng alam ninyo , dalawang araw na lamang at Paskwa na . Ang Anak ng Tao ay pagtataksilan upang maipapako sa krus . ”
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+2	Gaya	gaya	ADP	_	_	_	_	_	gloss=like
+3	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+4	alam	alam	ADJ	_	Degree=Pos	_	_	_	gloss=known
+5	ninyo	ninyo	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+7	dalawang	dalawa	NUM	_	NumType=Card	_	_	_	gloss=two
+8	araw	araw	NOUN	_	Number=Plur	_	_	_	gloss=days
+9	na	na	ADV	_	_	_	_	_	gloss=already
+10	lamang	lamang	PART	_	_	_	_	_	gloss=only
+11	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+12	Paskwa	paskwa	PROPN	_	Number=Sing	_	_	_	gloss=Passover
+13	na	na	ADV	_	_	_	_	_	gloss=already
+14	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+15	Ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+16	Anak	anak	NOUN	_	Number=Sing	_	_	_	gloss=Son
+17	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+18	Tao	tao	NOUN	_	Number=Sing	_	_	_	gloss=Man
+19	ay	ay	AUX	_	_	_	_	_	gloss=marker
+20	pagtataksilan	taksil	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will be betrayed
+21	upang	upang	SCONJ	_	_	_	_	_	gloss=so that
+22	maipapako	pako	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will be nailed
+23	sa	sa	ADP	_	_	_	_	_	gloss=to
+24	krus	krus	NOUN	_	Number=Sing	_	_	_	gloss=cross
+25	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+26	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40026061
+# ref_id = Matthew 26:61
+# eng_text = and said , " This man said , ' I am able to destroy the temple of God , and to build it in three days . ' "
+# fil_text = at nagsabi , “ Sinabi ng taong ito na kaya daw niyang gibain ang Templo ng Diyos at muli itong itayo sa loob ng tatlong araw . ”
+1	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+2	nagsabi	sabi	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=said
+3	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+4	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+5	Sinabi	sabi	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=said
+6	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+7	taong	tao	NOUN	_	Number=Sing	_	_	_	gloss=man
+8	ito	ito	PRON	_	PronType=Dem	_	_	_	gloss=this
+9	na	na	SCONJ	_	_	_	_	_	gloss=that
+10	kaya	kaya	AUX	_	_	_	_	_	gloss=can
+11	daw	daw	PART	ENCLITIC	_	_	_	_	gloss=ild
+12	niyang	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+13	gibain	giba	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=destroy
+14	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+15	Templo	templo	NOUN	_	Number=Sing	_	_	_	gloss=Temple
+16	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+17	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+18	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+19	muli	muli	ADV	_	_	_	_	_	gloss=again
+20	itong	ito	PRON	_	Case=Nom|Number=Sing|PronType=Dem	_	_	_	gloss=this
+21	itayo	tayo	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=build
+22	sa	sa	ADP	_	_	_	_	_	gloss=in
+23	loob	loob	NOUN	_	Number=Sing	_	_	_	gloss=inside
+24	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+25	tatlong	tatlo	NUM	_	NumType=Card	_	_	_	gloss=three
+26	araw	araw	NOUN	_	Number=Plur	_	_	_	gloss=days
+27	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+28	”	”	PUNCT	_	_	0	root	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 40028016
+# ref_id = Matthew 28:16
+# eng_text = But the eleven disciples went into Galilee , to the mountain where Jesus had sent them .
+# fil_text = Pumunta ang labing-isang alagad sa Galilea , sa bundok na sinabi sa kanila ni Jesus .
+1	Pumunta	punta	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=went
+2	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+3	labing-isang	labing-isa	NUM	_	NumType=Card	_	_	_	gloss=eleven
+4	alagad	alagad	NOUN	_	Number=Plur	_	_	_	gloss=disciple
+5	sa	sa	ADP	_	_	_	_	_	gloss=to
+6	Galilea	galilea	PROPN	_	Number=Sing	_	_	_	gloss=Galilee
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+8	sa	sa	ADP	_	_	_	_	_	gloss=to
+9	bundok	bundok	NOUN	_	Number=Sing	_	_	_	gloss=mountain
+10	na	na	SCONJ	_	_	_	_	_	gloss=that
+11	sinabi	sabi	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=told
+12	sa	sa	ADP	_	_	_	_	_	gloss=to
+13	kanila	kanila	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=them
+14	ni	ni	ADP	_	Case=Gen	_	_	_	gloss=by
+15	Jesus	jesus	PROPN	_	Number=Sing	_	_	_	gloss=Jesus
+16	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 41002023
+# ref_id = Mark 2:23
+# eng_text = It happened , that he was going on the Sabbath day through the grain fields , and his disciples began , as they went , to pluck the ears of grain .
+# fil_text = Isang Araw ng Pamamahinga , naparaan si Jesus at ang kanyang mga alagad sa triguhan . Habang sila'y naglalakad , ang mga alagad ay pumipitas ng uhay .
+1	Isang	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+2	Araw	araw	NOUN	_	Number=Sing	_	_	_	gloss=day
+3	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+4	Pamamahinga	pamamahinga	NOUN	_	Number=Sing	_	_	_	gloss=Rest
+5	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+6	naparaan	daraan	VERB	_	Aspect=Perf|Voice=Loc	_	_	_	gloss=passed by
+7	si	si	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+8	Jesus	jesus	PROPN	_	Number=Sing	_	_	_	gloss=Jesus
+9	at	at	CCONJ	_	_	_	_	_	gloss=and
+10	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+11	kanyang	kanyang	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=his
+12	mga	mga	DET	_	_	_	_	_	gloss=plural
+13	alagad	alagad	NOUN	_	Number=Plur	_	_	_	gloss=disciples
+14	sa	sa	ADP	_	_	_	_	_	gloss=through
+15	triguhan	triguhan	NOUN	_	Number=Sing	_	_	_	gloss=grain field
+16	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+17	Habang	habang	SCONJ	_	_	_	_	_	gloss=while
+18	sila'y	sila	PRON	_	Case=Nom|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=they
+19	naglalakad	lakad	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=walking
+20	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+21	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+22	mga	mga	DET	_	_	_	_	_	gloss=plural
+23	alagad	alagad	NOUN	_	Number=Plur	_	_	_	gloss=disciples
+24	ay	ay	AUX	_	_	_	_	_	gloss=marker
+25	pumipitas	pitas	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=picking
+26	ng	ng	ADP	_	_	_	_	_	gloss=case=acc
+27	uhay	uhay	NOUN	_	Number=Sing	_	_	_	gloss=ear of grain
+28	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 41012032
+# ref_id = Mark 12:32
+# eng_text = The scribe said to him , " Truly , teacher , you have said well that he is one , and there is none other but he ,
+# fil_text = Wika ng tagapagturo ng Kautusan , “ Tama po , Guro ! Totoo ang sinabi ninyo . Iisa nga ang Diyos at wala nang iba liban sa kanya .
+1	Wika	wika	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=said
+2	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+3	tagapagturo	tagapagturo	NOUN	_	Number=Sing	_	_	_	gloss=teacher
+4	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+5	Kautusan	kautusan	NOUN	_	Number=Sing	_	_	_	gloss=Law
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+7	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+8	Tama	tama	ADJ	_	Degree=Pos	_	_	_	gloss=right
+9	po	po	PART	ENCLITIC	_	_	_	_	gloss=allowed
+10	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+11	Guro	guro	NOUN	_	Number=Sing	_	_	_	gloss=Teacher
+12	!	!	PUNCT	_	_	_	_	_
+13	Totoo	totoo	ADJ	_	Degree=Pos	_	_	_	gloss=true
+14	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+15	sinabi	sabi	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=said
+16	ninyo	ninyo	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+17	.	.	PUNCT	_	_	15	punct	_	PunctType=Peri
+18	Iisa	iisa	NUM	_	NumType=Card	_	_	_	gloss=one
+19	nga	nga	PART	ENCLITIC	_	_	_	_	gloss=false
+20	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+21	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+22	at	at	CCONJ	_	_	21	cc	_	gloss=and|ConjType=Cmp
+23	wala	wala	VERB	_	_	_	_	_	gloss=none
+24	nang	na	ADV	_	_	_	_	_	gloss=already
+25	iba	iba	PRON	_	_	_	_	_	gloss=other
+26	liban	liban	ADP	_	_	_	_	_	gloss=except
+27	sa	sa	ADP	_	_	_	_	_	gloss=to
+28	kanya	kanya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=him
+29	.	.	PUNCT	_	_	15	punct	_	PunctType=Peri
+
+# sent_id = 41014037
+# ref_id = Mark 14:37
+# eng_text = He came and found them sleeping , and said to Peter , " Simon , are you sleeping ? Couldn't you watch one hour ?
+# fil_text = Nagbalik siya at dinatnan niyang natutulog ang tatlong alagad . Sinabi niya kay Pedro , “ Natutulog ka ba , Simon ? Hindi ka ba makapagbantay kahit isang oras man lamang ?
+1	Nagbalik	balik	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=returned
+2	siya	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+3	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+4	dinatnan	datnan	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=found
+5	niyang	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+6	natutulog	tulog	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=sleeping
+7	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+8	tatlong	tatlo	NUM	_	NumType=Card	_	_	_	gloss=three
+9	alagad	alagad	NOUN	_	Number=Plur	_	_	_	gloss=disciples
+10	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+11	Sinabi	sabi	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=said
+12	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+13	kay	kay	ADP	_	Case=Gen	_	_	_	gloss=to
+14	Pedro	pedro	PROPN	_	Number=Sing	_	_	_	gloss=Peter
+15	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+16	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+17	Natutulog	tulog	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=sleeping
+18	ka	ka	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=you
+19	ba	ba	PART	ENCLITIC	_	_	_	_	gloss=tr
+20	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+21	Simon	simon	PROPN	_	Number=Sing	_	_	_	gloss=Simon
+22	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+23	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+24	ka	ka	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=you
+25	ba	ba	PART	ENCLITIC	_	_	_	_	gloss=tr
+26	makapagbantay	bantay	VERB	_	Aspect=Prosp|Voice=Act	_	_	_	gloss=can watch
+27	kahit	kahit	ADP	_	_	_	_	_	gloss=even
+28	isang	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+29	oras	oras	NOUN	_	Number=Sing	_	_	_	gloss=hour
+30	man	man	PART	ENCLITIC	_	_	_	_	gloss=stir
+31	lamang	lamang	PART	_	_	_	_	_	gloss=only
+32	?	?	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 42004002
+# ref_id = Luke 4:2
+# eng_text = for forty days , being tempted by the devil . He ate nothing in those days . Afterward , when they were completed , he was hungry .
+# fil_text = sa loob ng apatnapung araw , at doon siya'y tinukso ng diyablo . Hindi siya kumain ng anuman sa buong panahong iyon , kaya't siya'y nagutom .
+1	sa	sa	ADP	_	_	_	_	_	gloss=in
+2	loob	loob	NOUN	_	Number=Sing	_	_	_	gloss=inside
+3	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+4	apatnapung	apatnapu	NUM	_	NumType=Card	_	_	_	gloss=forty
+5	araw	araw	NOUN	_	Number=Plur	_	_	_	gloss=days
+6	,	,	PUNCT	_	_	_	_	_
+7	at	at	CCONJ	_	_	16	cc	_	gloss=and|ConjType=Cmp
+8	doon	doon	ADV	_	PronType=Dem	_	_	_	gloss=there
+9	siya'y	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+10	tinukso	tukso	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=tempted
+11	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+12	diyablo	diyablo	NOUN	_	Number=Sing	_	_	_	gloss=devil
+13	.	.	PUNCT	_	_	16	punct	_	PunctType=Peri
+14	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+15	siya	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+16	kumain	kain	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=ate
+17	ng	ng	ADP	_	_	_	_	_	gloss=case=acc
+18	anuman	anuman	PRON	_	_	_	_	_	gloss=anything
+19	sa	sa	ADP	_	_	_	_	_	gloss=in
+20	buong	buo	ADJ	_	Degree=Pos	_	_	_	gloss=whole
+21	panahong	panahon	NOUN	_	Number=Sing	_	_	_	gloss=time
+22	iyon	iyon	PRON	_	PronType=Dem	_	_	_	gloss=that
+23	,	,	PUNCT	_	_	_	_	_
+24	kaya't	kaya't	CCONJ	_	_	_	_	_	gloss=so
+25	siya'y	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+26	nagutom	gutom	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=became hungry
+27	.	.	PUNCT	_	_	16	punct	_	PunctType=Peri
+
+# sent_id = 42016013
+# ref_id = Luke 16:13
+# eng_text = No servant can serve two masters , for either he will hate the one , and love the other ; or else he will hold to one , and despise the other . You aren't able to serve God and mammon . "
+# fil_text = “ Walang aliping maaaring maglingkod ng sabay sa dalawang panginoon sapagkat kamumuhian niya ang isa at iibigin ang ikalawa , paglilingkuran nang tapat ang isa at hahamakin ang ikalawa . Hindi kayo maaaring maglingkod ng sabay sa Diyos at sa kayamanan . ”
+1	“	“	PUNCT	_	_	5	punct	_	PunctSide=Ini|PunctType=Quot
+2	Walang	wala	DET	_	Polarity=Neg	_	_	_	gloss=no
+3	aliping	alipin	NOUN	_	Number=Sing	_	_	_	gloss=servant
+4	maaaring	maaari	AUX	_	_	_	_	_	gloss=can
+5	maglingkod	lingkod	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	gloss=serve
+6	ng	ng	ADP	_	_	_	_	_	gloss=case=acc
+7	sabay	sabay	ADV	_	_	_	_	_	gloss=together
+8	sa	sa	ADP	_	_	_	_	_	gloss=to
+9	dalawang	dalawa	NUM	_	NumType=Card	_	_	_	gloss=two
+10	panginoon	panginoon	NOUN	_	Number=Sing	_	_	_	gloss=master
+11	sapagkat	sapagkat	SCONJ	_	_	_	_	_	gloss=because
+12	kamumuhian	poot	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will hate
+13	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+14	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+15	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+16	at	at	CCONJ	_	_	38	cc	_	gloss=and|ConjType=Cmp
+17	iibigin	ibig	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will love
+18	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+19	ikalawa	ikalawa	NUM	_	NumType=Ord	_	_	_	gloss=second
+20	,	,	PUNCT	_	_	_	_	_
+21	paglilingkuran	lingkod	VERB	_	Aspect=Prosp|Voice=Loc	_	_	_	gloss=will serve
+22	nang	nang	ADV	_	_	_	_	_	gloss=adv
+23	tapat	tapat	ADJ	_	Degree=Pos	_	_	_	gloss=faithfully
+24	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+25	isa	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+26	at	at	CCONJ	_	_	38	cc	_	gloss=and|ConjType=Cmp
+27	hahamakin	hamak	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=will despise
+28	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+29	ikalawa	ikalawa	NUM	_	NumType=Ord	_	_	_	gloss=second
+30	.	.	PUNCT	_	_	34	punct	_	PunctType=Peri
+31	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+32	kayo	kayo	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+33	maaaring	maaari	AUX	_	_	_	_	_	gloss=can
+34	maglingkod	lingkod	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	gloss=serve
+35	ng	ng	ADP	_	_	_	_	_	gloss=case=acc
+36	sabay	sabay	ADV	_	_	_	_	_	gloss=together
+37	sa	sa	ADP	_	_	_	_	_	gloss=to
+38	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+39	at	at	CCONJ	_	_	38	cc	_	gloss=and|ConjType=Cmp
+40	sa	sa	ADP	_	_	_	_	_	gloss=to
+41	kayamanan	kayamanan	NOUN	_	Number=Sing	_	_	_	gloss=wealth
+42	.	.	PUNCT	_	_	34	punct	_	PunctType=Peri
+43	”	”	PUNCT	_	_	34	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 42024018
+# ref_id = Luke 24:18
+# eng_text = One of them , named Cleopas , answered him , " Are you the only one travelling in Jerusalem who doesn't know the things which have happened there in these days ? "
+# fil_text = sinabi ni Cleopas , “ Ikaw lamang yata ang dayuhan sa Jerusalem na hindi nakakaalam sa mga pangyayaring katatapos lamang maganap doon . ”
+1	sinabi	sabi	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=said
+2	ni	ni	ADP	_	Case=Gen	_	_	_	gloss=by
+3	Cleopas	cleopas	PROPN	_	Number=Sing	_	_	_	gloss=Cleopas
+4	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+5	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+6	Ikaw	ikaw	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=you
+7	lamang	lamang	PART	_	_	_	_	_	gloss=only
+8	yata	yata	PART	_	_	_	_	_	gloss=perhaps
+9	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+10	dayuhan	dayuhan	NOUN	_	Number=Sing	_	_	_	gloss=stranger
+11	sa	sa	ADP	_	_	_	_	_	gloss=in
+12	Jerusalem	jerusalem	PROPN	_	Number=Sing	_	_	_	gloss=Jerusalem
+13	na	na	SCONJ	_	_	_	_	_	gloss=that
+14	hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+15	nakakaalam	alam	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=knows
+16	sa	sa	ADP	_	_	_	_	_	gloss=about
+17	mga	mga	DET	_	_	_	_	_	gloss=plural
+18	pangyayaring	pangyayari	NOUN	_	Number=Plur	_	_	_	gloss=events
+19	katatapos	tapos	ADJ	_	Aspect=Prosp|Degree=Pos	_	_	_	gloss=just finished
+20	lamang	lamang	PART	_	_	_	_	_	gloss=only
+21	maganap	ganap	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	gloss=happen
+22	doon	doon	ADV	_	PronType=Dem	_	_	_	gloss=there
+23	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+24	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+
+# sent_id = 43001039
+# ref_id = John 1:39
+# eng_text = He said to them , " Come , and see . " They came and saw where he was staying , and they stayed with him that day . It was about the tenth hour .
+# fil_text = “ Halikayo at tingnan ninyo , ” sabi ni Jesus . Sumama sila kay Jesus at nakita nila ang kanyang tinitirhan ; at tumuloy sila roon nang araw na iyon . Noo'y mag-aalas kuwatro na ng hapon .
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+2	Halikayo	halikayo	INTJ	_	_	_	_	_	gloss=come here
+3	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+4	tingnan	tingin	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=see
+5	ninyo	ninyo	PRON	_	Case=Gen|Number=Plur|Person=2|PronType=Prs	_	_	_	gloss=you
+6	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+7	”	”	PUNCT	_	_	_	punct	_	PunctSide=Fin|PunctType=Quot
+8	sabi	sabi	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=said
+9	ni	ni	ADP	_	Case=Gen	_	_	_	gloss=by
+10	Jesus	jesus	PROPN	_	Number=Sing	_	_	_	gloss=Jesus
+11	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+12	Sumama	sama	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=went along
+13	sila	sila	PRON	_	Case=Nom|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=they
+14	kay	kay	ADP	_	Case=Gen	_	_	_	gloss=to
+15	Jesus	jesus	PROPN	_	Number=Sing	_	_	_	gloss=Jesus
+16	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+17	nakita	kita	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=saw
+18	nila	nila	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=they
+19	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+20	kanyang	kanyang	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=his
+21	tinitirhan	tirha	VERB	_	Aspect=Imp|Voice=Loc	_	_	_	gloss=dwelling place
+22	;	;	PUNCT	_	_	_	_	_	gloss=j
+23	at	at	CCONJ	_	_	_	cc	_	gloss=and|ConjType=Cmp
+24	tumuloy	tuloy	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=proceeded
+25	sila	sila	PRON	_	Case=Nom|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=they
+26	roon	roon	ADV	_	PronType=Dem	_	_	_	gloss=there
+27	nang	nang	ADP	_	_	_	_	_	gloss=on
+28	araw	araw	NOUN	_	Number=Sing	_	_	_	gloss=day
+29	na	na	SCONJ	_	_	_	_	_	gloss=that
+30	iyon	iyon	PRON	_	PronType=Dem	_	_	_	gloss=that
+31	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+32	Noo'y	noon	ADV	_	PronType=Dem	_	_	_	gloss=at that time
+33	mag-aalas	alas	ADV	_	_	_	_	_	gloss=about
+34	kuwatro	kuwatro	NUM	_	NumType=Card	_	_	_	gloss=four
+35	na	na	ADV	_	_	_	_	_	gloss=already
+36	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+37	hapon	hapon	NOUN	_	Number=Sing	_	_	_	gloss=afternoon
+38	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 43003016
+# ref_id = John 3:16
+# eng_text = For God so loved the world , that he gave his one and only Son , that whoever believes in him should not perish , but have eternal life .
+# fil_text = Sapagkat gayon na lamang ang pag-ibig ng Diyos sa sangkatauhan , kaya't ibinigay niya ang kanyang kaisa-isang Anak , upang ang sinumang sumampalataya sa kanya ay hindi mapahamak , kundi magkaroon ng buhay na walang hanggan .
+1	Sapagkat	sapagkat	SCONJ	_	_	_	_	_	gloss=because
+2	gayon	gayon	ADV	_	PronType=Dem	_	_	_	gloss=so
+3	na	na	ADV	_	_	_	_	_	gloss=already
+4	lamang	lamang	PART	_	_	_	_	_	gloss=only
+5	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+6	pag-ibig	ibig	NOUN	_	Number=Sing	_	_	_	gloss=love
+7	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+8	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+9	sa	sa	ADP	_	_	_	_	_	gloss=to
+10	sangkatauhan	sangkatauhan	NOUN	_	Number=Sing	_	_	_	gloss=humanity
+11	,	,	PUNCT	_	_	13	punct	_	PunctType=Comm
+12	kaya't	kaya't	CCONJ	_	_	_	_	_	gloss=so
+13	ibinigay	bigay	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=gave
+14	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+15	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+16	kanyang	kanyang	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=his
+17	kaisa-isang	isa	NUM	_	NumType=Card	_	_	_	gloss=only
+18	Anak	anak	NOUN	_	Number=Sing	_	_	_	gloss=Son
+19	,	,	PUNCT	_	_	13	punct	_	PunctType=Comm
+20	upang	upang	SCONJ	_	_	_	_	_	gloss=so that
+21	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+22	sinumang	sinuman	PRON	_	PronType=Ind	_	_	_	gloss=whoever
+23	sumampalataya	sampalataya	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=believes
+24	sa	sa	ADP	_	_	_	_	_	gloss=in
+25	kanya	kanya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=him
+26	ay	ay	AUX	_	_	_	_	_	gloss=marker
+27	hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+28	mapahamak	pahamak	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=perish
+29	,	,	PUNCT	_	_	13	punct	_	PunctType=Comm
+30	kundi	kundi	CCONJ	_	_	_	_	_	gloss=but
+31	magkaroon	karoon	VERB	_	Aspect=Prosp|Voice=Act	_	_	_	gloss=have
+32	ng	ng	ADP	_	_	_	_	_	gloss=case=acc
+33	buhay	buhay	NOUN	_	Number=Sing	_	_	_	gloss=life
+34	na	na	SCONJ	_	_	_	_	_	gloss=that
+35	walang	wala	VERB	_	Polarity=Neg	_	_	_	gloss=without
+36	hanggan	hanggan	NOUN	_	Number=Sing	_	_	_	gloss=end
+37	.	.	PUNCT	_	_	17	punct	_	PunctType=Peri
+
+# sent_id = 44002030
+# ref_id = Acts 2:30
+# eng_text = Therefore , being a prophet , and knowing that God had sworn with an oath to him that of the fruit of his body , according to the flesh , he would raise up the Christ to sit on his throne ,
+# fil_text = Siya'y propeta at alam niya ang pangako sa kanya ng Diyos , na magiging haring tulad niya ang isang magmumula sa kanyang angkan .
+1	Siya'y	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+2	propeta	propeta	NOUN	_	Number=Sing	_	_	_	gloss=prophet
+3	at	at	CCONJ	_	_	_	_	_	gloss=and
+4	alam	alam	ADJ	_	Degree=Pos	_	_	_	gloss=known
+5	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+6	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+7	pangako	pangako	NOUN	_	Number=Sing	_	_	_	gloss=promise
+8	sa	sa	ADP	_	_	_	_	_	gloss=to
+9	kanya	kanya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=him
+10	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+11	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+12	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+13	na	na	SCONJ	_	_	_	_	_	gloss=that
+14	magiging	aging	VERB	_	Aspect=Prosp|Voice=Act	_	_	_	gloss=will be
+15	haring	hari	NOUN	_	Number=Sing	_	_	_	gloss=king
+16	tulad	tulad	ADP	_	_	_	_	_	gloss=like
+17	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=him
+18	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+19	isang	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+20	magmumula	mula	VERB	_	Aspect=Prosp|Voice=Act	_	_	_	gloss=will come from
+21	sa	sa	ADP	_	_	_	_	_	gloss=from
+22	kanyang	kanyang	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=his
+23	angkan	angkan	NOUN	_	Number=Sing	_	_	_	gloss=descendants
+24	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 44009038
+# ref_id = Acts 9:38
+# eng_text = As Lydda was near Joppa , the disciples , hearing that Peter was there , sent two men to him , imploring him not to delay in coming to them .
+# fil_text = Di-kalayuan sa Joppa ang Lida . Kaya't nang mabalitaan ng mga alagad na nasa Lida si Pedro , isinugo nila ang dalawang lalaki upang siya'y pakiusapang pumunta agad sa Joppa .
+1	Di-kalayuan	layo	ADJ	_	Degree=Pos	_	_	_	gloss=not far
+2	sa	sa	ADP	_	_	_	_	_	gloss=from
+3	Joppa	joppa	PROPN	_	Number=Sing	_	_	_	gloss=Joppa
+4	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+5	Lida	lida	PROPN	_	Number=Sing	_	_	_	gloss=Lydda
+6	.	.	PUNCT	_	_	_	_	_
+7	Kaya't	kaya't	CCONJ	_	_	_	_	_	gloss=so
+8	nang	nang	SCONJ	_	_	_	_	_	gloss=when
+9	mabalitaan	balita	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=heard
+10	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+11	mga	mga	DET	_	_	_	_	_	gloss=plural
+12	alagad	alagad	NOUN	_	Number=Plur	_	_	_	gloss=disciples
+13	na	na	SCONJ	_	_	_	_	_	gloss=that
+14	nasa	nasa	ADP	_	_	_	_	_	gloss=at
+15	Lida	lida	PROPN	_	Number=Sing	_	_	_	gloss=Lydda
+16	si	si	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+17	Pedro	pedro	PROPN	_	Number=Sing	_	_	_	gloss=Peter
+18	,	,	PUNCT	_	_	19	punct	_	PunctType=Comm
+19	isinugo	sugo	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=sent
+20	nila	nila	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	_	_	_	gloss=they
+21	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+22	dalawang	dalawa	NUM	_	NumType=Card	_	_	_	gloss=two
+23	lalaki	lalaki	NOUN	_	Number=Sing	_	_	_	gloss=men
+24	upang	upang	SCONJ	_	_	_	_	_	gloss=so that
+25	siya'y	siya	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+26	pakiusapang	pakiusap	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=be requested
+27	pumunta	punta	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=to go
+28	agad	agad	ADV	_	_	_	_	_	gloss=immediately
+29	sa	sa	ADP	_	_	_	_	_	gloss=to
+30	Joppa	joppa	PROPN	_	Number=Sing	_	_	_	gloss=Joppa
+31	.	.	PUNCT	_	_	_	_	_
+
+# sent_id = 44011011
+# ref_id = Acts 11:11
+# eng_text = Behold , immediately three men stood before the house where I was , having been sent from Caesarea to me .
+# fil_text = “ Nang sandali ring iyon , dumating sa bahay na tinutuluyan ko ang tatlong lalaking sinugo sa akin buhat sa Cesarea .
+1	“	“	PUNCT	_	_	_	punct	_	PunctSide=Ini|PunctType=Quot
+2	Nang	nang	ADP	_	_	_	_	_	gloss=at
+3	sandali	sandali	NOUN	_	Number=Sing	_	_	_	gloss=moment
+4	ring	rin	ADV	_	_	_	_	_	gloss=also
+5	iyon	iyon	PRON	_	PronType=Dem	_	_	_	gloss=that
+6	,	,	PUNCT	_	_	_	_	_
+7	dumating	dating	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=arrived
+8	sa	sa	ADP	_	_	_	_	_	gloss=at
+9	bahay	bahay	NOUN	_	Number=Sing	_	_	_	gloss=house
+10	na	na	SCONJ	_	_	_	_	_	gloss=that
+11	tinutuluyan	tuloy	VERB	_	Aspect=Imp|Voice=Loc	_	_	_	gloss=staying
+12	ko	ko	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=I
+13	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+14	tatlong	tatlo	NUM	_	NumType=Card	_	_	_	gloss=three
+15	lalaking	lalaki	NOUN	_	Number=Sing	_	_	_	gloss=men
+16	sinugo	sugo	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=sent
+17	sa	sa	ADP	_	_	_	_	_	gloss=to
+18	akin	akin	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=me
+19	buhat	buhat	ADP	_	_	_	_	_	gloss=from
+20	sa	sa	ADP	_	_	_	_	_	gloss=in
+21	Cesarea	cesarea	PROPN	_	Number=Sing	_	_	_	gloss=Caesarea
+22	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 44021034
+# ref_id = Acts 21:34
+# eng_text = Some shouted one thing , some another , among the crowd . When he couldn't find out the truth because of the noise , he commanded him to be brought into the barracks .
+# fil_text = Iba-iba ang isinisigaw ng mga tao . Dahil sa sobrang gulo ng mga tao , hindi maliwanagan ng pinuno ang nangyari , kaya't ipinadala niya si Pablo sa himpilan .
+1	Iba-iba	iba	ADJ	_	Degree=Pos	_	_	_	gloss=various
+2	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+3	isinisigaw	sigaw	VERB	_	Aspect=Imp|Voice=Pass	_	_	_	gloss=being shouted
+4	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+5	mga	mga	DET	_	_	_	_	_	gloss=plural
+6	tao	tao	NOUN	_	Number=Plur	_	_	_	gloss=people
+7	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+8	Dahil	dahil	ADP	_	_	_	_	_	gloss=because of
+9	sa	sa	ADP	_	_	_	_	_	gloss=of
+10	sobrang	sobra	ADJ	_	Degree=Pos	_	_	_	gloss=excessive
+11	gulo	gulo	NOUN	_	Number=Sing	_	_	_	gloss=uproar
+12	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=of
+13	mga	mga	DET	_	_	_	_	_	gloss=plural
+14	tao	tao	NOUN	_	Number=Plur	_	_	_	gloss=people
+15	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+16	hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+17	maliwanagan	liwanag	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=could be clarified
+18	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+19	pinuno	pinuno	NOUN	_	Number=Sing	_	_	_	gloss=commander
+20	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+21	nangyari	nangyari	VERB	_	Aspect=Perf|Voice=Act	_	_	_	gloss=happened
+22	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+23	kaya't	kaya't	CCONJ	_	_	_	_	_	gloss=so
+24	ipinadala	padala	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=sent
+25	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+26	si	si	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+27	Pablo	pablo	PROPN	_	Number=Sing	_	_	_	gloss=Paul
+28	sa	sa	ADP	_	_	_	_	_	gloss=to
+29	himpilan	himpilan	NOUN	_	Number=Sing	_	_	_	gloss=barracks
+30	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 47012002
+# ref_id = 2 Corinthians 12:2
+# eng_text = I know a man in Christ , fourteen years ago ( whether in the body , I don't know , or whether out of the body , I don't know ; God knows ) , such a one caught up into the third heaven .
+# fil_text = May kilala akong isang Cristiano na dinala sa ikatlong langit , labing-apat na taon na ang nakakalipas . Hindi ko lang matiyak kung iyo'y isang pangitain lamang , o tunay na pangyayari ; ang Diyos lamang ang nakakaalam .
+1	May	may	VERB	_	_	_	_	_	gloss=have
+2	kilala	kilala	NOUN	_	Number=Sing	_	_	_	gloss=acquaintance
+3	akong	ako	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=I
+4	isang	isa	NUM	_	NumType=Card	_	_	_	gloss=one
+5	Cristiano	cristiano	PROPN	_	Number=Sing	_	_	_	gloss=Christian
+6	na	na	SCONJ	_	_	_	_	_	gloss=who
+7	dinala	dala	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=brought
+8	sa	sa	ADP	_	_	_	_	_	gloss=to
+9	ikatlong	ikatlo	NUM	_	NumType=Ord	_	_	_	gloss=third
+10	langit	langit	NOUN	_	Number=Sing	_	_	_	gloss=heaven
+11	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+12	labing-apat	labing-apat	NUM	_	NumType=Card	_	_	_	gloss=fourteen
+13	na	na	SCONJ	_	_	_	_	_	gloss=linker
+14	taon	taon	NOUN	_	Number=Sing	_	_	_	gloss=year
+15	na	na	ADV	_	_	_	_	_	gloss=already
+16	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+17	nakakalipas	lipas	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=passed
+18	.	.	PUNCT	_	_	38	punct	_	PunctType=Peri
+19	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+20	ko	ko	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=I
+21	lang	lang	PART	ENCLITIC	_	_	_	_	gloss=bri
+22	matiyak	tiyak	VERB	_	Aspect=Prosp|Voice=Pass	_	_	_	gloss=be certain
+23	kung	kung	SCONJ	_	_	_	_	_	gloss=if
+24	iyo'y	iyon	PRON	_	PronType=Dem	_	_	_	gloss=that
+25	isang	isa	NUM	_	NumType=Card	_	_	_	gloss=a
+26	pangitain	pangitain	NOUN	_	Number=Sing	_	_	_	gloss=vision
+27	lamang	lamang	PART	_	_	_	_	_	gloss=only
+28	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+29	o	o	CCONJ	_	_	_	cc	_	gloss=or|ConjType=Cmp
+30	tunay	tunay	ADJ	_	Degree=Pos	_	_	_	gloss=real
+31	na	na	SCONJ	_	_	_	_	_	gloss=linker
+32	pangyayari	pangyayari	NOUN	_	Number=Sing	_	_	_	gloss=event
+33	;	;	PUNCT	_	_	_	_	_	gloss=j
+34	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+35	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+36	lamang	lamang	PART	_	_	_	_	_	gloss=only
+37	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+38	nakakaalam	alam	VERB	_	Aspect=Imp|Voice=Act	_	_	_	gloss=knows
+39	.	.	PUNCT	_	_	38	punct	_	PunctType=Peri
+
+# sent_id = 62004009
+# ref_id = 1 John 4:9
+# eng_text = By this was God's love revealed in us , that God has sent his only born Son into the world that we might live through him .
+# fil_text = Inihayag ng Diyos ang kanyang pag-ibig sa atin nang isugo niya sa mundo ang kanyang kaisa-isang Anak upang magkaroon tayo ng buhay sa pamamagitan niya .
+1	Inihayag	hayag	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=revealed
+2	ng	ng	ADP	_	Case=Gen	_	_	_	gloss=by
+3	Diyos	diyos	PROPN	_	Number=Sing	_	_	_	gloss=God
+4	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+5	kanyang	kanyang	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=his
+6	pag-ibig	ibig	NOUN	_	Number=Sing	_	_	_	gloss=love
+7	sa	sa	ADP	_	_	_	_	_	gloss=to
+8	atin	atin	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=us
+9	nang	nang	SCONJ	_	_	_	_	_	gloss=when
+10	isugo	sugo	VERB	_	Aspect=Perf|Voice=Pass	_	_	_	gloss=sent
+11	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=he
+12	sa	sa	ADP	_	_	_	_	_	gloss=to
+13	mundo	mundo	NOUN	_	Number=Sing	_	_	_	gloss=world
+14	ang	ang	ADP	_	Case=Nom	_	_	_	gloss=case=nom
+15	kanyang	kanyang	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=his
+16	kaisa-isang	isa	NUM	_	NumType=Card	_	_	_	gloss=only
+17	Anak	anak	NOUN	_	Number=Sing	_	_	_	gloss=Son
+18	upang	upang	SCONJ	_	_	_	_	_	gloss=so that
+19	magkaroon	karoon	VERB	_	Aspect=Prosp|Voice=Act	_	_	_	gloss=have
+20	tayo	tayo	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=we
+21	ng	ng	ADP	_	_	_	_	_	gloss=case=acc
+22	buhay	buhay	NOUN	_	Number=Sing	_	_	_	gloss=life
+23	sa	sa	ADP	_	_	_	_	_	gloss=through
+24	pamamagitan	pamamagitan	NOUN	_	Number=Sing	_	_	_	gloss=means
+25	niya	niya	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	_	_	_	gloss=him
+26	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
+# sent_id = 63001005
+# ref_id = 2 John 1:5
+# eng_text = Now I beg you , dear lady , not as though I wrote to you a new commandment , but that which we had from the beginning , that we love one another .
+# fil_text = At ngayon , minamahal na Ginang , hinihiling ko sa iyo na mag-ibigan tayong lahat . Hindi ito bagong utos kundi isang dating utos na sa simula pa'y nasa atin na .
+1	At	at	CCONJ	_	_	_	_	_	gloss=and
+2	ngayon	ngayon	ADV	_	_	_	_	_	gloss=now
+3	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+4	minamahal	mahal	ADJ	_	Degree=Pos	_	_	_	gloss=dear
+5	na	na	SCONJ	_	_	_	_	_	gloss=linker
+6	Ginang	ginang	NOUN	_	Number=Sing	_	_	_	gloss=Lady
+7	,	,	PUNCT	_	_	_	punct	_	PunctType=Comm
+8	hinihiling	hiling	VERB	_	Aspect=Imp|Voice=Pass	_	_	_	gloss=am asking
+9	ko	ko	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	_	_	_	gloss=I
+10	sa	sa	ADP	_	_	_	_	_	gloss=to
+11	iyo	iyo	PRON	_	Case=Gen|Number=Sing|Person=2|PronType=Prs	_	_	_	gloss=you
+12	na	na	SCONJ	_	_	_	_	_	gloss=that
+13	mag-ibigan	ibig	VERB	_	Aspect=Prosp|Voice=Act	_	_	_	gloss=love one another
+14	tayong	tayo	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=we
+15	lahat	lahat	PRN	_	_	_	_	_	gloss=all
+16	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+17	Hindi	hindi	ADV	_	Polarity=Neg	_	_	_	gloss=not
+18	ito	ito	PRON	_	PronType=Dem	_	_	_	gloss=this
+19	bagong	bago	ADJ	_	Degree=Pos	_	_	_	gloss=new
+20	utos	utos	NOUN	_	Number=Sing	_	_	_	gloss=commandment
+21	kundi	kundi	CCONJ	_	_	_	_	_	gloss=but
+22	isang	isa	NUM	_	NumType=Card	_	_	_	gloss=a
+23	dating	dating	ADJ	_	Degree=Pos	_	_	_	gloss=old
+24	utos	utos	NOUN	_	Number=Sing	_	_	_	gloss=commandment
+25	na	na	SCONJ	_	_	_	_	_	gloss=that
+26	sa	sa	ADP	_	_	_	_	_	gloss=in
+27	simula	simula	NOUN	_	Number=Sing	_	_	_	gloss=beginning
+28	pa'y	pa	ADV	_	_	_	_	_	gloss=even
+29	nasa	nasa	ADP	_	_	_	_	_	gloss=in
+30	atin	atin	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	_	_	_	gloss=us
+31	na	na	ADV	_	_	_	_	_	gloss=already
+32	.	.	PUNCT	_	_	_	punct	_	PunctType=Peri
+
