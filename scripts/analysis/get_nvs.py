@@ -34,8 +34,18 @@ def convert_conllu(bibfile, misc="gloss=", trans=False):
         # otherwise, if this is an annotated word line in a sentence, get the following info
         elif not "# " in line and line != '':
             linelist = line.split("\t") # split the line on tabs
-            word = linelist[1] # the headword is at index 1
-            pos = linelist[3] # the part of speech is at index 3
+            try:
+                word = linelist[1] # the headword is at index 1
+            except:
+                print(bibfile)
+                print(line)
+                exit()
+            try:
+                pos = linelist[3] # the part of speech is at index 3
+            except:
+                print(bibfile)
+                print(line)
+                exit()
             try:
                 deprel = linelist[7] # the dependency relation is at index 7
             except:

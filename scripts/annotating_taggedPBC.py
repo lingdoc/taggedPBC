@@ -1,4 +1,4 @@
-import os, glob
+import os, glob, argparse
 
 # first get the data directly from the tagged corpus
 import analysis.get_nvs
@@ -23,9 +23,19 @@ dfiles2 = [x for x in glob.glob(datafold2+"*.conllu")]
 # now we combine all - first the complete student re-tagged, then the partial, then the autoUD, then the original
 fileslist = clfiles+ptfiles+dfiles2+fileslist
 
+# Set up command-line arguments
+parser = argparse.ArgumentParser(description="Generate or load language statistics.")
+parser.add_argument(
+    "-o", "--overwrite",
+    action="store_true",
+    help="Overwrite the output spreadsheet if it already exists"
+)
+args = parser.parse_args()
+
 outputfile = "data/output/stats_All.xlsx" # this is the spreadsheet for the analyses
-# if the spreadsheet doesn't exist, do the following (delete spreadsheet if you want to re-run the analyses)
-if not os.path.isfile(outputfile):
+
+# Run the analysis if the file doesn't exist OR if --overwrite was passed
+if not os.path.isfile(outputfile) or args.overwrite:
     # get the tagged data, run analyses, store it in this dataframe
     # might take a while..
     workers = 30 # use this for multiprocessing to speed things up
@@ -37,6 +47,7 @@ if not os.path.isfile(outputfile):
     print(df.head())
     df.to_excel(outputfile, index=False) # write to an output file
 else:
+    print(f"Loading existing file: {outputfile}")
     df = pd.read_excel(outputfile)
 
 ## print out some basic stats from the dataset
