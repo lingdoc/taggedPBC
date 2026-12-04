@@ -1,4 +1,4 @@
        Contrast  A    B  Paired  Parametric      T     dof alternative  p-unc      BF10  hedges
-Noun_Verb_order SV   VS   False        True 10.462 117.244   two-sided  0.000 1.377e+17   1.156
-Noun_Verb_order SV free   False        True  7.163  46.391   two-sided  0.000 2.509e+08   0.879
+Noun_Verb_order SV   VS   False        True 10.475 117.218   two-sided  0.000 1.498e+17   1.158
+Noun_Verb_order SV free   False        True  7.174  46.379   two-sided  0.000 2.663e+08   0.880
 Noun_Verb_order VS free   False        True -2.137  31.439   two-sided  0.041     1.804  -0.657
